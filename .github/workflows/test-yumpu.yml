@@ -1,0 +1,12 @@
+name: Yumpu testas
+on: workflow_dispatch
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+          curl -s -A "$UA" -o e.html -w "embed %{http_code} %{size_download}\n" https://www.yumpu.com/lt/embed/view/at3RTXuyrcfFi0DZ
+          grep -o 'document[^"]*json[^"]*[0-9]\+' e.html | head -2
+          curl -s -A "$UA" -H "Referer: https://www.yumpu.com/lt/embed/view/at3RTXuyrcfFi0DZ" -H "X-Requested-With: XMLHttpRequest" -o j.json -w "json %{http_code} %{size_download}\n" https://www.yumpu.com/lt/document/json/71335572
+          head -c 300 j.json; echo
