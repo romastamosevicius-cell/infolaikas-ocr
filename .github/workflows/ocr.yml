@@ -27,8 +27,15 @@ jobs:
         run: |
           python3 - <<'PY'
           import json, os, urllib.request
+          import sys, urllib.error
           url = "https://infolaikas.lt/wp-json/ihak/v1/ocr-manifest?key=" + os.environ["IHAK_KEY"]
-          man = json.loads(urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "infolaikas-ocr"}), timeout=60).read())
+          ua = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+          try:
+              man = json.loads(urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": ua, "Accept": "application/json"}), timeout=60).read())
+          except urllib.error.HTTPError as e:
+              body = e.read()[:400].decode("utf-8", "ignore")
+              print("Svetaine atsake klaida", e.code, "| serveris:", e.headers.get("Server"), "|", body)
+              sys.exit(1)
           state = json.load(open("state.json")) if os.path.exists("state.json") else {}
           new = [l for l in man.get("leaflets", []) if state.get(l["id"]) != l["sig"]]
           print("Nauju leidiniu:", len(new))
