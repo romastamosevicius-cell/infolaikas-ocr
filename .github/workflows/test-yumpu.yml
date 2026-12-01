@@ -1,8 +1,0 @@
-name: Yumpu testas
-on: workflow_dispatch
-jobs:
-  t:
-    runs-on: ubuntu-latest
-    steps:
-      - run: |
-          curl -s -A "Mozilla/5.0" -o p.jpg -w "img %{http_code} %{size_download} %{content_type}\n" 'https://documents.yumpu.com/000/071/335/572/0e50260c6cf0b88d4e8527424dd92f0fb4b09cf3/386953355a484535752f7031712b322b444e674e35673d3d/623071707a556a424e746170736f712f5673675064773d3d.jpg?AWSAccessKeyId=AKIAICNEWSPSEKTJ5M3Q&Expires=1796173200&Signature=sBCcD6W6XGE0ZZ%2FNjQ4GIW4ceT4%3D'
