@@ -7,6 +7,7 @@ import sys
 import tempfile
 import time
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 
 from PIL import Image, ImageOps
 
@@ -64,17 +65,24 @@ def main():
         if time.time() - t0 > BUDGET:
             print("Laiko limitas, likusieji kitame paleidime")
             break
-        pages, errs = [], 0
-        for n, urls in enumerate(l["pages"], 1):
+        ref = l.get("ref", "https://infolaikas.lt/")
+
+        def one(arg):
+            n, urls = arg
             if isinstance(urls, str):
                 urls = [urls]
-            text, last = None, ""
+            last = ""
             for u in urls:
                 try:
-                    text = ocr_image(fetch(u, l.get("ref", "https://infolaikas.lt/")))
-                    break
+                    return n, ocr_image(fetch(u, ref)), ""
                 except Exception as e:
                     last = str(e)
+            return n, None, last
+
+        with ThreadPoolExecutor(max_workers=4) as ex:
+            out = list(ex.map(one, enumerate(l["pages"], 1)))
+        pages, errs = [], 0
+        for n, text, last in out:
             if text is None:
                 errs += 1
                 text = ""
@@ -84,7 +92,22 @@ def main():
         json.dump({"id": l["id"], "sig": l["sig"], "errors": errs, "t": int(time.time()), "pages": pages}, open(os.path.join(OUT, rid(l["id"]) + ".json"), "w"), ensure_ascii=False)
         if errs == 0:
             state[l["id"]] = l["sig"]
+        json.dump(state, open(STATE, "w"), indent=1, sort_keys=True)
+        save(l["title"])
     json.dump(state, open(STATE, "w"), indent=1, sort_keys=True)
+
+
+def save(msg):
+    if not os.environ.get("GITHUB_ACTIONS"):
+        return
+    subprocess.run(["git", "add", "-A", STATE, OUT])
+    if subprocess.run(["git", "diff", "--cached", "--quiet"]).returncode == 0:
+        return
+    subprocess.run(["git", "commit", "-q", "-m", "Nuskaityta: " + msg])
+    for _ in range(3):
+        if subprocess.run(["git", "pull", "--rebase", "-q"]).returncode == 0 and subprocess.run(["git", "push", "-q"]).returncode == 0:
+            return
+        time.sleep(5)
 
 
 if __name__ == "__main__":

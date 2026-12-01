@@ -40,7 +40,10 @@ jobs:
           pip install -q pillow
       - name: Nuskaityti
         if: steps.check.outputs.new != '0'
-        run: python3 ocr.py
+        run: |
+          git config user.name "infolaikas-ocr"
+          git config user.email "ocr@users.noreply.github.com"
+          python3 ocr.py
       - name: Issaugoti rezultatus
         if: steps.check.outputs.new != '0'
         run: |
