@@ -18,15 +18,18 @@ BUDGET = int(os.environ.get("IHAK_BUDGET", "2400"))
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
 
 
+os.environ["OMP_THREAD_LIMIT"] = "1"
+
+
 def fetch(url, ref):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Referer": ref, "Accept": "image/avif,image/webp,image/*,*/*;q=0.8"})
-    with urllib.request.urlopen(req, timeout=60) as r:
+    with urllib.request.urlopen(req, timeout=30) as r:
         return r.read()
 
 
 def ocr_image(raw):
     im = Image.open(io.BytesIO(raw)).convert("L")
-    if im.width < 1800:
+    if im.width < 1600 or im.width > 2200:
         f = 1800 / im.width
         im = im.resize((1800, int(im.height * f)), Image.LANCZOS)
     im = ImageOps.autocontrast(im)
@@ -34,7 +37,7 @@ def ocr_image(raw):
         im.save(t.name)
         name = t.name
     try:
-        out = subprocess.run(["tesseract", name, "-", "-l", "lit+eng", "--psm", "11"], capture_output=True, timeout=180)
+        out = subprocess.run(["tesseract", name, "-", "-l", "lit+eng", "--psm", "11"], capture_output=True, timeout=120, env=dict(os.environ, OMP_THREAD_LIMIT="1"))
         return out.stdout.decode("utf-8", "ignore")
     finally:
         os.unlink(name)
@@ -58,8 +61,8 @@ def main():
     for f in os.listdir(OUT):
         if f not in keep:
             os.remove(os.path.join(OUT, f))
-    todo = [l for l in leaflets if state.get(l["id"]) != l["sig"]]
-    print(f"Leidiniu: {len(leaflets)}, nauju: {len(todo)}")
+    todo = sorted([l for l in leaflets if state.get(l["id"]) != l["sig"]], key=lambda l: len(l["pages"]))
+    print(f"Leidiniu: {len(leaflets)}, nauju: {len(todo)}", flush=True)
     t0 = time.time()
     for l in todo:
         if time.time() - t0 > BUDGET:
@@ -88,7 +91,7 @@ def main():
                 text = ""
                 print(f"  psl. {n}: {last}")
             pages.append({"n": n, "text": text})
-        print(f"{l['chain']} | {l['title']}: {len(pages) - errs}/{len(pages)} psl., {int(time.time() - t0)} s")
+        print(f"{l['chain']} | {l['title']}: {len(pages) - errs}/{len(pages)} psl., {int(time.time() - t0)} s", flush=True)
         json.dump({"id": l["id"], "sig": l["sig"], "errors": errs, "t": int(time.time()), "pages": pages}, open(os.path.join(OUT, rid(l["id"]) + ".json"), "w"), ensure_ascii=False)
         if errs == 0:
             state[l["id"]] = l["sig"]
