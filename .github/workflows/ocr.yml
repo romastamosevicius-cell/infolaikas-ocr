@@ -1,11 +1,12 @@
 name: Leidiniu nuskaitymas
 
 on:
+  push:
+    paths:
+      - manifest.json
   schedule:
-    - cron: "23 */2 * * *"
+    - cron: "41 */6 * * *"
   workflow_dispatch:
-  repository_dispatch:
-    types: [naujas-leidinys]
 
 permissions:
   contents: write
@@ -22,23 +23,13 @@ jobs:
       - uses: actions/checkout@v4
       - name: Ar yra nauju leidiniu
         id: check
-        env:
-          IHAK_KEY: ${{ secrets.IHAK_KEY }}
         run: |
           python3 - <<'PY'
-          import json, os, urllib.request
-          import sys, urllib.error
-          url = "https://infolaikas.lt/wp-json/ihak/v1/ocr-manifest?key=" + os.environ["IHAK_KEY"]
-          ua = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
-          try:
-              man = json.loads(urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": ua, "Accept": "application/json"}), timeout=60).read())
-          except urllib.error.HTTPError as e:
-              body = e.read()[:400].decode("utf-8", "ignore")
-              print("Svetaine atsake klaida", e.code, "| serveris:", e.headers.get("Server"), "|", body)
-              sys.exit(1)
+          import json, os
+          man = json.load(open("manifest.json")) if os.path.exists("manifest.json") else {"leaflets": []}
           state = json.load(open("state.json")) if os.path.exists("state.json") else {}
           new = [l for l in man.get("leaflets", []) if state.get(l["id"]) != l["sig"]]
-          print("Nauju leidiniu:", len(new))
+          print("Leidiniu:", len(man.get("leaflets", [])), "nauju:", len(new))
           open(os.environ["GITHUB_OUTPUT"], "a").write("new=%d\n" % len(new))
           PY
       - name: Idiegti Tesseract
@@ -49,14 +40,14 @@ jobs:
           pip install -q pillow
       - name: Nuskaityti
         if: steps.check.outputs.new != '0'
-        env:
-          IHAK_KEY: ${{ secrets.IHAK_KEY }}
         run: python3 ocr.py
-      - name: Issaugoti busena
+      - name: Issaugoti rezultatus
         if: steps.check.outputs.new != '0'
         run: |
           git config user.name "infolaikas-ocr"
           git config user.email "ocr@users.noreply.github.com"
-          git add state.json
-          git diff --cached --quiet || git commit -m "Busena atnaujinta"
-          git push
+          git add -A state.json results
+          git diff --cached --quiet && exit 0
+          git commit -m "Nuskaityti leidiniai"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
+          exit 1
