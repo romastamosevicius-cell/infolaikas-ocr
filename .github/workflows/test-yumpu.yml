@@ -1,0 +1,10 @@
+name: Yumpu testas
+on: workflow_dispatch
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          for p in 1 2 32 33 34 60 200; do curl -s -A "Mozilla/5.0" -o p$p.jpg -w "p$p %{http_code} %{size_download} %{content_type}\n" https://img.yumpu.com/71335572/$p/1132x1600/x.jpg; md5sum p$p.jpg | cut -c1-8; done
+          curl -s -A "Mozilla/5.0" -o e.html https://www.yumpu.com/lt/embed/view/at3RTXuyrcfFi0DZ
+          grep -oiE '.{0,60}(32|page_count|pages|seiten).{0,60}' e.html | grep -iE 'page|32' | head -15
