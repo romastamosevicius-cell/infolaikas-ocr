@@ -1,30 +1,29 @@
 UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
 mkdir -p /tmp/pr
 i=0
-for u in https://vynoteka.lt/akcijos https://vynoteka.lt/gerimu-leidinys-2026-24 https://www.ciamarket.lt/akciju-leidinys/ https://expressmarket.lt/akcijos/ https://gruste.lt/leidiniai https://www.elimart.lt/leidiniai https://gulbele.lt/leidiniai https://gulbele.lt/leidiniai/gulbeles-krautuves-leidinys-nr-22-2026; do
-  i=$((i+1)); echo "=== $i $u"
-  curl -sL -m 30 -A "$UA" -o /tmp/pr/$i.html "$u"
+for u in https://vynoteka.lt/akcijos https://vynoteka.lt/gerimu-leidinys-2026-24 https://vynoteka.lt/nr-24-kainos-galioja-2026-11-23-2026-12-06 https://expressmarket.lt/akcijos/ https://gulbele.lt/leidiniai https://online.fliphtml5.com/xntmg/holy/javascript/config.js https://www.elimart.lt/leidiniai; do
+  i=$((i+1)); echo "=== $i $u"; curl -sL -m 30 -A "$UA" -o /tmp/pr/$i.html -w "code=%{http_code}\n" "$u"
 done
 python3 - <<'PY'
 import re,html
-def ctx(t,pat,w=350,n=6):
-    out=[]
-    for m in list(re.finditer(pat,t,re.I))[:n]:
-        s=t[max(0,m.start()-w):m.end()+w]; s=re.sub(r'\s+',' ',s); out.append(s)
-    return out
 F=lambda i: open(f'/tmp/pr/{i}.html',encoding='utf-8',errors='replace').read()
-print('#1 vynoteka akcijos'); [print('  >',x) for x in ctx(F(1),r'gerimu-leidinys-2026-24|ziemos-katalogas',300,4)]
-t=F(2); print('#2 vyno leaflet');
-[print('  >',x) for x in ctx(t,r'\.pdf|\.jpg|\.webp|flip|issuu|data-src|iframe|pages|leidinys-page',200,12)]
-print('#3 cia'); [print('  >',x) for x in ctx(F(3),r'fliphtml5|leidin|galioja|\d{4}\.\d\d\.\d\d',250,6)]
-print('#4 express'); [print('  >',x) for x in ctx(F(4),r'\.pdf',500,4)]
-print('#5 gruste'); [print('  >',x) for x in ctx(F(5),r'\.pdf',300,6)]
-t=F(6); print('#6 elimart');
-for h in re.findall(r'<h[1-4][^>]*>(.*?)</h[1-4]>',t,re.S)[:30]: print('  H',re.sub('<[^>]+>','',h).strip()[:120])
-[print('  >',x) for x in ctx(t,r'0001-1920w|leidinys|galioja',300,6)]
-t=F(7); print('#7 gulbele list');
-[print('  >',x) for x in ctx(t,r'data-url=',400,4)]
-t=F(8); print('#8 gulbele leaflet');
-for h in re.findall(r'<h[1-4][^>]*>(.*?)</h[1-4]>',t,re.S)[:10]: print('  H',re.sub('<[^>]+>','',h).strip()[:120])
-[print('  >',x) for x in ctx(t,r'/img/publications/|galioja|\.pdf',250,6)]
+t=html.unescape(F(1)); m=re.search(r'\[\{"url":"\\?/[^\]]*\]',t); print('#1',m.group(0)[:1500] if m else 'none')
+for k in (2,3):
+    t=F(k); m=re.search(r'<Flyer[^>]*>',t,re.S); print('#',k,html.unescape(m.group(0))[:1200] if m else 'noflyer')
+    for x in re.findall(r'<h1[^>]*>.*?</h1>',t,re.S)[:2]: print('  H1',re.sub(r'<[^>]+>|\s+',' ',x)[:200])
+    print('  img hosts',set(re.findall(r'https?://[^"\' ]+/(?:[^"\' /]+/)*328_slide_1\.jpg',t))|set(re.findall(r'https?://[^"\' ]+slide[^"\' ]*\.jpg',t)[:3]))
+    print('  any base',re.findall(r'(?:base-url|baseUrl|path|folder|dir)[=:]\s*"[^"]{0,150}"',html.unescape(t))[:5])
+t=F(4)
+for x in re.finditer(r'\.pdf',t):
+    s=re.sub(r'<[^>]+>',' ',t[max(0,x.start()-2500):x.start()]); print('#4 txt', re.sub(r'\s+',' ',s)[-600:]); break
+t=F(5)
+cards=re.findall(r'<div class="card">.*?</div>\s*</div>',t,re.S)
+print('#5 cards',len(cards))
+for c in re.findall(r'<h5 class="card-title">(.*?)</h5>\s*<p class="card-text">(.*?)</p>',t,re.S): print('  ',c[0].strip(),'|',c[1].strip())
+print('  imgs',len(re.findall(r'/img/publications/[^"]+\.jpg',t)), re.findall(r'data-group="([^"]*)"',t)[:3])
+t=F(6); m=re.search(r'"title":"[^"]*"',t); print('#6',m.group(0) if m else 'none', re.search(r'"pageCount":\d+',t))
+t=F(7)
+for m in re.finditer(r'Elimart Tau leidinys&nbsp;\s*<br/>([\d.\- ]+)',t):
+    seg=t[m.end():m.end()+6000]; p=re.search(r'href="(https://irp[^"]+\.pdf)"',seg); print('#7',m.group(1),p.group(1) if p else None); 
+    if m.start()>200000: break
 PY
