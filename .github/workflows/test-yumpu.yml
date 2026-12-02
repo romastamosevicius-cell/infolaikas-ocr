@@ -5,6 +5,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          for p in 1 2 32 33 34 60 200; do curl -s -A "Mozilla/5.0" -o p$p.jpg -w "p$p %{http_code} %{size_download} %{content_type}\n" https://img.yumpu.com/71335572/$p/1132x1600/x.jpg; md5sum p$p.jpg | cut -c1-8; done
-          curl -s -A "Mozilla/5.0" -o e.html https://www.yumpu.com/lt/embed/view/at3RTXuyrcfFi0DZ
-          grep -oiE '.{0,60}(32|page_count|pages|seiten).{0,60}' e.html | grep -iE 'page|32' | head -15
+          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+          for r in "https://www.yumpu.com/lt/embed/view/at3RTXuyrcfFi0DZ" "https://www.norfa.lt/" ""; do
+            for u in https://img.yumpu.com/71335572/2/1132x1600/norfa524-web1.jpg "https://img.yumpu.com/71335572/2/1132x1600/norfa524-web1.jpg?quality=85" https://img.yumpu.com/71335572/2/500x708/norfa524-web1.jpg; do
+              curl -s -A "$UA" -H "Accept: image/avif,image/webp,image/*,*/*;q=0.8" ${r:+-e "$r"} -o p.jpg -w "ref=[$r] %{http_code} %{size_download} $u\n" "$u"
+            done
+          done
