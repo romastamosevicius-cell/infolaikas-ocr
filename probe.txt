@@ -1,28 +1,37 @@
-## 2 285144
- pat \.pdf 0
- pat <iframe[^>]*> 1
-     575px) { .publications-select { max-width: 150px; } } </style> </head> <body> <noscript> <!-- Google Tag Manager (noscript) --> <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WXKG3KT" height="0" width="0" style="display:none;visibility:hidden"></iframe> <!-- End Google Tag Manager (noscript) --> <div class="noscript-warning"> <div class="modal modal--default"> <div class="modal__container"> <div class="modal__inner"> <di
- pat slide 21
- pat publication 53
-    %; min-height: auto; } #app__header, #app__main, #app__footer { flex: 1; } </style> <style> @media (max-width: 575px) { .publications-select { max-width: 150px; } } </style> </head> <body> <noscript> <!-- Google Tag Manager (noscript) --> <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WXKG3KT" he
-     <div class="col col-auto ml-auto"> <div class="d-none d-lg-block"> <ul class="tabs-list tabs-list--publications-funnel"> <li class="tabs-list__item"> 
-     <li class="tabs-list__item"> <a href="/nr-24-kainos-galioja-2026-11-23-2026-12-06" class="tab tab--publications-funnel "> Maisto leidinys </a> </li> 
- pat flyer 2
-     </div> </component> <main id="app__main" ref="appMain" :style="[ headerHeightMax ? { marginTop: `${headerHeightMax}px` } : null]"> <Flyer pages="["328_slide_1.jpg","328_slide_2.jpg","328_slide_3.jpg","328_slide_4.jpg","328_slide_5.jpg","328_slide_6.jpg","328_slide_7.jpg","328_slide_8.jpg","328_slide_9
-    bd08ee0b828a" back-cover="https://vynoteka.lt/cdn/media/image/397/2480/0?s=03df11ad3521f936d9060295e611846d3fd17c32fd6ee8c9ac7b8ec9e6933738" ></Flyer> </main> </div> <chat-gpt></chat-gpt> </div> <script type="text/javascrip
- pat issuu|fliphtml|yumpu|calameo|heyzine|publuu 0
- scripts ['/build/runtime.e482adc2.js', '/build/2505.8c0a8340.js', '/build/6376.fd879deb.js', '/build/9770.441f1cd8.js', '/build/page.1c0808d6.js']
-## 3 286094
- pat \.pdf 2
-    Max ? { marginTop: `${headerHeightMax}px` } : null]"> <div class="flip-book-container1" src="/upload/media/9d4ec94a9694d3ea83d410ff719e3bb1343895db_6afbf4af926de.pdf"> <i class="fa fa-pencil"></i> </div> </main> </div> <chat-gpt>
-    cher-v2.js";var t=document.getElementsByTagName("script")[0];t.parentNode.insertBefore(e,t)}(); </script> <script type="text/javascript"> window.PDFJS_LOCALE = { pdfJsWorker: '/3dflip/js/pdf.worker.js', pdfJsCMapUrl: 'cmaps' }; </script> <script src="/3dflip/js/jquery.min.js"></script> <script src="/3dflip/js/html2canvas.min.js
- pat <iframe[^>]*> 1
-     575px) { .publications-select { max-width: 150px; } } </style> </head> <body> <noscript> <!-- Google Tag Manager (noscript) --> <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WXKG3KT" height="0" width="0" style="display:none;visibility:hidden"></iframe> <!-- End Google Tag Manager (noscript) --> <div class="noscript-warning"> <div class="modal modal--default"> <div class="modal__container"> <div class="modal__inner"> <di
- pat slide 0
- pat publication 53
-     position: absolute; top: 0; bottom: 0; left: 0; right: 0; } </style> <style> @media (max-width: 575px) { .publications-select { max-width: 150px; } } </style> </head> <body> <noscript> <!-- Google Tag Manager (noscript) --> <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WXKG3KT" he
-     <div class="col col-auto ml-auto"> <div class="d-none d-lg-block"> <ul class="tabs-list tabs-list--publications-funnel"> <li class="tabs-list__item"> 
-     <li class="tabs-list__item"> <a href="/nr-24-kainos-galioja-2026-11-23-2026-12-06" class="tab tab--publications-funnel is-active"> Maisto leidinys </a> </li> 
- pat flyer 0
- pat issuu|fliphtml|yumpu|calameo|heyzine|publuu 0
- scripts ['/build/runtime.e482adc2.js', '/build/2505.8c0a8340.js', '/build/6376.fd879deb.js', '/build/9770.441f1cd8.js', '/build/page.1c0808d6.js', '/3dflip/js/jquery.min.js', '/3dflip/js/html2canvas.min.js', '/3dflip/js/three.min.js', '/3dflip/js/pdf.min.js', '/3dflip/js/pdf.worker.js', '/3dflip/js/3dflipbook.js']
+=== https://vynoteka.lt/
+<img src="/build/assets/images/vynoteka.svg" alt="vynoteka" class="brand-logo" v-img-loading-lazy>
+<img src="/build/assets/images/logos/banks/grayscale/citadele.svg" width="53" alt="citadele" v-img-loading-lazy>
+<img src="/build/assets/images/logos/banks/grayscale/luminor.svg" width="81" alt="luminor" v-img-loading-lazy>
+<meta name="theme-color" content="#ffffff">
+src="/build/assets/images/logos/banks/grayscale/artea.png"
+src="/build/assets/images/logos/banks/grayscale/citadele.svg"
+src="/build/assets/images/logos/banks/grayscale/luminor.svg"
+src="/build/assets/images/logos/banks/grayscale/maestro.svg"
+=== https://www.ciamarket.lt/
+<img id="navbar-logo" src="https://www.ciamarket.lt/logotipas_kaledinis.webp?v=1796213816" alt="navbar logo">
+<img class="card-logo" src="build/website/images/card-icon.png" alt="">
+<img class="card-logo me-2" src="build/website/images/card-icon.png" style="height:30px; width:auto" alt="">
+<meta property="og:image" content="https://www.ciamarket.lt/logotipas.png">
+<meta property="og:image:width" content="200" />
+src="https://www.ciamarket.lt/img/gerakaina/logo_gk1.png"
+src="https://www.ciamarket.lt/img/logo.png"
+src="https://www.ciamarket.lt/img/soc_logo/Facebook_Logo_Primary.png"
+src="https://www.ciamarket.lt/img/soc_logo/Instagram_Glyph_Gradient.png"
+=== https://expressmarket.lt/
+<img src="https://expressmarket.lt/wp-content/uploads/2021/12/logotipas.png" width="273" height="71" class="img-fluid" alt="Express Market" loading="eager" decoding="async" fetchpriority="high">
+src="https://expressmarket.lt/wp-content/uploads/2021/12/logotipas.png"
+=== https://gruste.lt/
+<img src="/files/logo.png" alt="Grūstė" title="Grūstė">
+<img src="/files/restaurants/Restoranas_pekinas_logo.png" alt="#"/>
+<meta property="og:image" content="https://gruste.lt/files/logo_300.jpg">
+src="/files/logo.png"
+src="/files/restaurants/Restoranas_pekinas_logo.png"
+=== https://gulbele.lt/
+<img class="logo img-responsive" src="https://gulbele.lt/img/logo-1793972205.jpg" alt="Gulbele">
+src="https://gulbele.lt/img/logo-1793972205.jpg"
+=== https://www.elimart.lt/
+<img src="https://irp.cdn-website.com//75553b5e/dms3rep/multi/opt/elimart-logo-161w.png" id="1808286932" class="" data-dm-image-path="https://irp-cdn.multiscreensite.com/75553b5e/dms3rep/multi/elimart-logo.png" alt="Elimart logotipas" onerror="handleImageLoadError(this)" height="42.84375" width="134.640625"/>
+<img src="https://irp.cdn-website.com//75553b5e/dms3rep/multi/opt/tausistema-logo%402x-170w.png" id="1552732014" class="" alt="Tausistema logotipas" data-dm-image-path="https://irp-cdn.multiscreensite.com/75553b5e/dms3rep/multi/tausistema-logo%402x.png" onerror="handleImageLoadError(this)" height="41.265625" width="142.0"/>
+<meta property="og:image" content="https://irp.cdn-website.com/75553b5e/dms3rep/multi/opt/elimart-TAU-prekybos-centras-open-graph-1920w.jpeg"/>
+src="https://irp.cdn-website.com//75553b5e/dms3rep/multi/opt/elimart-logo-161w.png"
+src="https://irp.cdn-website.com//75553b5e/dms3rep/multi/opt/tausistema-logo%402x-170w.png"
