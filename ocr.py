@@ -14,6 +14,7 @@ from PIL import Image, ImageOps
 STATE = "state.json"
 MANIFEST = "manifest.json"
 OUT = "results"
+IMG = "pages"
 BUDGET = int(os.environ.get("IHAK_BUDGET", "2400"))
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
 
@@ -70,6 +71,10 @@ def main():
     for f in os.listdir(OUT):
         if f not in keep:
             os.remove(os.path.join(OUT, f))
+    if os.path.isdir(IMG):
+        for f in os.listdir(IMG):
+            if f + ".json" not in keep:
+                subprocess.run(["rm", "-rf", os.path.join(IMG, f)])
     todo = sorted([l for l in leaflets if state.get(l["id"]) != l["sig"]], key=lambda l: len(l["pages"]))
     print(f"Leidiniu: {len(leaflets)}, nauju: {len(todo)}", flush=True)
     t0 = time.time()
@@ -93,14 +98,24 @@ def main():
 
         src = list(enumerate(l["pages"], 1))
         tmpd = None
+        imgs = 0
         if l.get("pdf"):
             tmpd = tempfile.mkdtemp()
             try:
                 with open(os.path.join(tmpd, "l.pdf"), "wb") as fh:
                     fh.write(fetch_any(l["pdf"], ref))
-                subprocess.run(["pdftoppm", "-r", "110", "-jpeg", os.path.join(tmpd, "l.pdf"), os.path.join(tmpd, "p")], check=True, timeout=900)
+                subprocess.run(["pdftoppm", "-r", "130", "-jpeg", os.path.join(tmpd, "l.pdf"), os.path.join(tmpd, "p")], check=True, timeout=900)
                 files = sorted([x for x in os.listdir(tmpd) if x.startswith("p") and x.endswith(".jpg")], key=lambda x: int(x[2:-4]))
                 src = [(i, [os.path.join(tmpd, x)]) for i, x in enumerate(files, 1)]
+                d = os.path.join(IMG, rid(l["id"]))
+                subprocess.run(["rm", "-rf", d])
+                os.makedirs(d, exist_ok=True)
+                for i, x in enumerate(files, 1):
+                    im = Image.open(os.path.join(tmpd, x)).convert("RGB")
+                    if im.width > 1200:
+                        im = im.resize((1200, int(im.height * 1200 / im.width)), Image.LANCZOS)
+                    im.save(os.path.join(d, f"{i}.jpg"), quality=78, optimize=True, progressive=True)
+                imgs = len(files)
             except Exception as e:
                 print(f"  PDF klaida: {e}", flush=True)
                 src = []
@@ -119,7 +134,7 @@ def main():
                 print(f"  psl. {n}: {last}")
             pages.append({"n": n, "text": text})
         print(f"{l['chain']} | {l['title']}: {len(pages) - errs}/{len(pages)} psl., {int(time.time() - t0)} s", flush=True)
-        json.dump({"id": l["id"], "sig": l["sig"], "errors": errs, "t": int(time.time()), "pages": pages}, open(os.path.join(OUT, rid(l["id"]) + ".json"), "w"), ensure_ascii=False)
+        json.dump({"id": l["id"], "sig": l["sig"], "errors": errs, "t": int(time.time()), "img": imgs, "pages": pages}, open(os.path.join(OUT, rid(l["id"]) + ".json"), "w"), ensure_ascii=False)
         if errs == 0:
             state[l["id"]] = l["sig"]
             tmp = l.get("tmp") or ""
@@ -133,7 +148,7 @@ def main():
 def save(msg):
     if not os.environ.get("GITHUB_ACTIONS"):
         return
-    subprocess.run(["git", "add", "-A", STATE, OUT] + (["norfa"] if os.path.isdir("norfa") else []))
+    subprocess.run(["git", "add", "-A", STATE, OUT] + ([IMG] if os.path.isdir(IMG) else []))
     if subprocess.run(["git", "diff", "--cached", "--quiet"]).returncode == 0:
         return
     subprocess.run(["git", "commit", "-q", "-m", "Nuskaityta: " + msg])
