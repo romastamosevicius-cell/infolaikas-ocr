@@ -6,3 +6,4 @@ for u in https://vynoteka.lt/akcijos https://vynoteka.lt/gerimu-leidinys-2026-24
   i=$((i+1)); echo "=== $i $u"
   curl -sL -m 30 -A "$UA" -o pr/$i.html -D pr/$i.h -w "code=%{http_code} final=%{url_effective} size=%{size_download}\n" "$u"
 done
+# 1796213347
