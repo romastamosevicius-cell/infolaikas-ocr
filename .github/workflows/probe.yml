@@ -14,4 +14,4 @@ jobs:
       - run: bash probe.sh > probe.txt 2>&1 || true
       - run: |
           git config user.name probe; git config user.email probe@x
-          git add -A; git commit -m probe-out; git push origin HEAD:probe
+          git add probe.txt; git commit -m probe-out; git push origin HEAD:probe
