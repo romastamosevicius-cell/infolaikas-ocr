@@ -22,6 +22,9 @@ os.environ["OMP_THREAD_LIMIT"] = "1"
 
 
 def fetch(url, ref):
+    if not url.startswith("http"):
+        with open(url, "rb") as fh:
+            return fh.read()
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Referer": ref, "Accept": "image/avif,image/webp,image/*,*/*;q=0.8"})
     with urllib.request.urlopen(req, timeout=30) as r:
         return r.read()
@@ -95,6 +98,9 @@ def main():
         json.dump({"id": l["id"], "sig": l["sig"], "errors": errs, "t": int(time.time()), "pages": pages}, open(os.path.join(OUT, rid(l["id"]) + ".json"), "w"), ensure_ascii=False)
         if errs == 0:
             state[l["id"]] = l["sig"]
+            tmp = l.get("tmp") or ""
+            if tmp.startswith("norfa/") and os.path.isdir(tmp):
+                subprocess.run(["git", "rm", "-r", "-q", "--ignore-unmatch", tmp])
         json.dump(state, open(STATE, "w"), indent=1, sort_keys=True)
         save(l["title"])
     json.dump(state, open(STATE, "w"), indent=1, sort_keys=True)
@@ -103,7 +109,7 @@ def main():
 def save(msg):
     if not os.environ.get("GITHUB_ACTIONS"):
         return
-    subprocess.run(["git", "add", "-A", STATE, OUT])
+    subprocess.run(["git", "add", "-A", STATE, OUT] + (["norfa"] if os.path.isdir("norfa") else []))
     if subprocess.run(["git", "diff", "--cached", "--quiet"]).returncode == 0:
         return
     subprocess.run(["git", "commit", "-q", "-m", "Nuskaityta: " + msg])
