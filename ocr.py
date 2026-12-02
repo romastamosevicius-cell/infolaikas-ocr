@@ -21,6 +21,12 @@ UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like 
 os.environ["OMP_THREAD_LIMIT"] = "1"
 
 
+def fetch_any(url, ref):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Referer": ref})
+    with urllib.request.urlopen(req, timeout=120) as r:
+        return r.read()
+
+
 def fetch(url, ref):
     if not url.startswith("http"):
         with open(url, "rb") as fh:
@@ -85,8 +91,26 @@ def main():
                     last = str(e)
             return n, None, last
 
+        src = list(enumerate(l["pages"], 1))
+        tmpd = None
+        if l.get("pdf"):
+            tmpd = tempfile.mkdtemp()
+            try:
+                with open(os.path.join(tmpd, "l.pdf"), "wb") as fh:
+                    fh.write(fetch_any(l["pdf"], ref))
+                subprocess.run(["pdftoppm", "-r", "110", "-jpeg", os.path.join(tmpd, "l.pdf"), os.path.join(tmpd, "p")], check=True, timeout=900)
+                files = sorted([x for x in os.listdir(tmpd) if x.startswith("p") and x.endswith(".jpg")], key=lambda x: int(x[2:-4]))
+                src = [(i, [os.path.join(tmpd, x)]) for i, x in enumerate(files, 1)]
+            except Exception as e:
+                print(f"  PDF klaida: {e}", flush=True)
+                src = []
         with ThreadPoolExecutor(max_workers=4) as ex:
-            out = list(ex.map(one, enumerate(l["pages"], 1)))
+            out = list(ex.map(one, src))
+        if tmpd:
+            subprocess.run(["rm", "-rf", tmpd])
+        if not out:
+            print(f"{l['chain']} | {l['title']}: nepavyko", flush=True)
+            continue
         pages, errs = [], 0
         for n, text, last in out:
             if text is None:

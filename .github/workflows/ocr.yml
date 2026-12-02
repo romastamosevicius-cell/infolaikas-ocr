@@ -36,7 +36,7 @@ jobs:
         if: steps.check.outputs.new != '0'
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-lit > /dev/null
+          sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-lit poppler-utils > /dev/null
           pip install -q pillow
       - name: Nuskaityti
         if: steps.check.outputs.new != '0'
