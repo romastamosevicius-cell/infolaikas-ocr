@@ -1,36 +1,28 @@
-=== 1 https://vynoteka.lt/akcijos
-code=200
-=== 2 https://vynoteka.lt/gerimu-leidinys-2026-24
-code=200
-=== 3 https://vynoteka.lt/nr-24-kainos-galioja-2026-11-23-2026-12-06
-code=200
-=== 4 https://expressmarket.lt/akcijos/
-code=200
-=== 5 https://gulbele.lt/leidiniai
-code=200
-=== 6 https://online.fliphtml5.com/xntmg/holy/javascript/config.js
-code=200
-=== 7 https://www.elimart.lt/leidiniai
-code=200
-#1 [{"url":"\/kalediniu-rinkiniu-katalogas-2026","label":"Kal\u0117dini\u0173 rinkini\u0173 katalogas 2026","labelSecondary":"Kal\u0117dini\u0173 rinkini\u0173 katalogas 2026","viewAsPdf":false,"video":false},{"url":"\/nr-24-kainos-galioja-2026-11-23-2026-12-06","label":"Maisto leidinys","labelSecondary":"Maisto leidinys","viewAsPdf":false,"video":false},{"url":"\/ziemos-katalogas-2026","label":"\u017diemos katalogas 2026","labelSecondary":"\u017diemos katalogas 2026","viewAsPdf":false,"video":true},{"url":"\/gerimu-leidinys-2026-24","label":"G\u0117rim\u0173 leidinys","labelSecondary":"G\u0117rim\u0173 leidinys","viewAsPdf":true,"video":false}]
-# 2 <Flyer pages="["328_slide_1.jpg","328_slide_2.jpg","328_slide_3.jpg","328_slide_4.jpg","328_slide_5.jpg","328_slide_6.jpg","328_slide_7.jpg","328_slide_8.jpg","328_slide_9.jpg","328_slide_10.jpg","328_slide_11.jpg","328_slide_12.jpg","328_slide_13.jpg","328_slide_14.jpg","328_slide_15.jpg","328_slide_16.jpg","328_slide_17.jpg","328_slide_18.jpg","328_slide_19.jpg","328_slide_20.jpg","328_slide_21.jpg"]"
-           first-single
-                            front-cover="https://vynoteka.lt/cdn/media/image/396/2480/0?s=c3a78aa5dbe950dc8d210bc9949a6ea23f63806c7de79aa72bc5bd08ee0b828a"
-                                        back-cover="https://vynoteka.lt/cdn/media/image/397/2480/0?s=03df11ad3521f936d9060295e611846d3fd17c32fd6ee8c9ac7b8ec9e6933738"
-                >
-  img hosts set()
-  any base ['path="Layouts/"']
-# 3 noflyer
-  img hosts set()
-  any base ['path="Layouts/"']
-#4 txt > NAUJAUSIAS AKCIJŲ LEIDINYS Peržiūrėti leidinį Pasiūlymai galioja: 2026.11.15- 2026.12.05 Peržiūrėti leidinį <a href="https://expressmarket.lt/wp-content/uploads/2026/11/2026-11-15-12-05-web
-#5 cards 2
-   <a href="/leidiniai/Aibės leidinys nr. 23">
-								Aibės leidinys Nr. 23
-							</a> | 2026-11-26 - 2026-12-15
-   <a href="/leidiniai/gulbeles-krautuves-leidinys-nr-22-2026">
-								Gulbelės leidinys Nr. 22
-							</a> | 2026-11-19 - 2026-12-02
-  imgs 26 ['album-0', 'album-0', 'album-0']
-#6 "title":"ČIA MARKET akcijų leidinys 2026 11 24 - 2026 12 07" <re.Match object; span=(19785, 19799), match='"pageCount":18'>
-#7 2026.11.03-2026.12.06 https://irp.cdn-website.com/75553b5e/files/uploaded/Elimart+Tau+Nr.11-7f7694c4.pdf
+## 2 285144
+ pat \.pdf 0
+ pat <iframe[^>]*> 1
+     575px) { .publications-select { max-width: 150px; } } </style> </head> <body> <noscript> <!-- Google Tag Manager (noscript) --> <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WXKG3KT" height="0" width="0" style="display:none;visibility:hidden"></iframe> <!-- End Google Tag Manager (noscript) --> <div class="noscript-warning"> <div class="modal modal--default"> <div class="modal__container"> <div class="modal__inner"> <di
+ pat slide 21
+ pat publication 53
+    %; min-height: auto; } #app__header, #app__main, #app__footer { flex: 1; } </style> <style> @media (max-width: 575px) { .publications-select { max-width: 150px; } } </style> </head> <body> <noscript> <!-- Google Tag Manager (noscript) --> <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WXKG3KT" he
+     <div class="col col-auto ml-auto"> <div class="d-none d-lg-block"> <ul class="tabs-list tabs-list--publications-funnel"> <li class="tabs-list__item"> 
+     <li class="tabs-list__item"> <a href="/nr-24-kainos-galioja-2026-11-23-2026-12-06" class="tab tab--publications-funnel "> Maisto leidinys </a> </li> 
+ pat flyer 2
+     </div> </component> <main id="app__main" ref="appMain" :style="[ headerHeightMax ? { marginTop: `${headerHeightMax}px` } : null]"> <Flyer pages="["328_slide_1.jpg","328_slide_2.jpg","328_slide_3.jpg","328_slide_4.jpg","328_slide_5.jpg","328_slide_6.jpg","328_slide_7.jpg","328_slide_8.jpg","328_slide_9
+    bd08ee0b828a" back-cover="https://vynoteka.lt/cdn/media/image/397/2480/0?s=03df11ad3521f936d9060295e611846d3fd17c32fd6ee8c9ac7b8ec9e6933738" ></Flyer> </main> </div> <chat-gpt></chat-gpt> </div> <script type="text/javascrip
+ pat issuu|fliphtml|yumpu|calameo|heyzine|publuu 0
+ scripts ['/build/runtime.e482adc2.js', '/build/2505.8c0a8340.js', '/build/6376.fd879deb.js', '/build/9770.441f1cd8.js', '/build/page.1c0808d6.js']
+## 3 286094
+ pat \.pdf 2
+    Max ? { marginTop: `${headerHeightMax}px` } : null]"> <div class="flip-book-container1" src="/upload/media/9d4ec94a9694d3ea83d410ff719e3bb1343895db_6afbf4af926de.pdf"> <i class="fa fa-pencil"></i> </div> </main> </div> <chat-gpt>
+    cher-v2.js";var t=document.getElementsByTagName("script")[0];t.parentNode.insertBefore(e,t)}(); </script> <script type="text/javascript"> window.PDFJS_LOCALE = { pdfJsWorker: '/3dflip/js/pdf.worker.js', pdfJsCMapUrl: 'cmaps' }; </script> <script src="/3dflip/js/jquery.min.js"></script> <script src="/3dflip/js/html2canvas.min.js
+ pat <iframe[^>]*> 1
+     575px) { .publications-select { max-width: 150px; } } </style> </head> <body> <noscript> <!-- Google Tag Manager (noscript) --> <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WXKG3KT" height="0" width="0" style="display:none;visibility:hidden"></iframe> <!-- End Google Tag Manager (noscript) --> <div class="noscript-warning"> <div class="modal modal--default"> <div class="modal__container"> <div class="modal__inner"> <di
+ pat slide 0
+ pat publication 53
+     position: absolute; top: 0; bottom: 0; left: 0; right: 0; } </style> <style> @media (max-width: 575px) { .publications-select { max-width: 150px; } } </style> </head> <body> <noscript> <!-- Google Tag Manager (noscript) --> <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WXKG3KT" he
+     <div class="col col-auto ml-auto"> <div class="d-none d-lg-block"> <ul class="tabs-list tabs-list--publications-funnel"> <li class="tabs-list__item"> 
+     <li class="tabs-list__item"> <a href="/nr-24-kainos-galioja-2026-11-23-2026-12-06" class="tab tab--publications-funnel is-active"> Maisto leidinys </a> </li> 
+ pat flyer 0
+ pat issuu|fliphtml|yumpu|calameo|heyzine|publuu 0
+ scripts ['/build/runtime.e482adc2.js', '/build/2505.8c0a8340.js', '/build/6376.fd879deb.js', '/build/9770.441f1cd8.js', '/build/page.1c0808d6.js', '/3dflip/js/jquery.min.js', '/3dflip/js/html2canvas.min.js', '/3dflip/js/three.min.js', '/3dflip/js/pdf.min.js', '/3dflip/js/pdf.worker.js', '/3dflip/js/3dflipbook.js']
