@@ -30,7 +30,8 @@ jobs:
           state = json.load(open("state.json")) if os.path.exists("state.json") else {}
           new = [l for l in man.get("leaflets", []) if state.get(l["id"]) != l["sig"]]
           print("Leidiniu:", len(man.get("leaflets", [])), "nauju:", len(new))
-          open(os.environ["GITHUB_OUTPUT"], "a").write("new=%d\n" % len(new))
+          flip = any(l.get("flip") for l in new)
+          open(os.environ["GITHUB_OUTPUT"], "a").write("new=%d\nflip=%d\n" % (len(new), 1 if flip else 0))
           PY
       - name: Idiegti Tesseract
         if: steps.check.outputs.new != '0'
@@ -38,6 +39,11 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-lit poppler-utils > /dev/null
           pip install -q pillow
+      - name: Idiegti narsykle (FlipHTML5)
+        if: steps.check.outputs.flip == '1'
+        run: |
+          pip install -q playwright
+          python3 -m playwright install --with-deps chromium > /dev/null
       - name: Nuskaityti
         if: steps.check.outputs.new != '0'
         run: |

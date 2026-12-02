@@ -22,6 +22,23 @@ UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like 
 os.environ["OMP_THREAD_LIMIT"] = "1"
 
 
+def flip_pages(url):
+    from playwright.sync_api import sync_playwright
+    with sync_playwright() as p:
+        b = p.chromium.launch()
+        pg = b.new_page(user_agent=UA)
+        pg.goto(url, wait_until="networkidle", timeout=90000)
+        pg.wait_for_function("typeof fliphtml5_pages !== 'undefined' && fliphtml5_pages.length > 0", timeout=60000)
+        names = pg.evaluate("fliphtml5_pages.map(function(x){return x.n})")
+        b.close()
+    base = url if url.endswith("/") else url + "/"
+    out = []
+    for n in names:
+        n = n[0] if isinstance(n, list) else n
+        out.append(n if n.startswith("http") else base + n.lstrip("./"))
+    return out
+
+
 def fetch_any(url, ref):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Referer": ref})
     with urllib.request.urlopen(req, timeout=120) as r:
@@ -99,7 +116,30 @@ def main():
         src = list(enumerate(l["pages"], 1))
         tmpd = None
         imgs = 0
-        if l.get("pdf"):
+        if l.get("flip"):
+            tmpd = tempfile.mkdtemp()
+            try:
+                urls = flip_pages(l["flip"])
+                files = []
+                for i, u in enumerate(urls, 1):
+                    raw = fetch(u, l["flip"])
+                    p = os.path.join(tmpd, f"p-{i}.jpg")
+                    Image.open(io.BytesIO(raw)).convert("RGB").save(p, quality=92)
+                    files.append(f"p-{i}.jpg")
+                src = [(i, [os.path.join(tmpd, x)]) for i, x in enumerate(files, 1)]
+                d = os.path.join(IMG, rid(l["id"]))
+                subprocess.run(["rm", "-rf", d])
+                os.makedirs(d, exist_ok=True)
+                for i, x in enumerate(files, 1):
+                    im = Image.open(os.path.join(tmpd, x)).convert("RGB")
+                    if im.width > 1200:
+                        im = im.resize((1200, int(im.height * 1200 / im.width)), Image.LANCZOS)
+                    im.save(os.path.join(d, f"{i}.jpg"), quality=78, optimize=True, progressive=True)
+                imgs = len(files)
+            except Exception as e:
+                print(f"  FlipHTML5 klaida: {e}", flush=True)
+                src = []
+        elif l.get("pdf"):
             tmpd = tempfile.mkdtemp()
             try:
                 with open(os.path.join(tmpd, "l.pdf"), "wb") as fh:
