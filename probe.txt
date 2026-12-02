@@ -1,0 +1,78 @@
+=== https://www.promocashandcarry.lt/
+code=000 final=https://www.promocashandcarry.lt/ size=0
+grep: /tmp/p.html: No such file or directory
+=== https://www.vynoteka.lt/
+code=200 final=https://vynoteka.lt/ size=726092
+href="/akcijos"
+href="/gerimu-leidinys-2026-24"
+href="/gerimu-leidinys-2026-24?pdf=1"
+href="/kalediniu-rinkiniu-katalogas-2026"
+href="/ziemos-katalogas-2026"
+href="gerimu-leidinys-2026-24"
+href="https://vynoteka.lt/gerimu-leidinys-2026-24"
+href="https://vynoteka.lt/ziemos-katalogas-2026?video=1"
+=== https://www.ciamarket.lt/
+code=200 final=https://www.ciamarket.lt/ size=131367
+data-src="img/Akciju leidiniui/2.webp?1796212306"
+data-src="img/Akciju leidiniui/3.webp?1796212306"
+href="CM-katalogas"
+href="akciju-leidinys"
+href="https://www.ciamarket.lt/akciju-leidinys"
+href="leidinys.html"
+src="img/Akciju leidiniui/2.webp?1796212306"
+src="img/Akciju leidiniui/3.webp?1796212306"
+=== https://www.ciamarket.lt/leidiniai
+code=404 final=https://www.ciamarket.lt/leidiniai size=3165
+=== https://expressmarket.lt/
+code=200 final=https://expressmarket.lt/ size=86812
+href="https://expressmarket.lt/akcijos/"
+=== https://www.expressmarket.lt/
+code=200 final=https://expressmarket.lt/ size=86812
+href="https://expressmarket.lt/akcijos/"
+=== https://kubas.lt/
+code=503 final=https://kubas.lt/ size=3954
+=== https://www.kubas.lt/
+code=503 final=https://kubas.lt/ size=3954
+=== https://gruste.lt/
+code=200 final=https://gruste.lt/ size=26354
+href="/akcijos-zaidimai"
+href="/files/leidiniai/Leidiniai/Leidinys nr.34 12 01-10.pdf"
+href="/files/leidiniai/pigiau_nerasi/Skrajutė - pigiau nerasi 12 01 - 10.pdf"
+href="/leidiniai"
+href="https://issuu.com/gruste/docs/leidinys_nr.34_12_01-10"
+href="https://issuu.com/gruste/docs/skrajut_-_pigiau_nerasi_12_01_-_10"
+src="/files/leidiniai/Leidiniai/Leidinys nr.34 12 01-10_Page_01.jpg"
+src="/files/leidiniai/pigiau_nerasi/Skrajutė - pigiau nerasi 12 01 - 10_Page_1.jpg"
+=== https://www.gruste.lt/
+code=000 final=https://www.gruste.lt/ size=0
+href="/akcijos-zaidimai"
+href="/files/leidiniai/Leidiniai/Leidinys nr.34 12 01-10.pdf"
+href="/files/leidiniai/pigiau_nerasi/Skrajutė - pigiau nerasi 12 01 - 10.pdf"
+href="/leidiniai"
+href="https://issuu.com/gruste/docs/leidinys_nr.34_12_01-10"
+href="https://issuu.com/gruste/docs/skrajut_-_pigiau_nerasi_12_01_-_10"
+src="/files/leidiniai/Leidiniai/Leidinys nr.34 12 01-10_Page_01.jpg"
+src="/files/leidiniai/pigiau_nerasi/Skrajutė - pigiau nerasi 12 01 - 10_Page_1.jpg"
+=== https://elimart.lt/
+code=200 final=https://www.elimart.lt/ size=143768
+href="/akcijos"
+href="/leidiniai"
+href="https://irp.cdn-website.com/75553b5e/files/uploaded/Kandidatu_privatumo_politika.pdf"
+=== https://www.tau.lt/
+code=200 final=https://www.tau.lt/ size=27197
+=== https://gulbele.lt/
+code=200 final=https://gulbele.lt/ size=343011
+href="/leidiniai"
+href="https://gulbele.lt/leidiniai"
+=== https://www.gulbele.lt/
+code=200 final=https://gulbele.lt/ size=343011
+href="/leidiniai"
+href="https://gulbele.lt/leidiniai"
+=== https://koops.lt/
+code=000 final=https://koops.lt/ size=0
+href="/leidiniai"
+href="https://gulbele.lt/leidiniai"
+=== https://www.koops.lt/
+code=000 final=https://www.koops.lt/ size=0
+href="/leidiniai"
+href="https://gulbele.lt/leidiniai"
