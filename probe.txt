@@ -1,78 +1,229 @@
-=== https://www.promocashandcarry.lt/
-code=000 final=https://www.promocashandcarry.lt/ size=0
-grep: /tmp/p.html: No such file or directory
-=== https://www.vynoteka.lt/
-code=200 final=https://vynoteka.lt/ size=726092
-href="/akcijos"
+=== https://vynoteka.lt/gerimu-leidinys-2026-24
+code=200 final=https://vynoteka.lt/gerimu-leidinys-2026-24 size=285178 type=text/html; charset=UTF-8
+<title>Gėrimų leidinys
+href="https://vynoteka.lt/gerimu-leidinys-2026-24"
+=== https://vynoteka.lt/gerimu-leidinys-2026-24?pdf=1
+code=200 final=https://vynoteka.lt/gerimu-leidinys-2026-24?pdf=1 size=285191 type=text/html; charset=UTF-8
+<title>Gėrimų leidinys
+href="https://vynoteka.lt/gerimu-leidinys-2026-24"
+=== https://vynoteka.lt/akcijos
+code=200 final=https://vynoteka.lt/akcijos size=662953 type=text/html; charset=UTF-8
+<title>Specialūs pasiūlymai – parduotuvėse ir internetu - VYNOTEKA
 href="/gerimu-leidinys-2026-24"
 href="/gerimu-leidinys-2026-24?pdf=1"
 href="/kalediniu-rinkiniu-katalogas-2026"
 href="/ziemos-katalogas-2026"
-href="gerimu-leidinys-2026-24"
-href="https://vynoteka.lt/gerimu-leidinys-2026-24"
-href="https://vynoteka.lt/ziemos-katalogas-2026?video=1"
-=== https://www.ciamarket.lt/
-code=200 final=https://www.ciamarket.lt/ size=131367
-data-src="img/Akciju leidiniui/2.webp?1796212306"
-data-src="img/Akciju leidiniui/3.webp?1796212306"
-href="CM-katalogas"
-href="akciju-leidinys"
+=== https://www.ciamarket.lt/akciju-leidinys
+code=200 final=https://www.ciamarket.lt/akciju-leidinys/ size=57667 type=text/html; charset=UTF-8
+<title>ČIA MARKET - greita ir patogu!
 href="https://www.ciamarket.lt/akciju-leidinys"
 href="leidinys.html"
-src="img/Akciju leidiniui/2.webp?1796212306"
-src="img/Akciju leidiniui/3.webp?1796212306"
-=== https://www.ciamarket.lt/leidiniai
-code=404 final=https://www.ciamarket.lt/leidiniai size=3165
-=== https://expressmarket.lt/
-code=200 final=https://expressmarket.lt/ size=86812
-href="https://expressmarket.lt/akcijos/"
-=== https://www.expressmarket.lt/
-code=200 final=https://expressmarket.lt/ size=86812
-href="https://expressmarket.lt/akcijos/"
-=== https://kubas.lt/
-code=503 final=https://kubas.lt/ size=3954
-=== https://www.kubas.lt/
-code=503 final=https://kubas.lt/ size=3954
-=== https://gruste.lt/
-code=200 final=https://gruste.lt/ size=26354
-href="/akcijos-zaidimai"
+src="//static.fliphtml5.com/web/js/plugin/LightBox/js/fliphtml5-light-box-api-min.js"
+src="https://online.fliphtml5.com/xntmg/holy/#p=1"
+<iframe src="https://online.fliphtml5.com/xntmg/holy/#p=1"  seamless="seamless" scrolling="no" frameborder="0" allowtransparency="true" allowfullscreen="true" soundOff>
+=== https://www.ciamarket.lt/leidinys.html
+code=404 final=https://www.ciamarket.lt/leidinys.html size=3165 type=text/html
+<title>This Page Does Not Exist
+=== https://expressmarket.lt/akcijos/
+code=200 final=https://expressmarket.lt/akcijos/ size=56266 type=text/html; charset=UTF-8
+<title>Akcijos - Express Market
+href="https://expressmarket.lt/wp-content/uploads/2026/11/2026-11-15-12-05-web.pdf"
+src="https://expressmarket.lt/wp-content/uploads/2024/12/maps.jpg"
+=== https://gruste.lt/leidiniai
+code=200 final=https://gruste.lt/leidiniai size=26791 type=text/html; charset=UTF-8
+<title>Leidiniai | Grūstė
 href="/files/leidiniai/Leidiniai/Leidinys nr.34 12 01-10.pdf"
+href="/files/leidiniai/gerimu_gidas/Gerimu gidas Nr. 34 12.01- 12.10.pdf"
 href="/files/leidiniai/pigiau_nerasi/Skrajutė - pigiau nerasi 12 01 - 10.pdf"
 href="/leidiniai"
-href="https://issuu.com/gruste/docs/leidinys_nr.34_12_01-10"
-href="https://issuu.com/gruste/docs/skrajut_-_pigiau_nerasi_12_01_-_10"
-src="/files/leidiniai/Leidiniai/Leidinys nr.34 12 01-10_Page_01.jpg"
-src="/files/leidiniai/pigiau_nerasi/Skrajutė - pigiau nerasi 12 01 - 10_Page_1.jpg"
-=== https://www.gruste.lt/
-code=000 final=https://www.gruste.lt/ size=0
-href="/akcijos-zaidimai"
-href="/files/leidiniai/Leidiniai/Leidinys nr.34 12 01-10.pdf"
-href="/files/leidiniai/pigiau_nerasi/Skrajutė - pigiau nerasi 12 01 - 10.pdf"
+src="//e.issuu.com/embed.js"
+src="https://e.issuu.com/embed.html?d=gruste-gerimu-gidas&u=gruste"
+src="https://e.issuu.com/embed.html?d=leidinys_nr.34_12_01-10&u=gruste"
+src="https://e.issuu.com/embed.html?d=skrajut_-_pigiau_nerasi_12_01_-_10&u=gruste"
+<iframe title="Leidinys nr.34 12 01-10" allow="clipboard-write; autoplay; encrypted-media; fullscreen; picture-in-picture" sandbox="allow-top-navigation allow-top-navigation-by-user-activation allow-downloads allow-scripts allow-same-origin allow-popups allow-modals allow-popups-to-escape-sandbox allow-forms" allowfullscreen="true" style="position:absolute;border:none;width:100%;height:100%;left:0;right:0;top:0;bottom:0;" src="https://e.issuu.com/embed.html?d=leidinys_nr.34_12_01-10&u=gruste">
+<iframe title="Skrajutė - pigiau nerasi 12 01 - 10" allow="clipboard-write; autoplay; encrypted-media; fullscreen; picture-in-picture" sandbox="allow-top-navigation allow-top-navigation-by-user-activation allow-downloads allow-scripts allow-same-origin allow-popups allow-modals allow-popups-to-escape-sandbox allow-forms" allowfullscreen="true" style="position:absolute;border:none;width:100%;height:100%;left:0;right:0;top:0;bottom:0;" src="https://e.issuu.com/embed.html?d=skrajut_-_pigiau_nerasi_12_01_-_10&u=gruste">
+<iframe allow="clipboard-write" sandbox="allow-top-navigation allow-top-navigation-by-user-activation allow-downloads allow-scripts allow-same-origin allow-popups allow-modals allow-popups-to-escape-sandbox allow-forms" allowfullscreen="true" style="position:absolute;border:none;width:100%;height:100%;left:0;right:0;top:0;bottom:0;" src="https://e.issuu.com/embed.html?d=gruste-gerimu-gidas&u=gruste">
+=== https://www.elimart.lt/leidiniai
+code=200 final=https://www.elimart.lt/leidiniai size=1442094 type=text/html;charset=utf-8
+<title>Elimart, TAU specialių pasiūlymų  leidiniai
+data-src="https://irp.cdn-website.com/75553b5e/dms3rep/multi/opt/0-1920w.jpg"
+data-src="https://irp.cdn-website.com/75553b5e/dms3rep/multi/opt/0001-1920w.jpg"
+data-src="https://irp.cdn-website.com/75553b5e/dms3rep/multi/opt/0002-1920w.jpg"
+data-src="https://irp.cdn-website.com/75553b5e/dms3rep/multi/opt/0003-1920w.jpg"
+data-src="https://irp.cdn-website.com/75553b5e/dms3rep/multi/opt/0004-1920w.jpg"
+data-src="https://irp.cdn-website.com/75553b5e/dms3rep/multi/opt/0005-1920w.jpg"
+data-src="https://irp.cdn-website.com/75553b5e/dms3rep/multi/opt/0006-1920w.jpg"
+data-src="https://irp.cdn-website.com/75553b5e/dms3rep/multi/opt/0007-1920w.jpg"
+data-src="https://irp.cdn-website.com/75553b5e/dms3rep/multi/opt/0008-1920w.jpg"
+data-src="https://irp.cdn-website.com/75553b5e/dms3rep/multi/opt/0009-1920w.jpg"
+data-src="https://irp.cdn-website.com/75553b5e/dms3rep/multi/opt/0010-1920w.jpg"
+data-src="https://irp.cdn-website.com/75553b5e/dms3rep/multi/opt/0011-1920w.jpg"
+data-src="https://irp.cdn-website.com/75553b5e/dms3rep/multi/opt/0012-1920w.jpg"
+data-src="https://irp.cdn-website.com/75553b5e/dms3rep/multi/opt/0013-1920w.jpg"
+data-src="https://irp.cdn-website.com/75553b5e/dms3rep/multi/opt/0014-1920w.jpg"
+data-src="https://irp.cdn-website.com/75553b5e/dms3rep/multi/opt/0015-1920w.jpg"
+data-src="https://irp.cdn-website.com/75553b5e/dms3rep/multi/opt/0016-1920w.jpg"
+data-src="https://irp.cdn-website.com/75553b5e/dms3rep/multi/opt/01-01c58b49-1920w.jpg"
+data-src="https://irp.cdn-website.com/75553b5e/dms3rep/multi/opt/01-051a9648-1920w.jpg"
+data-src="https://irp.cdn-website.com/75553b5e/dms3rep/multi/opt/01-10e4b8f5-1920w.jpg"
+data-src="https://irp.cdn-website.com/75553b5e/dms3rep/multi/opt/01-16a33142-1920w.jpg"
+data-src="https://irp.cdn-website.com/75553b5e/dms3rep/multi/opt/01-27724c25-1920w.jpg"
+data-src="https://irp.cdn-website.com/75553b5e/dms3rep/multi/opt/01-2e7b043c-1920w.jpg"
+data-src="https://irp.cdn-website.com/75553b5e/dms3rep/multi/opt/01-2f81c498-1920w.jpg"
+data-src="https://irp.cdn-website.com/75553b5e/dms3rep/multi/opt/01-31e2e948-1920w.jpg"
+data-src="https://irp.cdn-website.com/75553b5e/dms3rep/multi/opt/01-3d082894-1920w.webp"
+data-src="https://irp.cdn-website.com/75553b5e/dms3rep/multi/opt/01-40180433-1920w.jpg"
+data-src="https://irp.cdn-website.com/75553b5e/dms3rep/multi/opt/01-50edad44-1920w.jpg"
+data-src="https://irp.cdn-website.com/75553b5e/dms3rep/multi/opt/01-5a24f67f-1920w.jpg"
+data-src="https://irp.cdn-website.com/75553b5e/dms3rep/multi/opt/01-8a1237e2-1920w.jpg"
+=== https://gulbele.lt/leidiniai
+code=200 final=https://gulbele.lt/leidiniai size=78877 type=text/html; charset=utf-8
+<title>Leidiniai
+data-url="/leidiniai/Aibės leidinys nr. 23"
+data-url="/leidiniai/gulbeles-krautuves-leidinys-nr-22-2026"
+href="/img/publications/6afda9dc017eb.jpg"
+href="/img/publications/6afda9dc02032.jpg"
+href="/img/publications/6afda9dc023ab.jpg"
+href="/img/publications/6afda9dc0252f.jpg"
+href="/img/publications/6b06e40f22303.jpg"
+href="/img/publications/6b06e40f2260c.jpg"
+href="/img/publications/6b06e40f227d7.jpg"
+href="/img/publications/6b06e40f2295a.jpg"
+href="/img/publications/6b06e40f22ac4.jpg"
+href="/img/publications/6b06e40f22c1b.jpg"
+href="/img/publications/6b06e40f22d66.jpg"
+href="/img/publications/6b06e40f22eae.jpg"
+href="/img/publications/6b06e40f23027.jpg"
+href="/img/publications/6b06e40f2322b.jpg"
+href="/img/publications/6b06e40f2356b.jpg"
+href="/img/publications/6b06e40f2371f.jpg"
+href="/img/publications/6b06e40f238b8.jpg"
+href="/img/publications/6b06e40f23a1b.jpg"
+href="/img/publications/6b06e40f23b9b.jpg"
+href="/img/publications/6b06e40f23db3.jpg"
+href="/img/publications/6b06e40f23fb4.jpg"
+href="/img/publications/6b06e40f24114.jpg"
+href="/img/publications/6b06e40f2427d.jpg"
+href="/img/publications/6b06e40f243cc.jpg"
 href="/leidiniai"
-href="https://issuu.com/gruste/docs/leidinys_nr.34_12_01-10"
-href="https://issuu.com/gruste/docs/skrajut_-_pigiau_nerasi_12_01_-_10"
-src="/files/leidiniai/Leidiniai/Leidinys nr.34 12 01-10_Page_01.jpg"
-src="/files/leidiniai/pigiau_nerasi/Skrajutė - pigiau nerasi 12 01 - 10_Page_1.jpg"
-=== https://elimart.lt/
-code=200 final=https://www.elimart.lt/ size=143768
-href="/akcijos"
-href="/leidiniai"
-href="https://irp.cdn-website.com/75553b5e/files/uploaded/Kandidatu_privatumo_politika.pdf"
-=== https://www.tau.lt/
-code=200 final=https://www.tau.lt/ size=27197
-=== https://gulbele.lt/
-code=200 final=https://gulbele.lt/ size=343011
-href="/leidiniai"
+href="/leidiniai/Aibės leidinys nr. 23"
+href="/leidiniai/gulbeles-krautuves-leidinys-nr-22-2026"
 href="https://gulbele.lt/leidiniai"
-=== https://www.gulbele.lt/
-code=200 final=https://gulbele.lt/ size=343011
+<iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PS7J5QR8" height="0" width="0" class="hide_iframe">
+=== https://promocashandcarry.lt/
+code=000 final=https://promocashandcarry.lt/ size=0 type=
+<title>Leidiniai
+data-url="/leidiniai/Aibės leidinys nr. 23"
+data-url="/leidiniai/gulbeles-krautuves-leidinys-nr-22-2026"
+href="/img/publications/6afda9dc017eb.jpg"
+href="/img/publications/6afda9dc02032.jpg"
+href="/img/publications/6afda9dc023ab.jpg"
+href="/img/publications/6afda9dc0252f.jpg"
+href="/img/publications/6b06e40f22303.jpg"
+href="/img/publications/6b06e40f2260c.jpg"
+href="/img/publications/6b06e40f227d7.jpg"
+href="/img/publications/6b06e40f2295a.jpg"
+href="/img/publications/6b06e40f22ac4.jpg"
+href="/img/publications/6b06e40f22c1b.jpg"
+href="/img/publications/6b06e40f22d66.jpg"
+href="/img/publications/6b06e40f22eae.jpg"
+href="/img/publications/6b06e40f23027.jpg"
+href="/img/publications/6b06e40f2322b.jpg"
+href="/img/publications/6b06e40f2356b.jpg"
+href="/img/publications/6b06e40f2371f.jpg"
+href="/img/publications/6b06e40f238b8.jpg"
+href="/img/publications/6b06e40f23a1b.jpg"
+href="/img/publications/6b06e40f23b9b.jpg"
+href="/img/publications/6b06e40f23db3.jpg"
+href="/img/publications/6b06e40f23fb4.jpg"
+href="/img/publications/6b06e40f24114.jpg"
+href="/img/publications/6b06e40f2427d.jpg"
+href="/img/publications/6b06e40f243cc.jpg"
 href="/leidiniai"
+href="/leidiniai/Aibės leidinys nr. 23"
+href="/leidiniai/gulbeles-krautuves-leidinys-nr-22-2026"
 href="https://gulbele.lt/leidiniai"
-=== https://koops.lt/
-code=000 final=https://koops.lt/ size=0
+<iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PS7J5QR8" height="0" width="0" class="hide_iframe">
+=== https://www.promo.lt/
+code=000 final=https://www.promo.lt/ size=0 type=
+<title>Leidiniai
+data-url="/leidiniai/Aibės leidinys nr. 23"
+data-url="/leidiniai/gulbeles-krautuves-leidinys-nr-22-2026"
+href="/img/publications/6afda9dc017eb.jpg"
+href="/img/publications/6afda9dc02032.jpg"
+href="/img/publications/6afda9dc023ab.jpg"
+href="/img/publications/6afda9dc0252f.jpg"
+href="/img/publications/6b06e40f22303.jpg"
+href="/img/publications/6b06e40f2260c.jpg"
+href="/img/publications/6b06e40f227d7.jpg"
+href="/img/publications/6b06e40f2295a.jpg"
+href="/img/publications/6b06e40f22ac4.jpg"
+href="/img/publications/6b06e40f22c1b.jpg"
+href="/img/publications/6b06e40f22d66.jpg"
+href="/img/publications/6b06e40f22eae.jpg"
+href="/img/publications/6b06e40f23027.jpg"
+href="/img/publications/6b06e40f2322b.jpg"
+href="/img/publications/6b06e40f2356b.jpg"
+href="/img/publications/6b06e40f2371f.jpg"
+href="/img/publications/6b06e40f238b8.jpg"
+href="/img/publications/6b06e40f23a1b.jpg"
+href="/img/publications/6b06e40f23b9b.jpg"
+href="/img/publications/6b06e40f23db3.jpg"
+href="/img/publications/6b06e40f23fb4.jpg"
+href="/img/publications/6b06e40f24114.jpg"
+href="/img/publications/6b06e40f2427d.jpg"
+href="/img/publications/6b06e40f243cc.jpg"
 href="/leidiniai"
+href="/leidiniai/Aibės leidinys nr. 23"
+href="/leidiniai/gulbeles-krautuves-leidinys-nr-22-2026"
 href="https://gulbele.lt/leidiniai"
-=== https://www.koops.lt/
-code=000 final=https://www.koops.lt/ size=0
+<iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PS7J5QR8" height="0" width="0" class="hide_iframe">
+=== https://www.promocc.lt/
+code=000 final=https://www.promocc.lt/ size=0 type=
+<title>Leidiniai
+data-url="/leidiniai/Aibės leidinys nr. 23"
+data-url="/leidiniai/gulbeles-krautuves-leidinys-nr-22-2026"
+href="/img/publications/6afda9dc017eb.jpg"
+href="/img/publications/6afda9dc02032.jpg"
+href="/img/publications/6afda9dc023ab.jpg"
+href="/img/publications/6afda9dc0252f.jpg"
+href="/img/publications/6b06e40f22303.jpg"
+href="/img/publications/6b06e40f2260c.jpg"
+href="/img/publications/6b06e40f227d7.jpg"
+href="/img/publications/6b06e40f2295a.jpg"
+href="/img/publications/6b06e40f22ac4.jpg"
+href="/img/publications/6b06e40f22c1b.jpg"
+href="/img/publications/6b06e40f22d66.jpg"
+href="/img/publications/6b06e40f22eae.jpg"
+href="/img/publications/6b06e40f23027.jpg"
+href="/img/publications/6b06e40f2322b.jpg"
+href="/img/publications/6b06e40f2356b.jpg"
+href="/img/publications/6b06e40f2371f.jpg"
+href="/img/publications/6b06e40f238b8.jpg"
+href="/img/publications/6b06e40f23a1b.jpg"
+href="/img/publications/6b06e40f23b9b.jpg"
+href="/img/publications/6b06e40f23db3.jpg"
+href="/img/publications/6b06e40f23fb4.jpg"
+href="/img/publications/6b06e40f24114.jpg"
+href="/img/publications/6b06e40f2427d.jpg"
+href="/img/publications/6b06e40f243cc.jpg"
 href="/leidiniai"
+href="/leidiniai/Aibės leidinys nr. 23"
+href="/leidiniai/gulbeles-krautuves-leidinys-nr-22-2026"
 href="https://gulbele.lt/leidiniai"
+<iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PS7J5QR8" height="0" width="0" class="hide_iframe">
+=== https://kubas.lt/leidiniai
+code=503 final=https://kubas.lt/leidiniai size=3963 type=text/html; charset=utf-8
+<title>
+=== http://kubas.lt/
+code=503 final=https://kubas.lt/ size=3954 type=text/html; charset=utf-8
+<title>
+=== https://www.koops.lt/leidiniai
+code=000 final=https://www.koops.lt/leidiniai size=0 type=
+<title>
+=== http://koops.lt/
+code=000 final=http://koops.lt/ size=0 type=
+<title>
+=== https://koopsas.lt/
+code=000 final=https://koopsas.lt/ size=0 type=
+<title>
