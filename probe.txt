@@ -1,30 +1,93 @@
 === 1 https://vynoteka.lt/akcijos
-code=200 final=https://vynoteka.lt/akcijos size=662959
 === 2 https://vynoteka.lt/gerimu-leidinys-2026-24
-code=200 final=https://vynoteka.lt/gerimu-leidinys-2026-24 size=285182
-=== 3 https://vynoteka.lt/ziemos-katalogas-2026
-code=200 final=https://vynoteka.lt/ziemos-katalogas-2026 size=288148
-=== 4 https://www.ciamarket.lt/akciju-leidinys/
-code=200 final=https://www.ciamarket.lt/akciju-leidinys/ size=57665
-=== 5 https://expressmarket.lt/akcijos/
-code=200 final=https://expressmarket.lt/akcijos/ size=56266
-=== 6 https://gruste.lt/leidiniai
-code=200 final=https://gruste.lt/leidiniai size=26791
-=== 7 https://www.elimart.lt/leidiniai
-code=200 final=https://www.elimart.lt/leidiniai size=1442094
-=== 8 https://gulbele.lt/leidiniai
-code=200 final=https://gulbele.lt/leidiniai size=78877
-=== 9 https://gulbele.lt/leidiniai/gulbeles-krautuves-leidinys-nr-22-2026
-code=200 final=https://gulbele.lt/leidiniai/gulbeles-krautuves-leidinys-nr-22-2026 size=236888
-=== 10 https://online.fliphtml5.com/xntmg/holy/javascript/config.js
-code=200 final=https://online.fliphtml5.com/xntmg/holy/javascript/config.js size=53832
-=== 11 http://promocashandcarry.lt/
-code=000 final=http://promocashandcarry.lt/ size=0
-=== 12 https://www.promocashandcarry.lt/leidiniai
-code=000 final=https://www.promocashandcarry.lt/leidiniai size=0
-=== 13 https://kubas.lt/
-code=503 final=https://kubas.lt/ size=3954
-=== 14 https://koops.lt/
-code=000 final=https://koops.lt/ size=0
-=== 15 https://www.koops.lt/
-code=000 final=https://www.koops.lt/ size=0
+=== 3 https://www.ciamarket.lt/akciju-leidinys/
+=== 4 https://expressmarket.lt/akcijos/
+=== 5 https://gruste.lt/leidiniai
+=== 6 https://www.elimart.lt/leidiniai
+=== 7 https://gulbele.lt/leidiniai
+=== 8 https://gulbele.lt/leidiniai/gulbeles-krautuves-leidinys-nr-22-2026
+#1 vynoteka akcijos
+  > viewAsPdf&quot;:false,&quot;video&quot;:false},{&quot;url&quot;:&quot;\/nr-24-kainos-galioja-2026-11-23-2026-12-06&quot;,&quot;label&quot;:&quot;Maisto leidinys&quot;,&quot;labelSecondary&quot;:&quot;Maisto leidinys&quot;,&quot;viewAsPdf&quot;:false,&quot;video&quot;:false},{&quot;url&quot;:&quot;\/ziemos-katalogas-2026&quot;,&quot;label&quot;:&quot;\u017diemos katalogas 2026&quot;,&quot;labelSecondary&quot;:&quot;\u017diemos katalogas 2026&quot;,&quot;viewAsPdf&quot;:false,&quot;video&quot;:true},{&quot;url&quot;:&quot;\/gerimu-leidinys-2026-24&quot;,&quot;label&quot;:&quot;G\u0117rim\u0173 leidinys&quot;,&q
+  > viewAsPdf&quot;:false,&quot;video&quot;:false},{&quot;url&quot;:&quot;\/ziemos-katalogas-2026&quot;,&quot;label&quot;:&quot;\u017diemos katalogas 2026&quot;,&quot;labelSecondary&quot;:&quot;\u017diemos katalogas 2026&quot;,&quot;viewAsPdf&quot;:false,&quot;video&quot;:true},{&quot;url&quot;:&quot;\/gerimu-leidinys-2026-24&quot;,&quot;label&quot;:&quot;G\u0117rim\u0173 leidinys&quot;,&quot;labelSecondary&quot;:&quot;G\u0117rim\u0173 leidinys&quot;,&quot;viewAsPdf&quot;:true,&quot;video&quot;:false}]"></component> </div> </div> 
+  >  <div class="nav-item"> <a href="/ziemos-katalogas-2026" class="nav-link text-2"> Žiemos katalogas 2026 </a> </div> 
+  >  <div class="nav-item-group__body" v-if="isActive"> <div class="nav-item"> <a href="/gerimu-leidinys-2026-24" class="nav-link text-2"> Leidinys online </a> </div> 
+#2 vyno leaflet
+  > 575px) { .publications-select { max-width: 150px; } } </style> </head> <body> <noscript> <!-- Google Tag Manager (noscript) --> <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WXKG3KT" height="0" width="0" style="display:none;visibility:hidden"></iframe> <!-- End Google Tag Manager (noscript) --> 
+  > ipt> <!-- Google Tag Manager (noscript) --> <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WXKG3KT" height="0" width="0" style="display:none;visibility:hidden"></iframe> <!-- End Google Tag Manager (noscript) --> <div class="noscript-warning"> <div class="modal modal--default"> <div class="modal__container"> <div cla
+  > div> </component> <main id="app__main" ref="appMain" :style="[ headerHeightMax ? { marginTop: `${headerHeightMax}px` } : null]"> <Flyer pages="[&quot;328_slide_1.jpg&quot;,&quot;328_slide_2.jpg&quot;,&quot;328_slide_3.jpg&quot;,&quot;328_slide_4.jpg&quot;,&quot;328_slide_5.jpg&quot;,&quot;328_slide_6.jpg&quot;,&quot;328_slide_7.jpg&quot;,&
+  > ent> <main id="app__main" ref="appMain" :style="[ headerHeightMax ? { marginTop: `${headerHeightMax}px` } : null]"> <Flyer pages="[&quot;328_slide_1.jpg&quot;,&quot;328_slide_2.jpg&quot;,&quot;328_slide_3.jpg&quot;,&quot;328_slide_4.jpg&quot;,&quot;328_slide_5.jpg&quot;,&quot;328_slide_6.jpg&quot;,&quot;328_slide_7.jpg&quot;,&quot;328_slide_8.jpg&quo
+  > ain id="app__main" ref="appMain" :style="[ headerHeightMax ? { marginTop: `${headerHeightMax}px` } : null]"> <Flyer pages="[&quot;328_slide_1.jpg&quot;,&quot;328_slide_2.jpg&quot;,&quot;328_slide_3.jpg&quot;,&quot;328_slide_4.jpg&quot;,&quot;328_slide_5.jpg&quot;,&quot;328_slide_6.jpg&quot;,&quot;328_slide_7.jpg&quot;,&quot;328_slide_8.jpg&quot;,&quot;328_slide_9.jpg&quo
+  > ain" :style="[ headerHeightMax ? { marginTop: `${headerHeightMax}px` } : null]"> <Flyer pages="[&quot;328_slide_1.jpg&quot;,&quot;328_slide_2.jpg&quot;,&quot;328_slide_3.jpg&quot;,&quot;328_slide_4.jpg&quot;,&quot;328_slide_5.jpg&quot;,&quot;328_slide_6.jpg&quot;,&quot;328_slide_7.jpg&quot;,&quot;328_slide_8.jpg&quot;,&quot;328_slide_9.jpg&quot;,&quot;328_slide_10.jpg&qu
+  > ax ? { marginTop: `${headerHeightMax}px` } : null]"> <Flyer pages="[&quot;328_slide_1.jpg&quot;,&quot;328_slide_2.jpg&quot;,&quot;328_slide_3.jpg&quot;,&quot;328_slide_4.jpg&quot;,&quot;328_slide_5.jpg&quot;,&quot;328_slide_6.jpg&quot;,&quot;328_slide_7.jpg&quot;,&quot;328_slide_8.jpg&quot;,&quot;328_slide_9.jpg&quot;,&quot;328_slide_10.jpg&quot;,&quot;328_slide_11.jpg&q
+  > eightMax}px` } : null]"> <Flyer pages="[&quot;328_slide_1.jpg&quot;,&quot;328_slide_2.jpg&quot;,&quot;328_slide_3.jpg&quot;,&quot;328_slide_4.jpg&quot;,&quot;328_slide_5.jpg&quot;,&quot;328_slide_6.jpg&quot;,&quot;328_slide_7.jpg&quot;,&quot;328_slide_8.jpg&quot;,&quot;328_slide_9.jpg&quot;,&quot;328_slide_10.jpg&quot;,&quot;328_slide_11.jpg&quot;,&quot;328_slide_12.jpg&
+  >  <Flyer pages="[&quot;328_slide_1.jpg&quot;,&quot;328_slide_2.jpg&quot;,&quot;328_slide_3.jpg&quot;,&quot;328_slide_4.jpg&quot;,&quot;328_slide_5.jpg&quot;,&quot;328_slide_6.jpg&quot;,&quot;328_slide_7.jpg&quot;,&quot;328_slide_8.jpg&quot;,&quot;328_slide_9.jpg&quot;,&quot;328_slide_10.jpg&quot;,&quot;328_slide_11.jpg&quot;,&quot;328_slide_12.jpg&quot;,&quot;328_slide_13.jpg
+  > <Flyer pages="[&quot;328_slide_1.jpg&quot;,&quot;328_slide_2.jpg&quot;,&quot;328_slide_3.jpg&quot;,&quot;328_slide_4.jpg&quot;,&quot;328_slide_5.jpg&quot;,&quot;328_slide_6.jpg&quot;,&quot;328_slide_7.jpg&quot;,&quot;328_slide_8.jpg&quot;,&quot;328_slide_9.jpg&quot;,&quot;328_slide_10.jpg&quot;,&quot;328_slide_11.jpg&quot;,&quot;328_slide_12.jpg&quot;,&quot;328_slide_13.jpg&quot;,&quot;328_slide_14.jp
+  > de_1.jpg&quot;,&quot;328_slide_2.jpg&quot;,&quot;328_slide_3.jpg&quot;,&quot;328_slide_4.jpg&quot;,&quot;328_slide_5.jpg&quot;,&quot;328_slide_6.jpg&quot;,&quot;328_slide_7.jpg&quot;,&quot;328_slide_8.jpg&quot;,&quot;328_slide_9.jpg&quot;,&quot;328_slide_10.jpg&quot;,&quot;328_slide_11.jpg&quot;,&quot;328_slide_12.jpg&quot;,&quot;328_slide_13.jpg&quot;,&quot;328_slide_14.jpg&quot;,&quot;328_slide_15.j
+  > de_2.jpg&quot;,&quot;328_slide_3.jpg&quot;,&quot;328_slide_4.jpg&quot;,&quot;328_slide_5.jpg&quot;,&quot;328_slide_6.jpg&quot;,&quot;328_slide_7.jpg&quot;,&quot;328_slide_8.jpg&quot;,&quot;328_slide_9.jpg&quot;,&quot;328_slide_10.jpg&quot;,&quot;328_slide_11.jpg&quot;,&quot;328_slide_12.jpg&quot;,&quot;328_slide_13.jpg&quot;,&quot;328_slide_14.jpg&quot;,&quot;328_slide_15.jpg&quot;,&quot;328_slide_16.
+#3 cia
+  > ylesheet" href="https://www.ciamarket.lt/build/website/589.8a897976.css"><link rel="stylesheet" href="https://www.ciamarket.lt/build/website/app.b7363c95.css?v=1796213664"> <!-- <meta name="robots" content="index,follow"/><link rel="canonical" href="leidinys.html"/> --> <link rel='stylesheet' id='app-css' href='https://www.ciamarket.lt/wp-content2/themes/iki_design/dist/app.min713b.css?v=1796213664' media='screen' /> <script> function toogleheader() { var x = document.getElementById("ma
+  > "> Apie </a> </li> <!-- <li class="nav-item "> <a class="nav-link " href="https://www.ciamarket.lt/akciju-leidinys" title=""> Leidinys </a> </li> --> <li class="nav-item "> <a class="nav-link " hre
+  >  </li> <!-- <li class="nav-item "> <a class="nav-link " href="https://www.ciamarket.lt/akciju-leidinys" title=""> Leidinys </a> </li> --> <li class="nav-item "> <a class="nav-link " href="https://www.ciamarket.lt/prekybos-tinklas" 
+  >  container-xl display-inline" > <div id="more_options_bar" data-aos="flip-down"> <div id="main_flex_container"style="display:none; opacity:0;" > <div class="additional_flex_container"> <div class="inside_flex_container group"><div>Leidinys ir naujienlaiškis</div></div> <div class="inside_flex_container" ><a href='https://www.ciamarket.lt/akciju-leidinys/'>Leidinys</a></div> <div class="inside_flex_container"><a href='https://www.ciamarket.lt/naujienlaiskis/'>Prenumer
+  > display:none; opacity:0;" > <div class="additional_flex_container"> <div class="inside_flex_container group"><div>Leidinys ir naujienlaiškis</div></div> <div class="inside_flex_container" ><a href='https://www.ciamarket.lt/akciju-leidinys/'>Leidinys</a></div> <div class="inside_flex_container"><a href='https://www.ciamarket.lt/naujienlaiskis/'>Prenumeruoti naujienlaiškį</a></div> </div> <div class="additional_flex_container"> <div class="inside_flex_container g
+  > e; opacity:0;" > <div class="additional_flex_container"> <div class="inside_flex_container group"><div>Leidinys ir naujienlaiškis</div></div> <div class="inside_flex_container" ><a href='https://www.ciamarket.lt/akciju-leidinys/'>Leidinys</a></div> <div class="inside_flex_container"><a href='https://www.ciamarket.lt/naujienlaiskis/'>Prenumeruoti naujienlaiškį</a></div> </div> <div class="additional_flex_container"> <div class="inside_flex_container group"><div>
+#4 express
+  >  <button class="btn btn-dark btn-rounded btn-wider" type="button" data-bs-toggle="modal" data-bs-target="#catalog-pdf-viewer-1"> <span>Peržiūrėti leidinį</span> </button> <a href="https://expressmarket.lt/wp-content/uploads/2026/11/2026-11-15-12-05-web.pdf" class="btn btn-primary btn-rounded btn-wider" download> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" width="20px" height="20px"> <path fill="currentColor" d="M348.5 232.1l-148 148.4c-4.7 4.7-12.3 4.7-17 0l-148-148.4c-4.7-4.7-4.7-12.3 0-17l19.6-19.6c4.8-4.8 12.5-4.7 17.1.2l93.7 97.1V44c0-6
+  >  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Uždaryti"></button> </div> <div class="modal-body"> <div class="catalog-pdf-viewer" data-pdf-url="https://expressmarket.lt/wp-content/uploads/2026/11/2026-11-15-12-05-web.pdf" data-pdfjs-url="https://expressmarket.lt/wp-content/themes/expressmarket-V1.1/assets/public/vendor/pdfjs/pdf.min.js" data-worker-url="https://expressmarket.lt/wp-content/themes/expressmarket-V1.1/assets/public/vendor/pdfjs/pdf.worker.min.js"> <div class="catalog-pdf-toolbar" role="toolbar" aria-lab
+  > as" hidden aria-label="Akcijų leidinio puslapis"></canvas> </div> </div> </div> <div class="modal-footer"> <a class="btn btn-primary btn-rounded" href="https://expressmarket.lt/wp-content/uploads/2026/11/2026-11-15-12-05-web.pdf" target="_blank" rel="noopener noreferrer"> Atidaryti atskirame lange </a> <a class="btn btn-dark btn-rounded" href="https://expressmarket.lt/wp-content/uploads/2026/11/2026-11-15-12-05-web.pdf" download> Parsisiųsti </a> </div> 
+  >  <a class="btn btn-primary btn-rounded" href="https://expressmarket.lt/wp-content/uploads/2026/11/2026-11-15-12-05-web.pdf" target="_blank" rel="noopener noreferrer"> Atidaryti atskirame lange </a> <a class="btn btn-dark btn-rounded" href="https://expressmarket.lt/wp-content/uploads/2026/11/2026-11-15-12-05-web.pdf" download> Parsisiųsti </a> </div> </div> </div> </div> </div> <!-- <div class="bg"></div>--> </div> <script type="module" src="https://expressmarket.lt/wp-content/themes/expressmarket-V1.1/assets/public/js/catalog-pdf-viewer.js?ver=1796136372"></script> </main><!--
+#5 gruste
+  > ass="row"> <div class="col-xs-12"> <h2> Leidinys Nr. 34 2026.12.01 - 12.10 <div class="visible-xs margin-bottom-10"></div> <a class="btn btn-lg btn-primary" href="/files/leidiniai/Leidiniai/Leidinys nr.34 12 01-10.pdf" target="_blank"><i class="fa fa-download" aria-hidden="true"></i>Atsisiųsti leidinį</a> </h2> </div> <div class="col-xs-12"> <div style="position:relative;padding-top:max(60%,326px);height:0;width:100%"><iframe title="Leidinys nr.34 12 01-10" allow="clipb
+  >  <div class="col-xs-12"> <h2> Pigiau Nerasi 2026.12.01-12.10 <div class="visible-xs margin-bottom-10"></div> <a class="btn btn-lg btn-primary" href="/files/leidiniai/pigiau_nerasi/Skrajutė - pigiau nerasi 12 01 - 10.pdf" target="_blank"><i class="fa fa-download" aria-hidden="true"></i>Atsisiųsti leidinį</a> </h2> </div> <div class="col-xs-12"> <div style="position:relative;padding-top:max(60%,326px);height:0;width:100%"><iframe title="Skrajutė - pigiau nerasi 12 01 - 10" 
+  >  <div class="col-xs-12"> <h2> GRŪSTĖ gėrimų gidas 2026.12.01 - 12.10 <div class="visible-xs margin-bottom-10"></div> <a class="btn btn-lg btn-primary" href="/files/leidiniai/gerimu_gidas/Gerimu gidas Nr. 34 12.01- 12.10.pdf" target="_blank"><i class="fa fa-download" aria-hidden="true"></i>Atsisiųsti leidinį</a> </h2> </div> <div class="col-xs-12"> <div style="position:relative;padding-top:max(60%,326px);height:0;width:100%"><iframe allow="clipboard-write" sandbox="allow-top-n
+#6 elimart
+  H Elimart, TAU specialių pasiūlymų&nbsp; leidiniai
+  H Elimart Tau leidinys&nbsp; 2026.11.03-2026.12.06
+  H Elimart Tau leidinys&nbsp; 2026.10.05-2026.11.02
+  H Elimart Tau leidinys&nbsp; 2026.09.07-2026.10.04
+  H Elimart Tau leidinys&nbsp; 2026.08.03-2026.09.06
+  H Elimart Tau leidinys&nbsp; 2026.07.07-2026.08.02
+  H Elimart Tau leidinys&nbsp; 2026.06.01-2026.07.06
+  H Elimart Tau leidinys&nbsp; 2026.05.04-2026.05.31
+  H Elimart Tau leidinys&nbsp; 2026.04.07-2026.05.03
+  H Elimart Tau leidinys&nbsp; 2026.03.02-2026.04.06
+  H Elimart Tau leidinys&nbsp; 2026.02.02-2026.03.01
+  H Elimart Tau leidinys&nbsp; 2026.01.05-2026.02.01
+  H Elimart Tau leidinys&nbsp; 2025.12.01-2026.01.06
+  H Elimart Tau leidinys&nbsp; 2025.11.03-2025.11.30
+  H Elimart Tau leidinys&nbsp; 2025.10.06-2025.11.02
+  H Elimart Tau leidinys&nbsp; 2025.09.01-2025.10.05
+  H Elimart Tau leidinys&nbsp; 2025.08.04-2025.08.31
+  H Elimart Tau leidinys&nbsp; 2025.07.07-2025.08.03
+  H Elimart Tau leidinys&nbsp; 2025.06.02-2025.07.06
+  H Elimart Tau leidinys&nbsp; 2025.05.05-2025.06.01
+  H Elimart Tau leidinys&nbsp; 2025.04.07-2025.05.04
+  H Elimart Tau leidinys&nbsp; 2025.03.03-2025.04.06
+  H Elimart Tau leidinys&nbsp; 2025.02.03-2025.03.02
+  H Elimart Tau leidinys&nbsp; 2025.01.06-2025.02.02
+  H Elimart Tau leidinys&nbsp; 2024.12.18-2025.01.05
+  H Elimart Tau leidinys&nbsp; 2024.12.04 - 2024.12.17
+  H Elimart Tau leidinys&nbsp; 2024.11.20 - 2024.12.03
+  H Elimart Tau leidinys&nbsp; 2024.11.06 - 2024.11.19
+  H Elimart Tau leidinys&nbsp; 2024.10.23 - 2024.11.05
+  H Elimart Tau leidinys&nbsp; 2024.10.09 - 2024.10.22
+  > 27.7323%; size-adjust: 105.6416%; line-gap-override: 0%; } </style> <meta property="og:type" content="website"> <meta property="og:url" content="https://www.elimart.lt/leidiniai"> <title>Elimart, TAU specialių pasiūlymų leidiniai</title><meta name="description" content="Elimart Tau leidinys 2021/21"/> <!-- Global site tag (gtag.js) - Google Analytics --> <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-XJLHTS1781"> </script> <script> window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);}
+  > e" src="https://www.facebook.com/tr?id=667702144515480&amp;ev=PageView&amp;noscript=1"/> <!-- End Meta Pixel Code --> <meta name="twitter:card" content="summary"/><meta name="twitter:title" content="Elimart, TAU specialių pasiūlymų leidiniai"/><meta name="twitter:description" content="Elimart Tau leidinys 2021/21"/><meta name="twitter:image" content="https://irp.cdn-website.com/75553b5e/dms3rep/multi/opt/elimart-TAU-prekybos-centras-open-graph-1920w.jpeg"/><meta property="og:description" content="Elimart Tau leidinys 2021/21"/><meta property="og:title" content="Elimart, TAU specialių pasiūlymų le
+  > ialių pasiūlymų leidiniai"/><meta name="twitter:description" content="Elimart Tau leidinys 2021/21"/><meta name="twitter:image" content="https://irp.cdn-website.com/75553b5e/dms3rep/multi/opt/elimart-TAU-prekybos-centras-open-graph-1920w.jpeg"/><meta property="og:description" content="Elimart Tau leidinys 2021/21"/><meta property="og:title" content="Elimart, TAU specialių pasiūlymų leidiniai"/><meta property="og:image" content="https://irp.cdn-website.com/75553b5e/dms3rep/multi/opt/elimart-TAU-prekybos-centras-open-graph-1920w.jpeg"/> <!-- SYS- VVNfRElSRUNUX1BST0RVQ1RJT04= --> </head> 
+  > tion-delay: unset !important; animation-duration: unset !important;" data-anim-desktop="fadeInUp"> <h2 class="m-size-24 size-28" style="line-height: 1.5;"><strong class="font-size-28 m-font-size-24" m-font-size-set="true" style="font-weight: bold; display: initial; color: rgb(0, 0, 0);">Elimart Tau leidinys&nbsp; <br/>2026.11.03-2026.12.06</strong></h2> </div> <div class="u_1429352679 dmNewParagraph" data-element-type="paragraph" data-version="5" id="1429352679" style="transition: none 0s ease 0s; text-align: left; display: block;"><p class="m-size-16" style="line-height: 2;"><span class="m-font-si
+  > "u_1429352679 dmNewParagraph" data-element-type="paragraph" data-version="5" id="1429352679" style="transition: none 0s ease 0s; text-align: left; display: block;"><p class="m-size-16" style="line-height: 2;"><span class="m-font-size-16" m-font-size-set="true" style="display: initial;">Tau kaininis leidinys NR. 2026/11</span></p></div> <a data-display-type="block" class="u_1087829998 align-center dmButtonLink dmWidget dmWwr default dmOnlyButton dmDefaultGradient" file="true" href="https://irp.cdn-website.com/75553b5e/files/uploaded/Elimart+Tau+Nr.11-7f7694c4.pdf" data-element-type="dButtonLinkId" id
+  > tion-delay: unset !important; animation-duration: unset !important;" data-anim-desktop="fadeInUp"> <h2 class="m-size-24 size-28" style="line-height: 1.5;"><strong class="m-font-size-24 font-size-28" m-font-size-set="true" style="color: rgb(0, 0, 0); display: initial; font-weight: bold;">Elimart Tau leidinys&nbsp; <br/>2026.10.05-2026.11.02</strong></h2> </div> <div class="u_1269419196 dmNewParagraph" data-element-type="paragraph" data-version="5" id="1269419196" style="transition: none 0s ease 0s; text-align: left; display: block;"><p class="m-size-16" style="line-height: 2;"><span class="m-font-si
+#7 gulbele list
+  > up"> <a href="#" class="btn btn-primary view-album" id="view-album-0" data-album="album-0">Peržiūrėti</a> <div class="dropdown"> <button class="btn btn-success dropdown-toggle" type="button" id="shareDropdown" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"> Dalintis </button> <div class="dropdown-menu" aria-labelledby="shareDropdown" data-url="/leidiniai/Aibės leidinys nr. 23"> <a class="dropdown-item" href="#" onclick="shareTo(this, 'email')"><i class="fa fa-envelope"></i>Email</a> <a class="dropdown-item messenger" href="#" onclick="shareTo(this ,'messenger')"> <svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="20" height="20" viewBox="0 0 48 48"> <path fill="#448AFF" d="M24,4
+  > up"> <a href="#" class="btn btn-primary view-album" id="view-album-1" data-album="album-1">Peržiūrėti</a> <div class="dropdown"> <button class="btn btn-success dropdown-toggle" type="button" id="shareDropdown" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"> Dalintis </button> <div class="dropdown-menu" aria-labelledby="shareDropdown" data-url="/leidiniai/gulbeles-krautuves-leidinys-nr-22-2026"> <a class="dropdown-item" href="#" onclick="shareTo(this, 'email')"><i class="fa fa-envelope"></i>Email</a> <a class="dropdown-item messenger" href="#" onclick="shareTo(this ,'messenger')"> <svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="20" height="20" viewBox="0 0 48 48"> <path fill="
+#8 gulbele leaflet
+  H Jūsų krepšelis
+  H Visos prekės
+  H Visos prekės
+  H Leidinys
+  H Jūsų krepšelis
+  >  background: #f1b85f; border: 1px solid #f6a82e; } .publications .url_input { width: 150px; font-size: 10px; } </style> <h2>Leidinys</h2> <div class="row publications"> <div class="col-md-3"> <div class="card"> <a href="/img/publications/6afda9dc017eb.jpg" class="js-smartPhoto" data-group="album-"> <img src="/img/publications/6afda9dc017eb.jpg" class="card-img-top" alt="Leidinys 1"> </a> <div class="card-body"> <h5 class="card-title"> Gulbelės leidinys Nr. 22 
+  > : 150px; font-size: 10px; } </style> <h2>Leidinys</h2> <div class="row publications"> <div class="col-md-3"> <div class="card"> <a href="/img/publications/6afda9dc017eb.jpg" class="js-smartPhoto" data-group="album-"> <img src="/img/publications/6afda9dc017eb.jpg" class="card-img-top" alt="Leidinys 1"> </a> <div class="card-body"> <h5 class="card-title"> Gulbelės leidinys Nr. 22 </h5> <p class="card-text">2026-11-19 - 2026-12-02</p> <a href="/img/publ
+  > ications/6afda9dc017eb.jpg" class="card-img-top" alt="Leidinys 1"> </a> <div class="card-body"> <h5 class="card-title"> Gulbelės leidinys Nr. 22 </h5> <p class="card-text">2026-11-19 - 2026-12-02</p> <a href="/img/publications/6afda9dc02032.jpg" class="js-smartPhoto" data-group="album-"></a> <a href="/img/publications/6afda9dc023ab.jpg" class="js-smartPhoto" data-group="album-"></a> <a href="/img/publications/6afda9dc0252f.jpg" class="js-sma
+  > h5 class="card-title"> Gulbelės leidinys Nr. 22 </h5> <p class="card-text">2026-11-19 - 2026-12-02</p> <a href="/img/publications/6afda9dc02032.jpg" class="js-smartPhoto" data-group="album-"></a> <a href="/img/publications/6afda9dc023ab.jpg" class="js-smartPhoto" data-group="album-"></a> <a href="/img/publications/6afda9dc0252f.jpg" class="js-smartPhoto" data-group="album-"></a> <div class="btn-group"> <a href="#" class="btn btn-prim
+  > 026-12-02</p> <a href="/img/publications/6afda9dc02032.jpg" class="js-smartPhoto" data-group="album-"></a> <a href="/img/publications/6afda9dc023ab.jpg" class="js-smartPhoto" data-group="album-"></a> <a href="/img/publications/6afda9dc0252f.jpg" class="js-smartPhoto" data-group="album-"></a> <div class="btn-group"> <a href="#" class="btn btn-primary view-album" id="view-album-" data-album="album-">Peržiūrėti</a> <div class="dropdown"> <b
