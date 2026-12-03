@@ -92,48 +92,6 @@ STYLES = [
     ("kaledine-muzika", "Kalėdinė muzika", ["christmas", "christmas music", "xmas", "weihnachten", "holiday"]),
 ]
 
-CC = {"RU", "BY", "LT"}
-NAME_BLOCK = ["uganda", "iran", "maroc", "morocco", "quran", "coran", "islam", "radio rmf"]
-KEYREQ = {
-    "klasika": ["klassik", "classical", "classic fm", "opera", "orchestra", "symphon", "piano", "baroque", "classica", "classique", "klasyczn", "klassisk", "mozart", "bach", "beethoven", "chamber"],
-}
-CC_BLOCK = {"klasika": {"IR", "MA", "TN", "TR", "EG", "SA", "DZ", "IQ", "SY", "JO", "LB", "AE", "PK"}}
-EXCL = {
-    "rnb": ["rock", "classic rock", "country", "charts", "top 40", "africa", "african", "uganda", "afrobeat"],
-    "hiphop": ["rock", "alternative", "metal", "indie", "lounge", "africa", "african", "uganda", "arabic"],
-    "techno": ["pop", "charts", "top 40", "hits", "schlager"],
-    "house": ["pop", "charts", "top 40", "hits", "schlager"],
-    "trance": ["pop", "charts", "top 40", "hits"],
-    "drum-and-bass": ["pop", "charts", "top 40"],
-    "lofi": ["news", "talk", "malayalam", "indian", "bollywood"],
-    "chill": ["news", "talk", "classic rock", "rock"],
-    "dziazas": ["news", "talk", "rock", "pop"],
-    "klasika": ["pop", "hits", "dance", "arabic", "arabic music", "persian", "iranian", "oriental", "rock", "religious", "news", "talk", "top 40", "quran", "islamic", "traditional", "folk", "world music", "world", "turkish", "classic hits", "oldies", "classic rock"],
-    "rokas": ["news", "talk", "pop", "hits", "top 40", "schlager", "metal", "heavy metal"],
-    "metalas": ["pop", "hits", "news"],
-    "regis": ["news", "talk", "pop", "top 40"],
-    "lotynu": ["news", "talk", "religious"],
-    "80-90": ["news", "talk"],
-}
-
-STYLES = [
-    ("rnb", "RnB ir soul", ["rnb", "r&b", "soul", "rhythm and blues"]),
-    ("hiphop", "Hip-hop ir repas", ["hip hop", "hip-hop", "hiphop", "rap"]),
-    ("techno", "Techno", ["techno", "minimal techno"]),
-    ("house", "House", ["house", "deep house", "tech house"]),
-    ("trance", "Trance", ["trance", "progressive trance", "uplifting trance"]),
-    ("drum-and-bass", "Drum & bass", ["drum and bass", "drum & bass", "dnb", "drum n bass"]),
-    ("lofi", "Lo-fi", ["lofi", "lo-fi", "lo fi", "chillhop"]),
-    ("chill", "Chill ir lounge", ["chillout", "chill", "lounge", "downtempo"]),
-    ("dziazas", "Džiazas", ["jazz", "smooth jazz"]),
-    ("klasika", "Klasikinė muzika", ["classical", "classical music"]),
-    ("rokas", "Rokas", ["rock", "classic rock", "alternative rock"]),
-    ("metalas", "Metalas", ["metal", "heavy metal"]),
-    ("regis", "Regis", ["reggae", "dub", "ska"]),
-    ("lotynu", "Lotynų muzika", ["latin", "salsa", "reggaeton", "latino"]),
-    ("80-90", "80-ųjų ir 90-ųjų hitai", ["80s", "90s"]),
-]
-
 CC = {"DE": "Vokietija", "US": "JAV", "GB": "Jungtinė Karalystė", "FR": "Prancūzija", "NL": "Nyderlandai", "IT": "Italija", "ES": "Ispanija",
       "PL": "Lenkija", "CH": "Šveicarija", "AT": "Austrija", "BE": "Belgija", "CA": "Kanada", "BR": "Brazilija", "GR": "Graikija", "UA": "Ukraina",
       "LV": "Latvija", "EE": "Estija", "LT": "Lietuva", "SE": "Švedija", "NO": "Norvegija", "FI": "Suomija", "DK": "Danija", "CZ": "Čekija",
