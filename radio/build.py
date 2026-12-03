@@ -8,7 +8,7 @@ LOGOS = os.path.join(HERE, "logos")
 UA = {"User-Agent": "infolaikas.lt-radijas/1.0 (+https://infolaikas.lt/radijas/)"}
 SERVERS = ["https://de1.api.radio-browser.info", "https://fi1.api.radio-browser.info", "https://nl1.api.radio-browser.info", "https://de2.api.radio-browser.info"]
 MAX, MIN, CAND = 20, 8, 45
-SKIP_CC = {"RU", "BY"}
+SKIP_CC = {"RU", "BY", "LT"}
 NAME_BLOCK = ["uganda", "iran", "maroc", "morocco", "quran", "coran", "islam", "radio rmf"]
 KEYREQ = {
     "klasika": ["klassik", "classical", "classic fm", "opera", "orchestra", "symphon", "piano", "baroque", "classica", "classique", "klasyczn", "klassisk", "mozart", "bach", "beethoven", "chamber"],
