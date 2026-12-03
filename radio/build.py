@@ -15,7 +15,14 @@ NAME_BLOCK = ["uganda", "iran", "maroc", "morocco", "quran", "coran", "islam", "
 KEYREQ = {
     "klasika": ["klassik", "classical", "classic fm", "opera", "orchestra", "symphon", "piano", "baroque", "classica", "classique", "klasyczn", "klassisk", "mozart", "bach", "beethoven", "chamber"],
 }
-CC_BLOCK = {"klasika": {"IR", "MA", "TN", "TR", "EG", "SA", "DZ", "IQ", "SY", "JO", "LB", "AE", "PK"}}
+FAR = {"IR", "DZ", "EG", "MA", "TN", "SA", "IQ", "SY", "JO", "LB", "PK", "IN", "CN", "TW", "HK", "MY", "ID", "TH", "ET", "TR", "KZ", "KG", "UZ", "BD", "VN", "PH", "AF", "AZ"}
+FAR_OK = {"kpop", "afrobeat"}
+NAMEREQ = {
+    "kaledine-muzika": ["christmas", "xmas", "weihnacht", "noel", "navidad", "natale", "santa", "holiday", "jul", "kerst", "swieta", "carol"],
+    "kpop": ["k-pop", "kpop", "k pop", "bts", "korea", "seoul", "popasia", "blackpink"],
+    "afrobeat": ["afro", "africa", "naija", "lagos", "ghana", "nigeria"],
+}
+CC_BLOCK = {"funk": {"BR"}, "country": {"BR"}, "klasika": {"IR", "MA", "TN", "TR", "EG", "SA", "DZ", "IQ", "SY", "JO", "LB", "AE", "PK"}}
 EXCL = {
     "rnb": ["rock", "classic rock", "country", "charts", "top 40", "africa", "african", "uganda", "afrobeat"],
     "hiphop": ["rock", "alternative", "metal", "indie", "lounge", "africa", "african", "uganda", "arabic"],
@@ -23,34 +30,34 @@ EXCL = {
     "house": ["pop", "charts", "top 40", "hits", "schlager"],
     "trance": ["pop", "charts", "top 40", "hits"],
     "drum-and-bass": ["pop", "charts", "top 40"],
-    "dubstep": ["pop", "charts", "top 40", "news", "talk"],
-    "sokiu-muzika": ["news", "talk", "schlager", "religious", "rock", "folk"],
-    "elektronine-muzika": ["news", "talk", "schlager", "religious", "pop", "top 40", "rock"],
+    "dubstep": ["pop", "charts", "top 40", "news", "talk", "house", "lounge", "hits"],
+    "sokiu-muzika": ["news", "talk", "schlager", "religious", "rock", "folk", "arabic", "80s", "oldies", "retro", "latin"],
+    "elektronine-muzika": ["news", "talk", "schlager", "religious", "pop", "top 40", "rock", "latin", "reggaeton", "russian"],
     "lofi": ["news", "talk", "malayalam", "indian", "bollywood"],
     "chill": ["news", "talk", "classic rock", "rock"],
-    "ambient": ["news", "talk", "pop", "rock", "hits", "religious"],
+    "ambient": ["news", "talk", "pop", "rock", "hits", "religious", "erotic", "jazz"],
     "dziazas": ["news", "talk", "rock", "pop"],
-    "bliuzas": ["news", "talk", "pop", "top 40", "metal"],
+    "bliuzas": ["news", "talk", "pop", "top 40", "metal", "country", "soft rock", "pop rock"],
     "klasika": ["pop", "hits", "dance", "arabic", "arabic music", "persian", "iranian", "oriental", "rock", "religious", "news", "talk", "top 40", "quran", "islamic", "traditional", "folk", "world music", "world", "turkish", "classic hits", "oldies", "classic rock"],
-    "soundtrack": ["news", "talk", "religious", "pop", "top 40"],
+    "soundtrack": ["news", "talk", "religious", "pop", "top 40", "christmas", "kids", "children"],
     "rokas": ["news", "talk", "pop", "hits", "top 40", "schlager", "metal", "heavy metal"],
-    "alternatyvi-muzika": ["news", "talk", "schlager", "metal", "heavy metal", "top 40", "religious"],
-    "punk": ["news", "talk", "pop", "top 40", "religious"],
+    "alternatyvi-muzika": ["news", "talk", "schlager", "metal", "heavy metal", "top 40", "religious", "80s", "greek", "neue deutsche welle"],
+    "punk": ["news", "talk", "pop", "top 40", "religious", "classic rock", "folk"],
     "metalas": ["pop", "hits", "news"],
-    "country": ["news", "talk", "religious", "christian", "gospel", "pop", "top 40"],
-    "folk": ["news", "talk", "religious", "christian", "pop", "top 40", "schlager", "dance", "arabic", "quran", "islamic", "turkish", "indian", "bollywood"],
+    "country": ["news", "talk", "religious", "christian", "gospel", "pop", "top 40", "sertanejo", "chillwave"],
+    "folk": ["news", "talk", "religious", "christian", "pop", "top 40", "schlager", "dance", "arabic", "quran", "islamic", "turkish", "indian", "bollywood", "volksmusik", "blasmusik", "heimat", "polka", "jazz", "lounge"],
     "regis": ["news", "talk", "pop", "top 40"],
     "lotynu": ["news", "talk", "religious"],
     "reggaeton": ["news", "talk", "religious", "rock"],
-    "funk": ["news", "talk", "rock", "metal", "religious", "brazilian funk", "funk carioca", "baile funk"],
-    "disco": ["news", "talk", "religious", "rock", "metal"],
+    "funk": ["news", "talk", "rock", "metal", "religious", "brazilian funk", "funk carioca", "baile funk", "60s", "oldies"],
+    "disco": ["news", "talk", "religious", "rock", "metal", "schlager", "deep house", "lounge"],
     "afrobeat": ["news", "talk", "religious", "christian", "gospel"],
     "kpop": ["news", "talk", "religious"],
-    "pop": ["news", "talk", "religious", "christian", "metal", "schlager", "folk", "arabic", "indian", "bollywood"],
-    "80-uju-hitai": ["news", "talk", "religious"],
-    "90-uju-hitai": ["news", "talk", "religious"],
-    "2000-uju-hitai": ["news", "talk", "religious"],
-    "senieji-hitai": ["news", "talk", "religious", "schlager"],
+    "pop": ["news", "talk", "religious", "christian", "metal", "schlager", "folk", "arabic", "indian", "bollywood", "country", "kpop", "k-pop", "70s", "80s", "90s", "oldies", "retro", "persian", "chinese", "classic rock", "alternative", "indie"],
+    "80-uju-hitai": ["news", "talk", "religious", "country", "schlager", "classic rock", "90s", "70s"],
+    "90-uju-hitai": ["news", "talk", "religious", "country", "schlager", "classic rock", "slow rock", "80s", "70s"],
+    "2000-uju-hitai": ["news", "talk", "religious", "country", "schlager", "classic rock", "80s", "70s"],
+    "senieji-hitai": ["news", "talk", "religious", "schlager", "80s", "90s", "2000s", "indian", "bollywood", "chinese"],
     "kaledine-muzika": ["news", "talk"],
 }
 
@@ -136,7 +143,13 @@ def relevant(s, slug, tags):
     name = (s.get("name") or "").lower()
     if not hit:
         return False
-    if hit[0] > 3 and not any(t in name for t in tags):
+    if hit[0] > 1 and not any(t in name for t in tags):
+        return False
+    cc = (s.get("countrycode") or "").upper()
+    if cc in FAR and slug not in FAR_OK:
+        return False
+    nr = NAMEREQ.get(slug)
+    if nr and not any(k in name for k in nr):
         return False
     if any(b in name for b in NAME_BLOCK):
         return False
