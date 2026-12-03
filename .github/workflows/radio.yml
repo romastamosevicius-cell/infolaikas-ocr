@@ -24,7 +24,7 @@ jobs:
       - name: Idiegti
         run: pip install -q requests pillow
       - name: Surinkti stotis
-        run: python3 radio/build.py
+        run: python3 -u radio/build.py
       - name: Issaugoti
         run: |
           git config user.name "infolaikas-radio"

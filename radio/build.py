@@ -202,23 +202,41 @@ def check(url):
             if ct and not ct.startswith(AUDIO) and "mpeg" not in ct and "aac" not in ct:
                 return None
             got = 0
+            t0 = time.time()
             for chunk in r.iter_content(4096):
                 got += len(chunk)
-                if got >= 8192:
+                if got >= 8192 or time.time() - t0 > 8:
                     break
             return r.url if got >= 4096 else None
     except Exception:
         return None
 
 
+def grab(url, cap, kinds):
+    t0 = time.time()
+    try:
+        with requests.get(url, headers=UA, stream=True, timeout=(5, 6), allow_redirects=True) as r:
+            if not r.ok:
+                return None, ""
+            ct = (r.headers.get("content-type") or "").lower()
+            if ct and not any(k in ct for k in kinds):
+                return None, ""
+            buf = b""
+            for chunk in r.iter_content(16384):
+                buf += chunk
+                if len(buf) > cap or time.time() - t0 > 10:
+                    return None, ""
+            return buf, r.url
+    except Exception:
+        return None, ""
+
+
 def fetch_img(url):
     try:
-        r = requests.get(url, headers=UA, timeout=8)
-        if not r.ok or len(r.content) > 900000 or len(r.content) < 200:
+        data, _ = grab(url, 900000, ("image", "octet-stream", "icon"))
+        if not data or len(data) < 200:
             return None
-        if "svg" in (r.headers.get("content-type") or "").lower():
-            return None
-        im = Image.open(io.BytesIO(r.content))
+        im = Image.open(io.BytesIO(data))
         if getattr(im, "format", "") == "ICO":
             try:
                 im.size = max(im.info.get("sizes") or [im.size])
@@ -238,20 +256,17 @@ def fetch_img(url):
 def page_icons(home):
     if not home or not home.startswith("http"):
         return []
-    try:
-        r = requests.get(home, headers=UA, timeout=8)
-        if not r.ok:
-            return []
-        doc = r.text[:300000]
-    except Exception:
+    data, final = grab(home, 600000, ("html", "xml"))
+    if not data:
         return []
+    doc = data.decode("utf-8", "ignore")
     out = []
     for tag in re.findall(r"<(?:link|meta)\b[^>]*>", doc, flags=re.I):
         low = tag.lower()
         m = re.search(r"(?:href|content)\s*=\s*[\"']([^\"']+)", tag, flags=re.I)
         if not m:
             continue
-        u = urljoin(r.url, html.unescape(m.group(1)))
+        u = urljoin(final, html.unescape(m.group(1)))
         if not u.startswith("http"):
             continue
         if "apple-touch-icon" in low:
