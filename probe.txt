@@ -1,37 +1,10 @@
-=== https://vynoteka.lt/
-<img src="/build/assets/images/vynoteka.svg" alt="vynoteka" class="brand-logo" v-img-loading-lazy>
-<img src="/build/assets/images/logos/banks/grayscale/citadele.svg" width="53" alt="citadele" v-img-loading-lazy>
-<img src="/build/assets/images/logos/banks/grayscale/luminor.svg" width="81" alt="luminor" v-img-loading-lazy>
-<meta name="theme-color" content="#ffffff">
-src="/build/assets/images/logos/banks/grayscale/artea.png"
-src="/build/assets/images/logos/banks/grayscale/citadele.svg"
-src="/build/assets/images/logos/banks/grayscale/luminor.svg"
-src="/build/assets/images/logos/banks/grayscale/maestro.svg"
-=== https://www.ciamarket.lt/
-<img id="navbar-logo" src="https://www.ciamarket.lt/logotipas_kaledinis.webp?v=1796213816" alt="navbar logo">
-<img class="card-logo" src="build/website/images/card-icon.png" alt="">
-<img class="card-logo me-2" src="build/website/images/card-icon.png" style="height:30px; width:auto" alt="">
-<meta property="og:image" content="https://www.ciamarket.lt/logotipas.png">
-<meta property="og:image:width" content="200" />
-src="https://www.ciamarket.lt/img/gerakaina/logo_gk1.png"
-src="https://www.ciamarket.lt/img/logo.png"
-src="https://www.ciamarket.lt/img/soc_logo/Facebook_Logo_Primary.png"
-src="https://www.ciamarket.lt/img/soc_logo/Instagram_Glyph_Gradient.png"
-=== https://expressmarket.lt/
-<img src="https://expressmarket.lt/wp-content/uploads/2021/12/logotipas.png" width="273" height="71" class="img-fluid" alt="Express Market" loading="eager" decoding="async" fetchpriority="high">
-src="https://expressmarket.lt/wp-content/uploads/2021/12/logotipas.png"
-=== https://gruste.lt/
-<img src="/files/logo.png" alt="Grūstė" title="Grūstė">
-<img src="/files/restaurants/Restoranas_pekinas_logo.png" alt="#"/>
-<meta property="og:image" content="https://gruste.lt/files/logo_300.jpg">
-src="/files/logo.png"
-src="/files/restaurants/Restoranas_pekinas_logo.png"
-=== https://gulbele.lt/
-<img class="logo img-responsive" src="https://gulbele.lt/img/logo-1793972205.jpg" alt="Gulbele">
-src="https://gulbele.lt/img/logo-1793972205.jpg"
-=== https://www.elimart.lt/
-<img src="https://irp.cdn-website.com//75553b5e/dms3rep/multi/opt/elimart-logo-161w.png" id="1808286932" class="" data-dm-image-path="https://irp-cdn.multiscreensite.com/75553b5e/dms3rep/multi/elimart-logo.png" alt="Elimart logotipas" onerror="handleImageLoadError(this)" height="42.84375" width="134.640625"/>
-<img src="https://irp.cdn-website.com//75553b5e/dms3rep/multi/opt/tausistema-logo%402x-170w.png" id="1552732014" class="" alt="Tausistema logotipas" data-dm-image-path="https://irp-cdn.multiscreensite.com/75553b5e/dms3rep/multi/tausistema-logo%402x.png" onerror="handleImageLoadError(this)" height="41.265625" width="142.0"/>
-<meta property="og:image" content="https://irp.cdn-website.com/75553b5e/dms3rep/multi/opt/elimart-TAU-prekybos-centras-open-graph-1920w.jpeg"/>
-src="https://irp.cdn-website.com//75553b5e/dms3rep/multi/opt/elimart-logo-161w.png"
-src="https://irp.cdn-website.com//75553b5e/dms3rep/multi/opt/tausistema-logo%402x-170w.png"
+=== size
+5690 /tmp/p.html
+=== classes
+=== assets
+=== inads
+0
+=== tags
+=== THEME 
+curl: option : blank argument where content is expected
+curl: try 'curl --help' or 'curl --manual' for more information
