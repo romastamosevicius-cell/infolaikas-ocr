@@ -9,6 +9,11 @@ UA = {"User-Agent": "infolaikas.lt-radijas/1.0 (+https://infolaikas.lt/radijas/)
 SERVERS = ["https://de1.api.radio-browser.info", "https://fi1.api.radio-browser.info", "https://nl1.api.radio-browser.info", "https://de2.api.radio-browser.info"]
 MAX, MIN, CAND = 20, 8, 45
 SKIP_CC = {"RU", "BY"}
+NAME_BLOCK = ["uganda", "iran", "maroc", "morocco", "quran", "coran", "islam", "radio rmf"]
+KEYREQ = {
+    "klasika": ["klassik", "classical", "classic fm", "opera", "orchestra", "symphon", "piano", "baroque", "classica", "classique", "klasyczn", "klassisk", "mozart", "bach", "beethoven", "chamber"],
+}
+CC_BLOCK = {"klasika": {"IR", "MA", "TN", "TR", "EG", "SA", "DZ", "IQ", "SY", "JO", "LB", "AE", "PK"}}
 EXCL = {
     "rnb": ["rock", "classic rock", "country", "charts", "top 40", "africa", "african", "uganda", "afrobeat"],
     "hiphop": ["rock", "alternative", "metal", "indie", "lounge", "africa", "african", "uganda", "arabic"],
@@ -90,6 +95,13 @@ def relevant(s, slug, tags):
     if not hit:
         return False
     if hit[0] > 3 and not any(t in name for t in tags):
+        return False
+    if any(b in name for b in NAME_BLOCK):
+        return False
+    if (s.get("countrycode") or "").upper() in CC_BLOCK.get(slug, set()):
+        return False
+    req = KEYREQ.get(slug)
+    if req and not any(k in name or any(k in x for x in st) for k in req):
         return False
     bad = EXCL.get(slug, [])
     if any(t in bad for t in st):
