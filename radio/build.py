@@ -10,8 +10,8 @@ SERVERS = ["https://de1.api.radio-browser.info", "https://fi1.api.radio-browser.
 MAX, MIN, CAND = 20, 8, 45
 SKIP_CC = {"RU", "BY"}
 EXCL = {
-    "rnb": ["rock", "classic rock", "country", "charts", "top 40", "africa", "uganda"],
-    "hiphop": ["rock", "alternative", "metal", "indie", "lounge"],
+    "rnb": ["rock", "classic rock", "country", "charts", "top 40", "africa", "african", "uganda", "afrobeat"],
+    "hiphop": ["rock", "alternative", "metal", "indie", "lounge", "africa", "african", "uganda", "arabic"],
     "techno": ["pop", "charts", "top 40", "hits", "schlager"],
     "house": ["pop", "charts", "top 40", "hits", "schlager"],
     "trance": ["pop", "charts", "top 40", "hits"],
@@ -19,8 +19,8 @@ EXCL = {
     "lofi": ["news", "talk", "malayalam", "indian", "bollywood"],
     "chill": ["news", "talk", "classic rock", "rock"],
     "dziazas": ["news", "talk", "rock", "pop"],
-    "klasika": ["pop", "hits", "dance", "arabic", "persian", "iranian", "oriental", "rock", "religious", "news", "talk", "top 40"],
-    "rokas": ["news", "talk", "pop", "hits", "top 40", "schlager"],
+    "klasika": ["pop", "hits", "dance", "arabic", "arabic music", "persian", "iranian", "oriental", "rock", "religious", "news", "talk", "top 40", "quran", "islamic", "traditional", "folk", "world music", "world", "turkish", "classic hits", "oldies", "classic rock"],
+    "rokas": ["news", "talk", "pop", "hits", "top 40", "schlager", "metal", "heavy metal"],
     "metalas": ["pop", "hits", "news"],
     "regis": ["news", "talk", "pop", "top 40"],
     "lotynu": ["news", "talk", "religious"],
@@ -52,7 +52,10 @@ CC = {"DE": "Vokietija", "US": "JAV", "GB": "Jungtinė Karalystė", "FR": "Pranc
       "MX": "Meksika", "AR": "Argentina", "CO": "Kolumbija", "CU": "Kuba", "JP": "Japonija", "KR": "Pietų Korėja", "JM": "Jamaika", "TR": "Turkija",
       "RS": "Serbija", "HR": "Kroatija", "SK": "Slovakija", "SI": "Slovėnija", "LU": "Liuksemburgas", "IS": "Islandija", "CL": "Čilė", "PE": "Peru",
       "VE": "Venesuela", "DO": "Dominikos Respublika", "PR": "Puerto Rikas", "ZA": "Pietų Afrika", "IN": "Indija", "IL": "Izraelis", "CY": "Kipras",
-      "MT": "Malta", "MC": "Monakas", "AD": "Andora", "TH": "Tailandas", "SG": "Singapūras", "EC": "Ekvadoras", "UY": "Urugvajus", "PA": "Panama"}
+      "MT": "Malta", "MC": "Monakas", "AD": "Andora", "TH": "Tailandas", "SG": "Singapūras", "EC": "Ekvadoras", "UY": "Urugvajus", "PA": "Panama", "MA": "Marokas", "TN": "Tunisas", "IR": "Iranas", "KG": "Kirgizija",
+      "AL": "Albanija", "MY": "Malaizija", "AE": "Jungtiniai Arabų Emyratai", "NC": "Naujoji Kaledonija", "BO": "Bolivija", "UG": "Uganda", "CR": "Kosta Rika",
+      "GT": "Gvatemala", "HN": "Hondūras", "SV": "Salvadoras", "NI": "Nikaragva", "PY": "Paragvajus", "PH": "Filipinai", "ID": "Indonezija", "CN": "Kinija", "TW": "Taivanas",
+      "HK": "Honkongas", "EG": "Egiptas", "NG": "Nigerija", "KE": "Kenija", "GH": "Gana", "BA": "Bosnija ir Hercegovina", "MK": "Šiaurės Makedonija", "ME": "Juodkalnija", "MD": "Moldova", "GE": "Sakartvelas", "AM": "Armėnija", "AZ": "Azerbaidžanas", "KZ": "Kazachstanas"}
 
 AUDIO = ("audio/", "application/ogg", "application/octet-stream", "video/mp2t")
 
@@ -72,6 +75,7 @@ def clean(s):
     s = (s or "").replace("​", "").replace("_", " ")
     s = re.sub(r"\((?:\d+\s*k(?:bps)?\s*)?(?:mp3|aac\+?|ogg)?\)", "", s, flags=re.I)
     s = re.sub(r"\b\d{2,3}\s*k(?:bps)?\b", "", s, flags=re.I)
+    s = re.sub(r"\((?:low|high) quality\)", "", s, flags=re.I)
     s = re.sub(r"^[#\s*.\-|]+", "", s)
     s = re.sub(r"\s+", " ", s).strip(" -|@#*.")
     return s[:60]
@@ -88,7 +92,7 @@ def relevant(s, slug, tags):
     if hit[0] > 3 and not any(t in name for t in tags):
         return False
     bad = EXCL.get(slug, [])
-    if any(t in bad for t in st[:6]):
+    if any(t in bad for t in st):
         return False
     return True
 
