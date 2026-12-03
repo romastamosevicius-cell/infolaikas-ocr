@@ -1,4 +1,6 @@
-import hashlib, io, json, os, re, sys, time
+import hashlib, html, io, json, os, re, sys, time
+from concurrent.futures import ThreadPoolExecutor
+from urllib.parse import urljoin, urlparse
 import requests
 from PIL import Image
 
@@ -7,8 +9,90 @@ OUT = os.path.join(HERE, "stiliai.json")
 LOGOS = os.path.join(HERE, "logos")
 UA = {"User-Agent": "infolaikas.lt-radijas/1.0 (+https://infolaikas.lt/radijas/)"}
 SERVERS = ["https://de1.api.radio-browser.info", "https://fi1.api.radio-browser.info", "https://nl1.api.radio-browser.info", "https://de2.api.radio-browser.info"]
-MAX, MIN, CAND = 20, 8, 45
+MAX, MIN, CAND = 40, 8, 90
 SKIP_CC = {"RU", "BY", "LT"}
+NAME_BLOCK = ["uganda", "iran", "maroc", "morocco", "quran", "coran", "islam", "radio rmf"]
+KEYREQ = {
+    "klasika": ["klassik", "classical", "classic fm", "opera", "orchestra", "symphon", "piano", "baroque", "classica", "classique", "klasyczn", "klassisk", "mozart", "bach", "beethoven", "chamber"],
+}
+CC_BLOCK = {"klasika": {"IR", "MA", "TN", "TR", "EG", "SA", "DZ", "IQ", "SY", "JO", "LB", "AE", "PK"}}
+EXCL = {
+    "rnb": ["rock", "classic rock", "country", "charts", "top 40", "africa", "african", "uganda", "afrobeat"],
+    "hiphop": ["rock", "alternative", "metal", "indie", "lounge", "africa", "african", "uganda", "arabic"],
+    "techno": ["pop", "charts", "top 40", "hits", "schlager"],
+    "house": ["pop", "charts", "top 40", "hits", "schlager"],
+    "trance": ["pop", "charts", "top 40", "hits"],
+    "drum-and-bass": ["pop", "charts", "top 40"],
+    "dubstep": ["pop", "charts", "top 40", "news", "talk"],
+    "sokiu-muzika": ["news", "talk", "schlager", "religious", "rock", "folk"],
+    "elektronine-muzika": ["news", "talk", "schlager", "religious", "pop", "top 40", "rock"],
+    "lofi": ["news", "talk", "malayalam", "indian", "bollywood"],
+    "chill": ["news", "talk", "classic rock", "rock"],
+    "ambient": ["news", "talk", "pop", "rock", "hits", "religious"],
+    "dziazas": ["news", "talk", "rock", "pop"],
+    "bliuzas": ["news", "talk", "pop", "top 40", "metal"],
+    "klasika": ["pop", "hits", "dance", "arabic", "arabic music", "persian", "iranian", "oriental", "rock", "religious", "news", "talk", "top 40", "quran", "islamic", "traditional", "folk", "world music", "world", "turkish", "classic hits", "oldies", "classic rock"],
+    "soundtrack": ["news", "talk", "religious", "pop", "top 40"],
+    "rokas": ["news", "talk", "pop", "hits", "top 40", "schlager", "metal", "heavy metal"],
+    "alternatyvi-muzika": ["news", "talk", "schlager", "metal", "heavy metal", "top 40", "religious"],
+    "punk": ["news", "talk", "pop", "top 40", "religious"],
+    "metalas": ["pop", "hits", "news"],
+    "country": ["news", "talk", "religious", "christian", "gospel", "pop", "top 40"],
+    "folk": ["news", "talk", "religious", "christian", "pop", "top 40", "schlager", "dance", "arabic", "quran", "islamic", "turkish", "indian", "bollywood"],
+    "regis": ["news", "talk", "pop", "top 40"],
+    "lotynu": ["news", "talk", "religious"],
+    "reggaeton": ["news", "talk", "religious", "rock"],
+    "funk": ["news", "talk", "rock", "metal", "religious", "brazilian funk", "funk carioca", "baile funk"],
+    "disco": ["news", "talk", "religious", "rock", "metal"],
+    "afrobeat": ["news", "talk", "religious", "christian", "gospel"],
+    "kpop": ["news", "talk", "religious"],
+    "pop": ["news", "talk", "religious", "christian", "metal", "schlager", "folk", "arabic", "indian", "bollywood"],
+    "80-uju-hitai": ["news", "talk", "religious"],
+    "90-uju-hitai": ["news", "talk", "religious"],
+    "2000-uju-hitai": ["news", "talk", "religious"],
+    "senieji-hitai": ["news", "talk", "religious", "schlager"],
+    "kaledine-muzika": ["news", "talk"],
+}
+
+STYLES = [
+    ("pop", "Pop muzika", ["pop", "top 40", "pop music"]),
+    ("sokiu-muzika", "Šokių muzika", ["dance", "eurodance", "edm", "electronic dance music"]),
+    ("elektronine-muzika", "Elektroninė muzika", ["electronic", "electronica", "electro"]),
+    ("house", "House", ["house", "deep house", "tech house"]),
+    ("techno", "Techno", ["techno", "minimal techno"]),
+    ("trance", "Trance", ["trance", "progressive trance", "uplifting trance"]),
+    ("drum-and-bass", "Drum & bass", ["drum and bass", "drum & bass", "dnb", "drum n bass"]),
+    ("dubstep", "Dubstep", ["dubstep", "bass music", "brostep"]),
+    ("hiphop", "Hip-hop ir repas", ["hip hop", "hip-hop", "hiphop", "rap"]),
+    ("rnb", "RnB ir soul", ["rnb", "r&b", "soul", "rhythm and blues"]),
+    ("funk", "Funk", ["funk", "funky"]),
+    ("disco", "Disco", ["disco", "italo disco", "nu disco", "disco funk"]),
+    ("afrobeat", "Afrobeat", ["afrobeat", "afrobeats", "afro"]),
+    ("regis", "Regis", ["reggae", "dub", "ska"]),
+    ("reggaeton", "Reggaeton", ["reggaeton", "urbano latino", "dembow"]),
+    ("lotynu", "Lotynų muzika", ["latin", "salsa", "latino", "bachata", "cumbia"]),
+    ("kpop", "K-pop", ["k-pop", "kpop", "korean pop"]),
+    ("80-uju-hitai", "80-ųjų hitai", ["80s", "80er", "80's", "1980s"]),
+    ("90-uju-hitai", "90-ųjų hitai", ["90s", "90er", "90's", "1990s"]),
+    ("2000-uju-hitai", "2000-ųjų hitai", ["2000s", "00s", "2000er", "00er"]),
+    ("senieji-hitai", "Senieji hitai", ["oldies", "60s", "70s", "golden oldies"]),
+    ("rokas", "Rokas", ["rock", "classic rock", "hard rock"]),
+    ("alternatyvi-muzika", "Indie ir alternatyvi muzika", ["indie", "alternative", "alternative rock", "indie rock"]),
+    ("punk", "Pankrokas", ["punk", "punk rock", "pop punk", "hardcore punk"]),
+    ("metalas", "Metalas", ["metal", "heavy metal"]),
+    ("bliuzas", "Bliuzas", ["blues", "blues rock", "delta blues"]),
+    ("country", "Kantri muzika", ["country", "classic country", "americana", "bluegrass"]),
+    ("folk", "Folk muzika", ["folk", "folk rock", "acoustic", "singer-songwriter"]),
+    ("chill", "Chill ir lounge", ["chillout", "chill", "lounge", "downtempo"]),
+    ("lofi", "Lo-fi", ["lofi", "lo-fi", "lo fi", "chillhop"]),
+    ("ambient", "Ambient", ["ambient", "dark ambient", "space music", "drone"]),
+    ("dziazas", "Džiazas", ["jazz", "smooth jazz"]),
+    ("klasika", "Klasikinė muzika", ["classical", "classical music"]),
+    ("soundtrack", "Filmų muzika", ["soundtrack", "soundtracks", "film music", "movie soundtracks", "filmmusik", "score"]),
+    ("kaledine-muzika", "Kalėdinė muzika", ["christmas", "christmas music", "xmas", "weihnachten", "holiday"]),
+]
+
+CC = {"RU", "BY", "LT"}
 NAME_BLOCK = ["uganda", "iran", "maroc", "morocco", "quran", "coran", "islam", "radio rmf"]
 KEYREQ = {
     "klasika": ["klassik", "classical", "classic fm", "opera", "orchestra", "symphon", "piano", "baroque", "classica", "classique", "klasyczn", "klassisk", "mozart", "bach", "beethoven", "chamber"],
@@ -127,31 +211,96 @@ def check(url):
         return None
 
 
-def logo(uuid, url):
-    if not url or not url.startswith("http"):
-        return ""
-    name = uuid.replace("-", "")[:14] + ".webp"
-    path = os.path.join(LOGOS, name)
+def fetch_img(url):
     try:
         r = requests.get(url, headers=UA, timeout=8)
-        if not r.ok or len(r.content) > 600000 or len(r.content) < 200:
-            return ""
+        if not r.ok or len(r.content) > 900000 or len(r.content) < 200:
+            return None
+        if "svg" in (r.headers.get("content-type") or "").lower():
+            return None
         im = Image.open(io.BytesIO(r.content))
+        if getattr(im, "format", "") == "ICO":
+            try:
+                im.size = max(im.info.get("sizes") or [im.size])
+            except Exception:
+                pass
         im = im.convert("RGBA")
-        if min(im.size) < 32:
-            return ""
-        im.thumbnail((128, 128))
-        bg = Image.new("RGBA", (128, 128), (255, 255, 255, 255))
-        bg.paste(im, ((128 - im.width) // 2, (128 - im.height) // 2), im)
-        buf = io.BytesIO()
-        bg.convert("RGB").save(buf, "WEBP", quality=78, method=6)
-        data = buf.getvalue()
-        old = open(path, "rb").read() if os.path.exists(path) else b""
-        if old != data:
-            open(path, "wb").write(data)
-        return name
+        if min(im.size) < 48:
+            return None
+        ex = im.convert("L").getextrema()
+        if ex[1] - ex[0] < 12:
+            return None
+        return im
     except Exception:
+        return None
+
+
+def page_icons(home):
+    if not home or not home.startswith("http"):
+        return []
+    try:
+        r = requests.get(home, headers=UA, timeout=8)
+        if not r.ok:
+            return []
+        doc = r.text[:300000]
+    except Exception:
+        return []
+    out = []
+    for tag in re.findall(r"<(?:link|meta)\b[^>]*>", doc, flags=re.I):
+        low = tag.lower()
+        m = re.search(r"(?:href|content)\s*=\s*[\"']([^\"']+)", tag, flags=re.I)
+        if not m:
+            continue
+        u = urljoin(r.url, html.unescape(m.group(1)))
+        if not u.startswith("http"):
+            continue
+        if "apple-touch-icon" in low:
+            out.append((0, u))
+        elif re.search(r"rel\s*=\s*[\"'][^\"']*icon", low):
+            sz = re.search(r"sizes\s*=\s*[\"'](\d+)", low)
+            out.append((1 if sz and int(sz.group(1)) >= 96 else 3, u))
+        elif "og:image" in low or "twitter:image" in low:
+            out.append((2, u))
+    out.sort(key=lambda x: x[0])
+    seen, res = set(), []
+    for _, u in out:
+        if u not in seen:
+            seen.add(u)
+            res.append(u)
+    return res[:5]
+
+
+def logo(uuid, fav, home):
+    name = uuid.replace("-", "")[:14] + ".webp"
+    path = os.path.join(LOGOS, name)
+    tries = []
+    if fav and fav.startswith("http"):
+        tries.append(fav)
+    tries += page_icons(home)
+    host = urlparse(home or "").netloc
+    if host:
+        tries.append("https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=128&url=https://" + host)
+    im = None
+    for u in tries:
+        im = fetch_img(u)
+        if im is not None:
+            break
+    if im is None:
         return ""
+    w, h = im.size
+    if w / h > 2.6 or h / w > 2.6:
+        return ""
+    k = 112 / max(w, h)
+    im = im.resize((max(1, round(w * k)), max(1, round(h * k))), Image.LANCZOS)
+    bg = Image.new("RGBA", (128, 128), (255, 255, 255, 255))
+    bg.paste(im, ((128 - im.width) // 2, (128 - im.height) // 2), im)
+    buf = io.BytesIO()
+    bg.convert("RGB").save(buf, "WEBP", quality=80, method=6)
+    data = buf.getvalue()
+    old = open(path, "rb").read() if os.path.exists(path) else b""
+    if old != data:
+        open(path, "wb").write(data)
+    return name
 
 
 def main():
@@ -180,10 +329,8 @@ def main():
                     continue
                 cand[u] = s
         ranked = sorted(cand.values(), key=lambda s: (int(s.get("clickcount") or 0) * 3 + int(s.get("votes") or 0)), reverse=True)
-        picked, names = [], set()
-        for s in ranked[:CAND * 2]:
-            if len(picked) >= MAX:
-                break
+        pool, names = [], set()
+        for s in ranked[:CAND]:
             nm = clean(s.get("name"))
             key = re.sub(r"[^a-z0-9]", "", nm.lower())
             if not nm or key in names:
@@ -194,34 +341,39 @@ def main():
                     urls.append(u)
             if not urls:
                 continue
-            good = [g for g in (check(u) for u in urls) if g]
-            if not good:
-                continue
             names.add(key)
+            pool.append((s, nm, urls))
+        with ThreadPoolExecutor(16) as ex:
+            checked = list(ex.map(lambda t: [g for g in (check(u) for u in t[2]) if g], pool))
+        good = [(t[0], t[1], g) for t, g in zip(pool, checked) if g][:MAX]
+        with ThreadPoolExecutor(12) as ex:
+            logos = list(ex.map(lambda t: logo(t[0]["stationuuid"], t[0].get("favicon") or "", t[0].get("homepage") or ""), good))
+        picked = []
+        for (s, nm, g), lg in zip(good, logos):
             uuid = s["stationuuid"]
             cc = (s.get("countrycode") or "").upper()
             picked.append({
                 "id": uuid.replace("-", "")[:14],
                 "name": nm,
-                "url": good[0],
-                "alt": good[1] if len(good) > 1 and good[1] != good[0] else "",
+                "url": g[0],
+                "alt": g[1] if len(g) > 1 and g[1] != g[0] else "",
                 "cc": cc,
                 "country": CC.get(cc, s.get("country") or ""),
                 "codec": (s.get("codec") or "").upper(),
                 "br": int(s.get("bitrate") or 0),
                 "home": s.get("homepage") or "",
-                "logo": logo(uuid, s.get("favicon") or ""),
+                "logo": lg,
             })
-            time.sleep(0.2)
+        picked.sort(key=lambda p: 0 if p["logo"] else 1)
         for p in picked:
             if p["logo"]:
                 seen.add(p["logo"])
-        print(slug, "kandidatu:", len(cand), "atrinkta:", len(picked))
+        print(slug, "kandidatu:", len(cand), "atrinkta:", len(picked), "su logo:", sum(1 for p in picked if p["logo"]))
         out.append({"slug": slug, "name": name, "on": len(picked) >= MIN, "stations": picked})
     for f in os.listdir(LOGOS):
         if f not in seen:
             os.remove(os.path.join(LOGOS, f))
-    body = {"v": 1, "styles": out}
+    body = {"v": 2, "styles": out}
     sig = hashlib.sha1(json.dumps(body, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
     prev = {}
     if os.path.exists(OUT):
