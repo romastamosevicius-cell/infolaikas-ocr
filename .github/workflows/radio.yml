@@ -1,0 +1,36 @@
+name: Radijo stiliai
+
+on:
+  push:
+    paths:
+      - radio/build.py
+  schedule:
+    - cron: "17 3 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: radio
+  cancel-in-progress: false
+
+jobs:
+  radio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Idiegti
+        run: pip install -q requests pillow
+      - name: Surinkti stotis
+        run: python3 radio/build.py
+      - name: Issaugoti
+        run: |
+          git config user.name "infolaikas-radio"
+          git config user.email "radio@users.noreply.github.com"
+          git add -A radio
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Radijo stiliai atnaujinti"
+          for i in 1 2 3 4; do git pull --rebase -q && git push -q && exit 0; sleep 7; done
+          exit 1
