@@ -1,0 +1,22 @@
+const {chromium}=require('playwright');
+(async()=>{const b=await chromium.launch({channel:'chrome',headless:true,args:['--disable-blink-features=AutomationControlled']});
+const c=await b.newContext({locale:'lt-LT',userAgent:'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36',viewport:{width:1300,height:900}});
+const p=await c.newPage();const reqs=[];
+p.on('request',r=>{const u=r.url();if(/google|gtag|gtm|doubleclick|fundingchoices|cloudflare|zaraz|cdn-cgi/i.test(u))reqs.push('REQ '+r.method()+' '+u.slice(0,220))});
+p.on('response',r=>{const u=r.url();if(/collect|gtag\/js|cdn-cgi|zaraz/i.test(u))reqs.push('RES '+r.status()+' '+u.slice(0,160))});
+p.on('console',m=>reqs.push('CON '+m.type()+' '+m.text().slice(0,200)));
+p.on('pageerror',e=>reqs.push('ERR '+e.message.slice(0,200)));
+await p.goto('https://infolaikas.lt/',{waitUntil:'domcontentloaded',timeout:60000}).catch(e=>reqs.push('NAV '+e.message));
+await p.waitForTimeout(15000);
+console.log('TITLE',await p.title());
+const h=await p.content();
+console.log('=== head scripts');
+console.log((h.match(/<script[^>]*>[\s\S]{0,400}?<\/script>/g)||[]).filter(s=>/gtag|google|dataLayer|consent|rocket|zaraz|litespeed|delay/i.test(s)).map(s=>s.slice(0,600)).join('\n---\n'));
+console.log('=== script srcs');console.log((h.match(/<script[^>]*src="[^"]+"[^>]*>/g)||[]).join('\n'));
+const btn=await p.$('button.fc-cta-consent, .fc-button.fc-cta-consent');
+console.log('CONSENT BTN',!!btn); if(btn){await btn.click();await p.waitForTimeout(3000);}
+await p.mouse.wheel(0,2000);await p.waitForTimeout(3000);
+await p.goto('https://infolaikas.lt/orai/',{waitUntil:'domcontentloaded',timeout:60000}).catch(()=>{});await p.waitForTimeout(8000);
+console.log('dl',await p.evaluate(()=>JSON.stringify((window.dataLayer||[]).slice(0,15).map(x=>Array.from(x).slice?Array.from(x).slice(0,3):x)).slice(0,2500)).catch(e=>e.message));
+console.log('=== reqs');console.log(reqs.join('\n'));
+await b.close();})();
