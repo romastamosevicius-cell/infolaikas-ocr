@@ -1,5 +1,5 @@
 {
-    "t": 1796591054,
+    "t": 1796594672,
     "leaflets": [
         {
             "id": "maxima-56abfbcceb6d9d71915f5c5321ddd57b",
@@ -339,269 +339,227 @@
             "ref": "https://www.maxima.lt/leidiniai/maisto_krautuve",
             "pages": [
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bacb7fa3-062b-407e-9763-9e547135d4c4/Pages/1/Zoom.jpg?token=HS256-GK_MWZSzdjZDmnZM2UYJ6kmIUfjFThiCJ8T75yQ6U5E&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbacb7fa3-062b-407e-9763-9e547135d4c4%2fPages%2f&expires=1796667097"
+                    "https://cdn.ipaper.io/iPaper/Papers/bacb7fa3-062b-407e-9763-9e547135d4c4/Pages/1/Zoom.jpg?token=HS256-6J-2laYfz5wCNgKAsVj1CWzbxjatRW8Loh9NXVW1nqc&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbacb7fa3-062b-407e-9763-9e547135d4c4%2fPages%2f&expires=1796666943"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bacb7fa3-062b-407e-9763-9e547135d4c4/Pages/2/Zoom.jpg?token=HS256-GK_MWZSzdjZDmnZM2UYJ6kmIUfjFThiCJ8T75yQ6U5E&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbacb7fa3-062b-407e-9763-9e547135d4c4%2fPages%2f&expires=1796667097"
+                    "https://cdn.ipaper.io/iPaper/Papers/bacb7fa3-062b-407e-9763-9e547135d4c4/Pages/2/Zoom.jpg?token=HS256-6J-2laYfz5wCNgKAsVj1CWzbxjatRW8Loh9NXVW1nqc&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbacb7fa3-062b-407e-9763-9e547135d4c4%2fPages%2f&expires=1796666943"
                 ]
             ],
             "pdf": "",
             "flip": ""
         },
         {
-            "id": "lidl-137b210d7d8a6d7e76c9b10f3ab0316c",
+            "id": "lidl-2cc89538134b00ab92e44b22e63ee79b",
             "chain": "lidl",
             "title": "Maisto prekių pasiūlymai",
-            "sig": "1ab25dc7a79b77cfbb736c39923f6697",
-            "ref": "https://www.lidl.lt/l/lt/leidinys/maisto-prekiu-pasiulymai-20261130-kw49-pr/ar/0",
+            "sig": "e21b0c87fb0be53dfc07d4d27a449888",
+            "ref": "https://www.lidl.lt/l/lt/leidinys/maisto-prekiu-pasiulymai-20261207-kw50-pr/ar/0",
             "pages": [
                 [
-                    "https://imgproxy.leaflets.schwarz/vH6DeT9h-kpIPBkfadtIOgS0DdqLCHxSlZekQDl8Ep0/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDAtNGI5YS03Yjg0LTgwZDctYTllYjUwOTMyOTQ4L3BhZ2UtMDFfOTBkMDljYjNlNWVhMTk5M2VjODA5OGVkMzY0ZDQ1NDUucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/x-CEwIsdYQ8UKr5gTbFMQdREpytRFW5vqKEZwKAYE5o/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMDFfNmFlNGYwNzBmYzYxYTQyMDVlOTk0YmQ2NDg1NmQwZjUucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/hYVxzD6ymiKlWDSMCkfa_1Gw_z4DrVZlI3UnlIX68M0/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDAtNGI5YS03Yjg0LTgwZDctYTllYjUwOTMyOTQ4L3BhZ2UtMDJfYWNiYzhmZjAxZGQzYTIwOTU3YmVlYjU4ZjkyMTllNTkucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/_svfheR3F_6m_zGRSVR0tF9Ym5frtjKBnYoxIwrqh_I/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMDJfMjNkYWY4YTczMjc0ZDVkZjQzOGM1ZGY0Y2U3MzBmZDkucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/xSRqI7itXbgtUTPEOkdCOLBr0R6NnaboV5RbiFsBJms/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDAtNGI5YS03Yjg0LTgwZDctYTllYjUwOTMyOTQ4L3BhZ2UtMDNfYjkwMDNlYzUxMzFmZDRhZmMyNjM5NDc1NTkxYTllYTkucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/plnXthMU3ppSrBuoXhDuYqP-ezilKjO5YiFVowd5oZQ/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMDNfNjgwNjVjMTNlMTdhY2FlMjk0YjdlY2IxOWRhNzkyMzQucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/bGFfGhqIxJldxLI981cohPxVdNN_CJCE2Vz7G90CI0g/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDAtNGI5YS03Yjg0LTgwZDctYTllYjUwOTMyOTQ4L3BhZ2UtMDRfM2QwNGU0YjM1ZjJiZTgyMDk3NTZmM2Y0MTU2ZDYyZmMucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/HUCowuin4lu_C10C4bco8W-aLpuk3M4sCA91MntW62Q/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMDRfNDhlNjZmOWRjOTg3MzI5NjZlNWMwZDFkZDhiMmU1OWEucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/oxJ4ff8QUnMCsesMF03xiBD3KHowU66FlFmj5VRO44c/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDAtNGI5YS03Yjg0LTgwZDctYTllYjUwOTMyOTQ4L3BhZ2UtMDVfM2U5Y2Y1Y2FlZDk1NWFhODRmZjY2OTRlMzg2Zjk4YWQucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/x9OTSTLjmRFfxKkK_6J4hQQ7mb_Re8vIoYAOzaAk5ic/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMDVfNGY2ZDZlMGRkODdmYjcxYTkwNGJmNWU3ZDEwMTRjNTcucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/vc9FH8IdcwA9hK8sZFstE4Dux193VwNtLnq-uU2KX9Q/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDAtNGI5YS03Yjg0LTgwZDctYTllYjUwOTMyOTQ4L3BhZ2UtMDZfOGZiN2MyMDkxMGVhZjdlYmMzY2FkZTdlYmYxZDcyNjYucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/8iexbKpZJsIWSpiCFgGjIUYgxKSg91ROOhPhh7sdy_Q/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMDZfMzZjYjQ3N2VkMzgzNDBjYjFkNjFjYTU1MTlhMTBiNTAucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/KtpAex218izwzxZ0hMAwS25bKcywT7_VhYszlAHQFNo/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDAtNGI5YS03Yjg0LTgwZDctYTllYjUwOTMyOTQ4L3BhZ2UtMDdfZTY4MmU0OGVlOWNhNzljNDlmZTg2OTE4ZmNhNzlmYWUucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/etmHk75FvfAcCFh98MYROk4QobDyAo6xMeehytFZWiw/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMDdfM2ZkZjAwMzI1YWUwMjY3MjU2ZmU2MGRmNTNjZGYzYWUucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/KZHJq4faQjCZbv4d5_vPN_D93LB5QiGXIJEusUu97_4/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDAtNGI5YS03Yjg0LTgwZDctYTllYjUwOTMyOTQ4L3BhZ2UtMDhfYmUxYmZhMWU4NTZiMTE2NTRiMWQzODJkYzAyMTZhZGIucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/eGsJXj42gKQEkxz1IgOLj42H7SDe6ajtsYES1WWUT9Y/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMDhfNGJmMDQxOWE3NWE1MWFiYTUwNGI0YmUwOTg0YTI1ZjYucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/G3SiCVQ9M7oVTiPTyHvw48Z1k24GupCYB9kBLYzySbU/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDAtNGI5YS03Yjg0LTgwZDctYTllYjUwOTMyOTQ4L3BhZ2UtMDlfM2IwMjkzZDlhM2JkNDU3ZThjYmQwZTI0Yjk1MTU1YjgucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/QlxYpOtkBPo0fCty7X6qkUeyq9hFauW6HwBrNzaYphg/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMDlfZDY4ZjBmZWM5ZGJhNGUwZTE0ZmE0M2U0MmFlNmZiMTAucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/OqlXlSYUrcDrvsrT2FoMYPI8JECFzqjtKK1EftTXXeA/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDAtNGI5YS03Yjg0LTgwZDctYTllYjUwOTMyOTQ4L3BhZ2UtMTBfMmM3OTE2NzUyODg5OTM0OThhZmVkZmI3NWY5YWZjNTIucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/XI2ipQIczbMU98vuBiJrfyhCrskOlx3e7ADGwHeKy5M/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMTBfNjgyOTUwN2M0OGI2NWY0MGRlNjYyMjk1ZmM1ZDg4YTkucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/705z0yAD2s-rzrhHkgMjE4RnbwVyY5kgYnIWvYdr0gw/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDAtNGI5YS03Yjg0LTgwZDctYTllYjUwOTMyOTQ4L3BhZ2UtMTFfMmQ1NmY5ZmU0YjlhZTVhMTYxN2M3Mjk4ZjBiZDk1NDcucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/gkmQYQ4u5rDM0lTGSoi8r_Hs7ILXD-XVet3fACEnDHY/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMTFfNDEyYjMyNTc2OWVjNDQyNmU3OTc2YzdjMjJlMmNlODkucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/1rKU_Tu4LjD2ZrEueX0rx65oSH0EqcccIp60w24Dogo/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDAtNGI5YS03Yjg0LTgwZDctYTllYjUwOTMyOTQ4L3BhZ2UtMTJfZDM5YTBiMTY4Yjc2OWRhMGRlZGZlNjBlZTc3MTA0MzIucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/0mgtNQBA15kiU-TfawxWdpKTGjO46QX8JFKCZWLL0NU/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMTJfNmY1YTM1YmYyYTQ1YjZlMDEzZDY2NzA3NmIzY2Y3OGYucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/85OWE5mpkOxnMe9RuUNpeGAQGbKBV9EPLVAHIZjMPiM/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDAtNGI5YS03Yjg0LTgwZDctYTllYjUwOTMyOTQ4L3BhZ2UtMTNfYTlhZDBkNGIzMmZmZDViMmI5ZWYzODg3ZjhhMWM4N2UucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/9azXAOj8CJoBR8C9HK8yOi0tx7oizwpnOPwYoies_hM/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMTNfYTZiY2VhZTE4NzQ4ZjkyOTZkNTAzMDRjOTQ5ZGY1YzYucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/nxc2Jkdm6umoagiXKwSQFogbgn1XkKniACz1DcR1zeQ/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDAtNGI5YS03Yjg0LTgwZDctYTllYjUwOTMyOTQ4L3BhZ2UtMTRfZDVlNTMzNGEwYTEzNTI4OWZlNDA2YjY0NTU2ZjBlYzgucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/Y5Rn7TLtyGfVWPbvjwlw3P0QYS0ZtQwpIpyQSLCu_XQ/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMTRfM2U2YmUyYmQ4Y2Q1MTE0ZTlhYzc3OTQ4NzMzY2Q2YTAucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/NPpvmvSS6OlhkqnUED_bVKwCQBRnJHL_AwUOJg-YeG4/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDAtNGI5YS03Yjg0LTgwZDctYTllYjUwOTMyOTQ4L3BhZ2UtMTVfMmY4YzFlM2FmMDI1MWZjODNhYzUzMjRiMmYwZTNkYjgucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/xMMYSJeYnNakWriinN2tpvHtSPhzKhs_ubP7Cg9r2D0/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMTVfODcwMDE2NWQyOTZmMWM5ZTZlMjkyYmIxNDEzYjhkMmIucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/IcQyhEj_HSXCScDk4jDKDQwUeL8HD8dpKp-f4-ZokUU/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDAtNGI5YS03Yjg0LTgwZDctYTllYjUwOTMyOTQ4L3BhZ2UtMTZfN2NiMDU5YTk2ZmJhNjBhNDc0ZTZlMTA2MDJiYjNkNzQucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/ptxLyaQMMrMWzHWpS43V79BhpXnMMCAr0E6eU_kxIBg/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMTZfMjlhMDIwMjIxZjM3YTE5NTNiMjAzZTBmZGNhNTI4ZWIucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/MuHZqCn3iwOlUiysOo1v8MQoeAOBbPLXJmIwC5YPAhU/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDAtNGI5YS03Yjg0LTgwZDctYTllYjUwOTMyOTQ4L3BhZ2UtMTdfMTc4OWFhZTg3MjcyZWZiYTNlMzRlOTFlZWM1OGE1NTQucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/OCQ4zxPwB5F8bYu5eFGr0mgFWtq4Gwoe989s7XO3rjk/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMTdfZjYxNjZkNDBlYzJkNmZjYzUxZmQ5NDY3MjlmMWU1YjQucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/tR6fW6Vqe-0reVvW4zb02h3NmNVkz43pmNjfaZYWD8I/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDAtNGI5YS03Yjg0LTgwZDctYTllYjUwOTMyOTQ4L3BhZ2UtMThfMjliODY4MGU0MDNiZmVkNDAyZGI4ZjIzZTM5NDY4OTIucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/MNgCUKvavRjT6xcXJRIZbuU-rGiB2CcWU2v0hylTvxo/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMThfMTViNTM2NTk4ZDk0NDg0YzdmMzIzNDgzMjc3ODFjNTkucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/lq9odWXzKYKlalyCe3K_gHHipoqwaytGgOzG_BQQQyg/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDAtNGI5YS03Yjg0LTgwZDctYTllYjUwOTMyOTQ4L3BhZ2UtMTlfN2ZhZWRhMzNlM2ZlMmUxMzY0MzQ1ZWU3M2JlN2RhYmIucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/dEBF4187fCuhukadj7pLuiP9VEhfqkQgbRul249eJhU/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMTlfMjg5NmFhNDA2ZWQ1M2ExODBiODFmNmMzNzI5NmU1NzIucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/llk886tCTHojvxVQp9d1dQiKnW4yi6jL0QzC-Mp68aQ/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDAtNGI5YS03Yjg0LTgwZDctYTllYjUwOTMyOTQ4L3BhZ2UtMjBfNmYwYWU0NmE2NGY4YmU4YTZhYTA3NjQ4MTAyNTYxMTIucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/ae8UKmGZcCjnKpRgAidgWf2ks0KKeMXe7ewv5od-yP4/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMjBfZjg3YTg3Nzc3NDUzZTBhOTFhYWVjMWFmMmViZGY1MDMucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/r5tl9C1ZioI6Plzsf41Buriv9HIcER15eAP0UwW7zYk/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDAtNGI5YS03Yjg0LTgwZDctYTllYjUwOTMyOTQ4L3BhZ2UtMjFfZDc4NzY1Y2QwNWQwYzQzMzk3NjQyMWViODBkMjMyOGEucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/BG91eugj-SS0dhfvVSaBjktddtY0rhHR6PDda63mDC8/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMjFfMjAwODkzOWYyOTU0ODQwNGMyZTBmOWRjZGUyNjA3ZGQucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/9hbaLHnkE_AxpmKKXcJGU9PyTOmCwbr-hTQThchw_cU/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDAtNGI5YS03Yjg0LTgwZDctYTllYjUwOTMyOTQ4L3BhZ2UtMjJfOWViNjc0YTg3MzkxYmEyYjE3NWM0OGYyM2Q4MTkxMzQucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/60Ng8n00ej37nWTaWs7LTWsrIqbLrpcCWX6bb52_gDM/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMjJfMDEzYTdlNzZmYzUyZTVlNGJjOWY1ZTk5MzE5MTA2NjAucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/Gu3hNyyNMsz9LN80dYRexhYWAAM18H_rP0StoAfTU4w/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDAtNGI5YS03Yjg0LTgwZDctYTllYjUwOTMyOTQ4L3BhZ2UtMjNfMmEyZWYwNTBlYjNlZWY4MWY4Mzk2NmNhODI5NDQzZDUucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/jvdqCKbhr_rrvJXE54MsrtFWkbgZinLRauoC6JOXVXQ/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMjNfMmEwZDM4ZDFmMWIzZWIyMWMxZTEzMTE0ZDI3MzQ1NmQucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/Kr72xw6EfzIW5nLJqKthya0y0hcusQ4Ygh2bgozSz24/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDAtNGI5YS03Yjg0LTgwZDctYTllYjUwOTMyOTQ4L3BhZ2UtMjRfODQ3MjA1ZWQ0ZjRmY2ZiYmM3OGViNGMxOTRjYzYzZGMucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/NCGTqubAqc0SWNBfrC6WzTrP_kVXKaC6wrxO2jBgpIM/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMjRfM2I5MTdlNTY3MzA0YzJmNGVhMWJmNjFiZDY1YzA3ODMucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/dyRRR284_dMRAGtOklCHsc74k-sT9rtILY0uM8-4wG8/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDAtNGI5YS03Yjg0LTgwZDctYTllYjUwOTMyOTQ4L3BhZ2UtMjVfNDdkZGQ3YjQ3NzJlYTE1NTliMTg2YzEzYWEwYzljMmEucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/qNAs3u1y_4WyTkMAGw3VbcTvB7pbX_tV5msGc69gCrg/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMjVfODJjOGRiZWUzZTMyOTI2MjMzNzA3YzRkYWVmYzdmOGIucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/dULl2hixnnN6gLWMpVi86eEKBqK84Why4IdP496LXSg/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDAtNGI5YS03Yjg0LTgwZDctYTllYjUwOTMyOTQ4L3BhZ2UtMjZfNDJjMWQ2OTIxMzlmYjM1NDNiNzk5MWU2MDQ3N2Q1NGUucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/SVYbSkVbXpC_6wLjtupI0w9kL3av5gC7upVGFV78UHg/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMjZfZGI4NTkwZDA2MzY3ZWY2ODRhNjM1MjIyNThiNTQwNGUucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/BNyEaboej6KCgxjOMAYAXfeYQVU9idKC0MP9YAtIhRU/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDAtNGI5YS03Yjg0LTgwZDctYTllYjUwOTMyOTQ4L3BhZ2UtMjdfMDk4MjkyZmIwMzhkZjZmNGQyYTJiZTgzODRlNjU3NzkucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/Y_0K6oHvVmb-ycE_dlKDbxSestqsT2bRSVxOX0eG164/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMjdfODNkYTlmNTZkOGZhYTQyZDFjNzcxYThmMjRlMDMyMjEucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/8o8DYh3whJ9stNfjT43nbdbEHoHVeOEd-kBAROPpH_E/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDAtNGI5YS03Yjg0LTgwZDctYTllYjUwOTMyOTQ4L3BhZ2UtMjhfOTUzM2FlNDc5OWJkYmU3N2FhNWVjZmYwMDNlMzNhMmUucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/vVNk-CEBIfhchxfgDS4k3uRicHL5uhI6BkRcop7MsXs/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMjhfMGVkYjYyZjFlMmMxYzAwZDJmYTA1OTMwNzY3ZmZhOGEucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/gG-_16v2zHj9A3abfXlHvoBgp73Ncw3zB_Bn6NXUJbU/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDAtNGI5YS03Yjg0LTgwZDctYTllYjUwOTMyOTQ4L3BhZ2UtMjlfMWE0MTRkYWNjNjY1MGQ4YjE1NWQ5MDBkY2Q2MDljNTkucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/4ho5pAsyMWbSHnEvLil3NxCRWNSgalpNiXGRan47aKk/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMjlfYTNiNDc5NTMwOTIyMGViZGU3OTFjODJmOTdlY2E2OGUucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/QS-KkYsedLqSgmqB1jvCxTN4Tg_UM_9JdY4kkammL88/rs:fill:1441:2400:1/g:no/czM6Ly9sZWFmbGV0cy9mbHllcl9wcm9tb3Rpb25zLzAxYTIzNjAyLWFlYjEtNzhmYi04YWQwLTJkZjRlOTJiM2M1ZS9pbWFnZV8xNDQxeDI0MDBfMTItMDItMjAyNl8wOS0wOC0wMS5qcGc.jpg"
+                    "https://imgproxy.leaflets.schwarz/aSdR-n8J3xFy-_ajsRWHc6gRoFOy0eWtBmwV-fcDE2A/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMzBfZTFhNDVlYTNiOGU4M2IwZDcxZjc4ZDgzOTI5NjNhOWIucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/Kd65lBf5CjHTdv8rjW8ylHYzJKR2I3ROZH6QLgZAQfY/rs:fill:1441:2400:1/g:no/czM6Ly9sZWFmbGV0cy9mbHllcl9wcm9tb3Rpb25zLzAxYTIzNjAzLTY1MzUtN2FhNy1hOTcyLTQ0ZjExNzI0ZDJiMS9pbWFnZV8xNDQxeDI0MDBfMTItMDItMjAyNl8wOS0wOC00Ny5qcGc.jpg"
+                    "https://imgproxy.leaflets.schwarz/rPzzv-49Iw3Hd_7g76uYlA6qgyaU69H9jhfBq7Og1yY/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMzFfYzdkOGUwZmFhNzA2NGUxOWEzZTE0N2MxNTJhNmM4YzYucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/kFn-2rgSIA3zYzGXy-XRzjUbvY2lFjDK3vESN_31weg/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDAtNGI5YS03Yjg0LTgwZDctYTllYjUwOTMyOTQ4L3BhZ2UtMzBfMmNhN2M4OTU5ZDRlNDI0MTNiNzUzODkzMTdlYTI5NDEucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/F0fcpF65FDZRe1s6ffXyA9HHictG_lTK0eyJ23EbLrg/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMzJfNTE0NzRjM2UyMTZlYmJmZTMwMDM0YjM0Y2ZlNzNmNTcucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/aJ34N3ehTqD3wSDASPQinEcbT-sggMHQivRi7glzQDI/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDAtNGI5YS03Yjg0LTgwZDctYTllYjUwOTMyOTQ4L3BhZ2UtMzFfNWJiMzdjYTE0MzI4NDNhMWFkOTJjMzdiYjQzN2QwMjMucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/V1sFei6qn22LXsjhYexqzmSl0DOg5XL9UEdCo7Q3ecE/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMzNfN2VhNDk0NjVlMzg5MTY1MThhYjUxYmQ2MGZlZWMyM2QucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/e7-sRJWL4JykHlnz4DZzLZnZE1EQ1bKlRjtO52fuQds/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDAtNGI5YS03Yjg0LTgwZDctYTllYjUwOTMyOTQ4L3BhZ2UtMzJfNWI2YTFmZjJiZmVlMjgxNjdmMmI1ODllNzY2NWNmNGQucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/9jwc69Y5_xyDg2PSMRtDu-lOlg8tjFJ4gdt4mBgevaY/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMzRfZjI4NzBkZjkyOWQ3NWIyMjk3YjI0Y2ViNzE1NDU4NjIucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/-_ysVOPGbcGqsYEW84P4WFfZP5B2h28AlQJwh49Wl2g/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDAtNGI5YS03Yjg0LTgwZDctYTllYjUwOTMyOTQ4L3BhZ2UtMzNfNDEwMjc5ZTAxOTBkNTdiMDVlYzc2YjRhYTdhNWFhNDgucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/HnvmNNuPeucs_uo0Lqjp07ANiazsdRRbpQgQN02qJ4M/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMzVfZWMxOTIyYjcxYTg1NDE2NmU3ODhjNzEwMTg3MzhjOTgucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/CxzoKIwL54dSwdhvxVJHz7Jl1lP09PfbCdpPd3odB84/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDAtNGI5YS03Yjg0LTgwZDctYTllYjUwOTMyOTQ4L3BhZ2UtMzRfOTNiODY2NTBhNmM0ZTE2NWUyYWUwNDNmZmE4OWM3MGUucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/L1ojhlu0q5BQqyeyliUT9KOocL4z0rNjzXCS21bdYU0/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMzZfMjQzNGI0M2MyNzBhMTkxMTUxYTg3NjVhZDQxMjQ5MzYucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/Xhqat6m_-ORbBjOps9qaN9JNkBiQGG3D2mt1MpCLKLk/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDAtNGI5YS03Yjg0LTgwZDctYTllYjUwOTMyOTQ4L3BhZ2UtMzVfNzljM2YyMDhjZjk1NjQ1OWJkZmU0NDY0ZTM2YzQwYTgucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/yysbkhaBiSVOFo1AEyU71SZKNjYH9w9QZEgPcl6gSH8/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMzdfMmNmNWY2Yzk2N2EzMWQ1ODJkYTkwOTdlODRiMjJhNjcucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/_ClthEE6LpY7co-ZTGDAiBKMrfFaNiYZGS1cJh65dnc/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDAtNGI5YS03Yjg0LTgwZDctYTllYjUwOTMyOTQ4L3BhZ2UtMzZfZjdkNDc0NDM4NjcyZTJlMDA2ZjE3YzI4YjBlZjk0ZjYucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/8gy4Fcv-fjO9n9-R0uQaU8MXU6MxhbxCOBKMQUKlLXY/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMzhfYjNjNzk1N2Q3YzE5ZTZmNjg0NzBiNWNlZjMxZWFkYzcucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/lJ4ZBZDsSJqLBWqhtsg66jJ84waHNmNQ5zUIxgEoCa0/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDAtNGI5YS03Yjg0LTgwZDctYTllYjUwOTMyOTQ4L3BhZ2UtMzdfZWU5ZjAwYzhmNDFhNDU0YzA5MmI0MDAwMWY0Y2RiZWQucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/Idsr2NfgBFRlQBF1X8_SQL-02oe2IcBmZhEdhrqUk6E/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMzlfNzY5Y2U5YzJhOWNlNGMxNTU2NGViNWI2N2ZiMDNjZDcucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/TWA_DGfBSZyFghdridz3LCIikVqat6Pi-LTlyDabvzI/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDAtNGI5YS03Yjg0LTgwZDctYTllYjUwOTMyOTQ4L3BhZ2UtMzhfZWQ0NjAzZWIxNWQxZDVlZDdlNTVmZGNjMWRlZWU1MWIucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/TpGgTeCOys6HhAWcPkA9fsBHMV4uypinzK1_iFCOLro/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtNDBfY2FhZGNhODIyYTZiNWJkZGYyNmZlZWI2M2FiNDU0NDEucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/dUtHgxJmpIq6lgabN1Dx3VNrPQvOketSqOG2PmFZspI/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDAtNGI5YS03Yjg0LTgwZDctYTllYjUwOTMyOTQ4L3BhZ2UtMzlfOGJkMTRiYzRiMWU0ZGI1NTA2N2M3ZTAyZDFhNTk1NmYucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/zGv34NwQfQWMOAHARxI-LxgEzBYtnjF7_METbWRyixM/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtNDFfNTE3ODYyMjlhODg1ZWYyZmVlNmQ1NmEzNTk2MDkwZWIucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/qsYIdSHfyzmDvS8J0Fn98FVjJp9jzfpQeyn4lLvQ1Oc/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDAtNGI5YS03Yjg0LTgwZDctYTllYjUwOTMyOTQ4L3BhZ2UtNDBfNWIyNmM2ZWUxZTY3ODAxNmMyNzM3NDQ5MDJmZjQxYzMucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/2PEdPvB_OelW0GwZzEls2CVrxbS6MmYpedHdiR1DdPo/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtNDJfMzkyYzU0ZmYyMzRkNmI1YmQ5MTE4ZWRiZTgwZmE1NjcucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/sCLa31ellr3HEOBYrPa3liqznxqmYfTbddCGkmjxfaI/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDAtNGI5YS03Yjg0LTgwZDctYTllYjUwOTMyOTQ4L3BhZ2UtNDFfMDcyYTQ4NDU0ZjJlM2MzYzU4YTk2MjE1MjFmNjBmNjcucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/FTLCW569KS_ZGqrwCCn_dSAImhHYU8jH0jVvfU8cblc/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtNDNfZWQ5YmFlNmU1N2E1NWRiZWJiODk0OWFkYzgwNjkyZjYucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/Wfe096IT2rBCfyjLfIW6x_4lmKKY7YYf5x_PT0Xbetg/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDAtNGI5YS03Yjg0LTgwZDctYTllYjUwOTMyOTQ4L3BhZ2UtNDJfNjIzOGVkYmFiOTgyOGU0ZDkxMjYxNDZkNTJiZWYyODYucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/mF22aSdyzQcw4YX3-ztzxl-aQJkhkIZEb1zzd_g-n2k/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDAtNGI5YS03Yjg0LTgwZDctYTllYjUwOTMyOTQ4L3BhZ2UtNDNfZjMyMjQyNTU1ZWNiM2E1ODk0M2Y3MjEyZjQzYzY1MGIucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/RV0Ni_x_bY4WcMzJU9kjGA212UdpxmNH1Dy804NclyU/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDAtNGI5YS03Yjg0LTgwZDctYTllYjUwOTMyOTQ4L3BhZ2UtNDRfMzk5MTU3MjY1YjQ1MWU3ZmFhMjBhZWIyNjcyMjYyOTUucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/lPw9B_HwaIBIENIchA_l3imzDi22ILhUaymbOm5uXMg/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtNDRfOTM1ZDNmZmQ4MWQxYjM5ZDFmNzJlZTg3MTE1NWNiNzMucG5n.jpg"
                 ]
             ],
             "pdf": "",
             "flip": ""
         },
         {
-            "id": "lidl-c1c5166b1db828bf8ad337df77195d6b",
+            "id": "lidl-129833fbc95bf0beb51f4f37a4ed9139",
             "chain": "lidl",
             "title": "Ne maisto prekių pasiūlymai",
-            "sig": "ec6191f1398011936c0c97df1c1dcd63",
-            "ref": "https://www.lidl.lt/l/lt/leidinys/ne-maisto-prekiu-pasiulymai-20261130-kw49/ar/0",
+            "sig": "5a9ea39f437d8572c0e8bc5bde10a7a3",
+            "ref": "https://www.lidl.lt/l/lt/leidinys/ne-maisto-prekiu-pasiulymai-20261207-kw50/ar/0",
             "pages": [
                 [
-                    "https://imgproxy.leaflets.schwarz/caJd4rRioIJ4LLZlnTJVHsmu98QqVr62GupXA0Jc6Ls/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDItMTczZC03ZTdlLTlkMzktMWNiYzczMmJlZDA0L3BhZ2UtMDFfYzA5NDUwMzdmNDM5NDA1NjliMGM3ZGU2ODI5ZjliYTcucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/S0mvKB-bt7XJLkinQFX3ekL6DIkKej-jtQKdKVMThvg/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxYTUtMDMxYi03NGVlLWI3MDEtYThiNDVmMTc4ODE5L3BhZ2UtMDFfNzU2M2RmYzVhYWZlOWEzMDkxYzc3ZWYxMTlhOGVlN2MucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/zsDwvnS4CLhbubnnZz-nKZy6da4lIIU9jfAAzYsie40/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDItMTczZC03ZTdlLTlkMzktMWNiYzczMmJlZDA0L3BhZ2UtMDJfYjcxMWM0NGQyN2NlYmZhN2NjNDI0YzNkNDQzNWJhNWUucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/g1DX8XoMrgAXLZ6usDjYHUncvJjci3QBy7c9HtU3fnA/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxYTUtMDMxYi03NGVlLWI3MDEtYThiNDVmMTc4ODE5L3BhZ2UtMDJfYmQ2M2ZjYjEyMzkzN2JjZmZkN2VkNDdjMzA0MWIwMWUucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/5qkLvZ4aDN_UNNE7dHSnMEaeorSmS6sG8U0GKPze-Ac/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDItMTczZC03ZTdlLTlkMzktMWNiYzczMmJlZDA0L3BhZ2UtMDNfY2ZlYjVmM2E3YWRhNTQyNDk1NjQ2YjQ2ZWRjYjU0MGYucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/MgAZ8Y3qKy-DPXaKF-aIrMA6UlQ5qekUhzOIO9rNDWI/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxYTUtMDMxYi03NGVlLWI3MDEtYThiNDVmMTc4ODE5L3BhZ2UtMDNfZWI5OTBjNjEyZmVkZDY1ZWI1MjZmZjg0YTNkYjQ2ZmYucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/_s700IodTiXhTOAMam-mU14NtY3dKYyLSDoMPKbNa98/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDItMTczZC03ZTdlLTlkMzktMWNiYzczMmJlZDA0L3BhZ2UtMDRfZDY2NzBkMThjOWJmZjcyNDI1MjQ3ODZjNzg1YjM0ZDQucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/wR2dvXn5I7nfhEQj6SXcAMbbcHvtKxd2JMjnybsMhxs/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxYTUtMDMxYi03NGVlLWI3MDEtYThiNDVmMTc4ODE5L3BhZ2UtMDRfZjU5MDE2MTA3NmFjYjNjNGM3YmU1ZWQ0Yjk1MjYyYTkucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/TPIzkv0nVzxpbdtV_ySibOtueAOmoj49-4Ly82-2CdM/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDItMTczZC03ZTdlLTlkMzktMWNiYzczMmJlZDA0L3BhZ2UtMDVfODBlMGYxMjg4MmQyN2UzZTVmOWVhZjhkNzlmZTU2MTcucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/UpPgCqI1F9TFBIZOLHpS1qXfxYfi1z-cCjvXlhPqHGQ/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxYTUtMDMxYi03NGVlLWI3MDEtYThiNDVmMTc4ODE5L3BhZ2UtMDVfNTkzODMzZTk4NzcyNzE2MmI1ODUwNTk1Yjk0NmJlYmMucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/NigoipnQF8ZaXJtBj-rNf7mVrW2b_3C0wdl-nxP9rP4/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDItMTczZC03ZTdlLTlkMzktMWNiYzczMmJlZDA0L3BhZ2UtMDZfMDNkMDI2MGQyOGM2NWY0M2Q1NjkyNmJhOWRiYzdkM2EucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/N_rGa-Co5Wz27Y31cf2Orh6cGPqmk2CN7_ttgphYqTQ/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxYTUtMDMxYi03NGVlLWI3MDEtYThiNDVmMTc4ODE5L3BhZ2UtMDZfMmQ1YjQxNGE4Nzc5NWMzYmVmOGE0YTM1ZDg1OWFkMDgucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/u1eGT4iebp6DO3eD-y3U_D90XWhef5Nq3F_fkcNOVKA/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDItMTczZC03ZTdlLTlkMzktMWNiYzczMmJlZDA0L3BhZ2UtMDdfMGVjN2M0ODljNjdmOTIzNWFiN2M3MDQ1MmJhODhjY2EucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/4UrKfwvm6nMEltIoimTyuYTJtsP78Q0V4RQsplul7_Y/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxYTUtMDMxYi03NGVlLWI3MDEtYThiNDVmMTc4ODE5L3BhZ2UtMDdfYWIzY2JmMDIwN2Q5NDZlZmRhY2JiM2E4YTI1YWI1NDEucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/RfBJ2vqXN6qq80viwfTaeZ_vO3Yf9sZXleGUx5qTlQQ/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDItMTczZC03ZTdlLTlkMzktMWNiYzczMmJlZDA0L3BhZ2UtMDhfNGM3MDBmYTM2NTdjNmU2YjZhYTY2NmFkNWUzNmEwZDAucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/3wsTw2oerBhbzJR2bxSkmXe6jZtDJ6R5nnfWTy8xfWg/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxYTUtMDMxYi03NGVlLWI3MDEtYThiNDVmMTc4ODE5L3BhZ2UtMDhfODc3NTJhMTcyZjQ1NTkzYzg2ZTJjMjY0ZTEzNTQ0YWQucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/t5hG3jofpGu03hOofTXhUFjenIz-9D7dghyKsLJw1ko/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDItMTczZC03ZTdlLTlkMzktMWNiYzczMmJlZDA0L3BhZ2UtMDlfM2RmNzA5MWI1NTkzYzJjNGNlZjUxMDM5M2VlZTAyMTUucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/k-M9xWtJxhtnmMzNk_TqMCqgvzaX2fU0Ne-MlG9swMY/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxYTUtMDMxYi03NGVlLWI3MDEtYThiNDVmMTc4ODE5L3BhZ2UtMDlfYzZhMWZlMmEzYzUxYTllNGZhYTA1ZGFkZGMxM2VmYmQucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/lyOpFh5qGSU7SWatgLso-_BBdItMCOguDhCXRatKOPI/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDItMTczZC03ZTdlLTlkMzktMWNiYzczMmJlZDA0L3BhZ2UtMTBfYjA3Njk2YTI4YTEwNzVjMGM4NjA0Y2E0NzYxY2QzOTUucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/woeiJQ3oC7EsFywJx-0IkYAWoHYtPHGxsqFaWyLLHHQ/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxYTUtMDMxYi03NGVlLWI3MDEtYThiNDVmMTc4ODE5L3BhZ2UtMTBfNDEzZDcxNWVmNmJhYWVlNTEzN2Q3NWVlMGY1ZDdmYzkucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/QqOK66jYJYBjwBjyId4XBq0uLsYvxb9cXxakl_chaHw/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDItMTczZC03ZTdlLTlkMzktMWNiYzczMmJlZDA0L3BhZ2UtMTFfMjgzZDU1NjNjZWY0MWI0ZWUwMDRmYmExZjRmN2RmY2QucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/AA4pNu6rIvaK_o2lmnb8g9TuVlVbBn2i4nSCco9FKME/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxYTUtMDMxYi03NGVlLWI3MDEtYThiNDVmMTc4ODE5L3BhZ2UtMTFfN2U0ZTAzODUzMWZjZDg5ZTQ4NjZhMmI1NDUzZWE1NTEucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/etpBlrXFG5D8et1kH9Z-TuvjatCmqx2eU0m-mFl33AE/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDItMTczZC03ZTdlLTlkMzktMWNiYzczMmJlZDA0L3BhZ2UtMTJfODE0ZWU2NWUwYTc2OWY3YjIwNTVjNDVjMTgyYWUzMGQucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/rOb1zgJWw7T2BW5XieFzUyIVg_Y-BSWjzxkd_3XF4-Q/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxYTUtMDMxYi03NGVlLWI3MDEtYThiNDVmMTc4ODE5L3BhZ2UtMTJfYzg3YTA2ZGNhZmMzYmRhZTMwZTFiZThiOTM1YjhjMTgucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/0VMsLKcQ0qwgURj3twAxO6Xv29hUR8OsTtt8zZ3F_IY/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDItMTczZC03ZTdlLTlkMzktMWNiYzczMmJlZDA0L3BhZ2UtMTNfOWFhYzZiNmVkOWJhYTdiNjIwOWVlMjM3ZGUxNWE5ZTcucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/x1uERS-U42oVjEyELh4lGeqeNEJXPnsmLA4i_PI7fVE/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxYTUtMDMxYi03NGVlLWI3MDEtYThiNDVmMTc4ODE5L3BhZ2UtMTNfNGFhNGQzM2VkNGRlMDg0M2FmMTBiMTcxNGZhOTExZmUucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/ZcT4NwTDEkn8ojPCtyuZ_xHOgxUEIEdvsM53oYJEmBU/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDItMTczZC03ZTdlLTlkMzktMWNiYzczMmJlZDA0L3BhZ2UtMTRfOGU3Njc1Yjc1YmMwNzljYWU0ODIxMjNkNTFlYWMzYmYucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/bcQNeln1o-VKFA3EhyF73jNezggSnZ3HZJEIHQENd-E/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxYTUtMDMxYi03NGVlLWI3MDEtYThiNDVmMTc4ODE5L3BhZ2UtMTRfNmMwZmZiMmM1M2NmZWM1MWJjYzYzNTYwYWVjYTI4NTAucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/s5O84BjXINCPo-Zj6Si7CbwYUo04SwkiGb_2r75wkp0/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDItMTczZC03ZTdlLTlkMzktMWNiYzczMmJlZDA0L3BhZ2UtMTVfMTc3MmJmNjYwNDJjMWZmNjhmNTdmZWM5OGFmNDI1NDIucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/7m6mQrjia7ulnVi_SdkQe1n86nQfMWRG3-GMDas0zeM/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxYTUtMDMxYi03NGVlLWI3MDEtYThiNDVmMTc4ODE5L3BhZ2UtMTVfNDk5YmYwMWIzMWI2NjMwNDcxYTNkYTRmNWZmMmRkMmQucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/PPHScGBoF1kI1thPCWEJv3TITMWBEqizEVuDB5-3zD8/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDItMTczZC03ZTdlLTlkMzktMWNiYzczMmJlZDA0L3BhZ2UtMTZfYzdmZGY3Y2Y2MTAxZTFmODJlOTI4ZTI2M2ZiNDY4MWYucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/Jdj9V6FelH-hlg_8Ydamwg285l76d4SgwGKe7iWZ090/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxYTUtMDMxYi03NGVlLWI3MDEtYThiNDVmMTc4ODE5L3BhZ2UtMTZfNjJmNzZhOGFmMjZjOTg1OWMxYzRlODNkMjBlMTk0YTUucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/qSN19YzMkrjWhOymA2YtPYE2hxWmERAegWXgAzkL91E/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDItMTczZC03ZTdlLTlkMzktMWNiYzczMmJlZDA0L3BhZ2UtMTdfYzYwMmFiZDgzMjhiZTEyYzMzM2VjYjRmOWI4YTQzZjIucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/37_HwwZx7vwOJyHaAa2vO-IBbFsoGDupqVb0_p-D5F4/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxYTUtMDMxYi03NGVlLWI3MDEtYThiNDVmMTc4ODE5L3BhZ2UtMTdfNzYwYmVkYTBlMDFjYzk3NzAzZjQyYWU1YzY0NzgzMGYucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/hEFahvYV6eKfEalTDddApUQI2hgzFFsKUhcFHWympWc/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDItMTczZC03ZTdlLTlkMzktMWNiYzczMmJlZDA0L3BhZ2UtMThfYzc3YTQyYzcxYWY4NTRkOWJlNGE3ZTMyYzE3NjNhNjIucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/Ml_RHAadc6x93s0frd8UbLkZGPit1hD2xcTONzf3HSU/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxYTUtMDMxYi03NGVlLWI3MDEtYThiNDVmMTc4ODE5L3BhZ2UtMThfZGNkM2M4OGMxYjFjZWJjNTI5OTc1ODc3NzljMGIzNDAucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/eShQQv64By21mhM5ZJKxCd_jCi5BLFC9O0TF8gcxg30/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDItMTczZC03ZTdlLTlkMzktMWNiYzczMmJlZDA0L3BhZ2UtMTlfZjI2MDFiZDlkMGYzZTJlNzhmZGNlZDExNzY0NmEwYTQucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/o8XvrUCj9-aiWnSDvFv0al-JbARChdm_IR89gG0xyz8/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxYTUtMDMxYi03NGVlLWI3MDEtYThiNDVmMTc4ODE5L3BhZ2UtMTlfNmM2YWI5MDU5MzllMzM0NGU2ZjFmZDc3MzdiM2Y4M2UucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/XE9B_6yakPQcXP5r_f6Vh15DOGXHXeevCW_6BazJHrY/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDItMTczZC03ZTdlLTlkMzktMWNiYzczMmJlZDA0L3BhZ2UtMjBfOTc1YzM1NGEwMzlmMjRiNjM5ZTBjMWE2ZDQ2Y2U5OWIucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/vgL2JoAMzRpnFlnbHbsrz0JFUyhg2yUwXPkDHe5j8Vo/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxYTUtMDMxYi03NGVlLWI3MDEtYThiNDVmMTc4ODE5L3BhZ2UtMjBfNzAyMmNmMmJkNjIzM2Q4MzI1MDZhMzY4OWE3NWE5NTgucG5n.jpg"
                 ],
                 [
-                    "https://imgproxy.leaflets.schwarz/yW5QB4yFAfuJ7wS3yFb6_jv6JVhOj1lhizAkQFbt_nA/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDItMTczZC03ZTdlLTlkMzktMWNiYzczMmJlZDA0L3BhZ2UtMjFfZTIxMmM0MWFiNmM1NDg1NjhiNTM4ZTIxOTBhYTRiZmEucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/sSGKdZNpaMXJmygOTh8-zmUjkpLbxhaUHcI5XlPXiNE/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDItMTczZC03ZTdlLTlkMzktMWNiYzczMmJlZDA0L3BhZ2UtMjJfMWFmMWQ5YjM5Yjc5ZTcxMmFlMmYxNDMyZmQ5MjU1NTAucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/VdQR4ZooVQ1d1sjXLMFVsouXnQzA2ol1rn6SfMkV5DQ/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDItMTczZC03ZTdlLTlkMzktMWNiYzczMmJlZDA0L3BhZ2UtMjNfMzliNjdiZjA3N2YyZTM0MWNhNzdlMDYyNTk3OWQxMWUucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/VEAftwbBMaTgQJkEQkCI1fDzhnux4DQVeU5AVSSpb8w/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDItMTczZC03ZTdlLTlkMzktMWNiYzczMmJlZDA0L3BhZ2UtMjRfYWQyOGQ4MmMyNmU0MTEyNGY1NTZhNDg5YTIyOWRjNDkucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/_1-y6hMacHq4KsUYW585_islCGMqY3YaLN9kmXSYkb0/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDItMTczZC03ZTdlLTlkMzktMWNiYzczMmJlZDA0L3BhZ2UtMjVfZGUzZmRiNGE3NzA5ZDFkNzZhODgwNTA4YjNkNjRiMjcucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/PIm9dQ643w7KMCq8JpSwU3-rkejvM6sR6XmFcGEEzUc/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDItMTczZC03ZTdlLTlkMzktMWNiYzczMmJlZDA0L3BhZ2UtMjZfOTM0ZWY1ZDBhMTU5N2E1YzI4NGRhMTIwNzIzOGNlZTIucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/eLf4f8U8sCjWIvKshii-Pp7EYsJ1eONq3Z-NQDHJyFU/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDItMTczZC03ZTdlLTlkMzktMWNiYzczMmJlZDA0L3BhZ2UtMjdfZWIxOTEzYWE0Y2Q5NDZlODAwYTJlMzBhZGI1NjQzNGMucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/b5z-8qfS8L0Kbq2HQmEMtfUUlfPqOyMu13x3nVsbyHM/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDItMTczZC03ZTdlLTlkMzktMWNiYzczMmJlZDA0L3BhZ2UtMjhfYjY3NWUyMDkwYmQyYTYyMzFiODRjYTMyMWIyOTBmMTYucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/3v3zPuiYqvXy_FviA8n2Y63g4ZGQ_gx8ubslZULkhb0/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDItMTczZC03ZTdlLTlkMzktMWNiYzczMmJlZDA0L3BhZ2UtMjlfNzhmMjExMjNjYjQwNTIwYzI5ZDczMDliZTI4YmRmOTIucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/Zik98vLzZmXYPL5hKZ5EGjB3geFgjCOOWf3lGMVkzFE/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDItMTczZC03ZTdlLTlkMzktMWNiYzczMmJlZDA0L3BhZ2UtMzBfZjllMzg3M2JmNDgzMDZkNTNhZDMwZmE2NDBkODc1ZWYucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/jczWGldYm4udwlsYEExrWR4cHmsU9T39d6aFRpulM88/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDItMTczZC03ZTdlLTlkMzktMWNiYzczMmJlZDA0L3BhZ2UtMzFfN2JhZGZhZjgzYTc2ZjcxNjhhOWY4MTQxYWJmNWQyOTcucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/Dnzt-4QX6FvnJMpIKBVY97FJWQo4fkM58kGFfxDBkpQ/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDItMTczZC03ZTdlLTlkMzktMWNiYzczMmJlZDA0L3BhZ2UtMzJfNmFiNTg2OWMwNDZlMzZhMTc4MWM3NWQ4YjgyMWVmMWYucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/uETrs8Z7BOfd8Ekd7fKhk7pSjaeqwpmTu4oqAZnE-xM/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjFkZDItMTczZC03ZTdlLTlkMzktMWNiYzczMmJlZDA0L3BhZ2UtMzNfNzFlMGQxZDE3M2Y3Mjc3NzNlYjZjYWU3YzRhOTMyYzkucG5n.jpg"
+                    "https://imgproxy.leaflets.schwarz/n1WjWBlSl0xYP1Pt_aizfsBiGx54Tl_g7dNxw2dCpvw/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxYTUtMDMxYi03NGVlLWI3MDEtYThiNDVmMTc4ODE5L3BhZ2UtMjFfYjRjNDk5Njg2YmRmZTc1YmM0NjdlNTc5MjE3NDcxNWIucG5n.jpg"
                 ]
             ],
             "pdf": "",
@@ -900,223 +858,6 @@
                 ],
                 [
                     "https://imgproxy.leaflets.schwarz/HtNP98Jtea7ksd8Z9So5_yiRhDL_HM9XXjMbmlqwUf4/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMThkMjYtNDhmOC03MTdhLTk5NTItYjcxNTQyMTA1ZjZhL3BhZ2UtNTJfYzc5OWRjMzFkYTNhYTgyMzBlYWRjNGY4MjhlYTVjYTMucG5n.jpg"
-                ]
-            ],
-            "pdf": "",
-            "flip": ""
-        },
-        {
-            "id": "lidl-2cc89538134b00ab92e44b22e63ee79b",
-            "chain": "lidl",
-            "title": "Maisto prekių pasiūlymai",
-            "sig": "e21b0c87fb0be53dfc07d4d27a449888",
-            "ref": "https://www.lidl.lt/l/lt/leidinys/maisto-prekiu-pasiulymai-20261207-kw50-pr/ar/0",
-            "pages": [
-                [
-                    "https://imgproxy.leaflets.schwarz/x-CEwIsdYQ8UKr5gTbFMQdREpytRFW5vqKEZwKAYE5o/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMDFfNmFlNGYwNzBmYzYxYTQyMDVlOTk0YmQ2NDg1NmQwZjUucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/_svfheR3F_6m_zGRSVR0tF9Ym5frtjKBnYoxIwrqh_I/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMDJfMjNkYWY4YTczMjc0ZDVkZjQzOGM1ZGY0Y2U3MzBmZDkucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/plnXthMU3ppSrBuoXhDuYqP-ezilKjO5YiFVowd5oZQ/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMDNfNjgwNjVjMTNlMTdhY2FlMjk0YjdlY2IxOWRhNzkyMzQucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/HUCowuin4lu_C10C4bco8W-aLpuk3M4sCA91MntW62Q/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMDRfNDhlNjZmOWRjOTg3MzI5NjZlNWMwZDFkZDhiMmU1OWEucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/x9OTSTLjmRFfxKkK_6J4hQQ7mb_Re8vIoYAOzaAk5ic/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMDVfNGY2ZDZlMGRkODdmYjcxYTkwNGJmNWU3ZDEwMTRjNTcucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/8iexbKpZJsIWSpiCFgGjIUYgxKSg91ROOhPhh7sdy_Q/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMDZfMzZjYjQ3N2VkMzgzNDBjYjFkNjFjYTU1MTlhMTBiNTAucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/etmHk75FvfAcCFh98MYROk4QobDyAo6xMeehytFZWiw/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMDdfM2ZkZjAwMzI1YWUwMjY3MjU2ZmU2MGRmNTNjZGYzYWUucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/eGsJXj42gKQEkxz1IgOLj42H7SDe6ajtsYES1WWUT9Y/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMDhfNGJmMDQxOWE3NWE1MWFiYTUwNGI0YmUwOTg0YTI1ZjYucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/QlxYpOtkBPo0fCty7X6qkUeyq9hFauW6HwBrNzaYphg/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMDlfZDY4ZjBmZWM5ZGJhNGUwZTE0ZmE0M2U0MmFlNmZiMTAucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/XI2ipQIczbMU98vuBiJrfyhCrskOlx3e7ADGwHeKy5M/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMTBfNjgyOTUwN2M0OGI2NWY0MGRlNjYyMjk1ZmM1ZDg4YTkucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/gkmQYQ4u5rDM0lTGSoi8r_Hs7ILXD-XVet3fACEnDHY/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMTFfNDEyYjMyNTc2OWVjNDQyNmU3OTc2YzdjMjJlMmNlODkucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/0mgtNQBA15kiU-TfawxWdpKTGjO46QX8JFKCZWLL0NU/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMTJfNmY1YTM1YmYyYTQ1YjZlMDEzZDY2NzA3NmIzY2Y3OGYucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/9azXAOj8CJoBR8C9HK8yOi0tx7oizwpnOPwYoies_hM/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMTNfYTZiY2VhZTE4NzQ4ZjkyOTZkNTAzMDRjOTQ5ZGY1YzYucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/Y5Rn7TLtyGfVWPbvjwlw3P0QYS0ZtQwpIpyQSLCu_XQ/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMTRfM2U2YmUyYmQ4Y2Q1MTE0ZTlhYzc3OTQ4NzMzY2Q2YTAucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/xMMYSJeYnNakWriinN2tpvHtSPhzKhs_ubP7Cg9r2D0/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMTVfODcwMDE2NWQyOTZmMWM5ZTZlMjkyYmIxNDEzYjhkMmIucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/ptxLyaQMMrMWzHWpS43V79BhpXnMMCAr0E6eU_kxIBg/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMTZfMjlhMDIwMjIxZjM3YTE5NTNiMjAzZTBmZGNhNTI4ZWIucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/OCQ4zxPwB5F8bYu5eFGr0mgFWtq4Gwoe989s7XO3rjk/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMTdfZjYxNjZkNDBlYzJkNmZjYzUxZmQ5NDY3MjlmMWU1YjQucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/MNgCUKvavRjT6xcXJRIZbuU-rGiB2CcWU2v0hylTvxo/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMThfMTViNTM2NTk4ZDk0NDg0YzdmMzIzNDgzMjc3ODFjNTkucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/dEBF4187fCuhukadj7pLuiP9VEhfqkQgbRul249eJhU/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMTlfMjg5NmFhNDA2ZWQ1M2ExODBiODFmNmMzNzI5NmU1NzIucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/ae8UKmGZcCjnKpRgAidgWf2ks0KKeMXe7ewv5od-yP4/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMjBfZjg3YTg3Nzc3NDUzZTBhOTFhYWVjMWFmMmViZGY1MDMucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/BG91eugj-SS0dhfvVSaBjktddtY0rhHR6PDda63mDC8/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMjFfMjAwODkzOWYyOTU0ODQwNGMyZTBmOWRjZGUyNjA3ZGQucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/60Ng8n00ej37nWTaWs7LTWsrIqbLrpcCWX6bb52_gDM/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMjJfMDEzYTdlNzZmYzUyZTVlNGJjOWY1ZTk5MzE5MTA2NjAucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/jvdqCKbhr_rrvJXE54MsrtFWkbgZinLRauoC6JOXVXQ/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMjNfMmEwZDM4ZDFmMWIzZWIyMWMxZTEzMTE0ZDI3MzQ1NmQucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/NCGTqubAqc0SWNBfrC6WzTrP_kVXKaC6wrxO2jBgpIM/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMjRfM2I5MTdlNTY3MzA0YzJmNGVhMWJmNjFiZDY1YzA3ODMucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/qNAs3u1y_4WyTkMAGw3VbcTvB7pbX_tV5msGc69gCrg/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMjVfODJjOGRiZWUzZTMyOTI2MjMzNzA3YzRkYWVmYzdmOGIucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/SVYbSkVbXpC_6wLjtupI0w9kL3av5gC7upVGFV78UHg/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMjZfZGI4NTkwZDA2MzY3ZWY2ODRhNjM1MjIyNThiNTQwNGUucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/Y_0K6oHvVmb-ycE_dlKDbxSestqsT2bRSVxOX0eG164/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMjdfODNkYTlmNTZkOGZhYTQyZDFjNzcxYThmMjRlMDMyMjEucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/vVNk-CEBIfhchxfgDS4k3uRicHL5uhI6BkRcop7MsXs/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMjhfMGVkYjYyZjFlMmMxYzAwZDJmYTA1OTMwNzY3ZmZhOGEucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/4ho5pAsyMWbSHnEvLil3NxCRWNSgalpNiXGRan47aKk/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMjlfYTNiNDc5NTMwOTIyMGViZGU3OTFjODJmOTdlY2E2OGUucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/aSdR-n8J3xFy-_ajsRWHc6gRoFOy0eWtBmwV-fcDE2A/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMzBfZTFhNDVlYTNiOGU4M2IwZDcxZjc4ZDgzOTI5NjNhOWIucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/rPzzv-49Iw3Hd_7g76uYlA6qgyaU69H9jhfBq7Og1yY/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMzFfYzdkOGUwZmFhNzA2NGUxOWEzZTE0N2MxNTJhNmM4YzYucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/F0fcpF65FDZRe1s6ffXyA9HHictG_lTK0eyJ23EbLrg/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMzJfNTE0NzRjM2UyMTZlYmJmZTMwMDM0YjM0Y2ZlNzNmNTcucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/V1sFei6qn22LXsjhYexqzmSl0DOg5XL9UEdCo7Q3ecE/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMzNfN2VhNDk0NjVlMzg5MTY1MThhYjUxYmQ2MGZlZWMyM2QucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/9jwc69Y5_xyDg2PSMRtDu-lOlg8tjFJ4gdt4mBgevaY/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMzRfZjI4NzBkZjkyOWQ3NWIyMjk3YjI0Y2ViNzE1NDU4NjIucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/HnvmNNuPeucs_uo0Lqjp07ANiazsdRRbpQgQN02qJ4M/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMzVfZWMxOTIyYjcxYTg1NDE2NmU3ODhjNzEwMTg3MzhjOTgucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/L1ojhlu0q5BQqyeyliUT9KOocL4z0rNjzXCS21bdYU0/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMzZfMjQzNGI0M2MyNzBhMTkxMTUxYTg3NjVhZDQxMjQ5MzYucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/yysbkhaBiSVOFo1AEyU71SZKNjYH9w9QZEgPcl6gSH8/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMzdfMmNmNWY2Yzk2N2EzMWQ1ODJkYTkwOTdlODRiMjJhNjcucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/8gy4Fcv-fjO9n9-R0uQaU8MXU6MxhbxCOBKMQUKlLXY/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMzhfYjNjNzk1N2Q3YzE5ZTZmNjg0NzBiNWNlZjMxZWFkYzcucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/Idsr2NfgBFRlQBF1X8_SQL-02oe2IcBmZhEdhrqUk6E/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtMzlfNzY5Y2U5YzJhOWNlNGMxNTU2NGViNWI2N2ZiMDNjZDcucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/TpGgTeCOys6HhAWcPkA9fsBHMV4uypinzK1_iFCOLro/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtNDBfY2FhZGNhODIyYTZiNWJkZGYyNmZlZWI2M2FiNDU0NDEucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/zGv34NwQfQWMOAHARxI-LxgEzBYtnjF7_METbWRyixM/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtNDFfNTE3ODYyMjlhODg1ZWYyZmVlNmQ1NmEzNTk2MDkwZWIucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/2PEdPvB_OelW0GwZzEls2CVrxbS6MmYpedHdiR1DdPo/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtNDJfMzkyYzU0ZmYyMzRkNmI1YmQ5MTE4ZWRiZTgwZmE1NjcucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/FTLCW569KS_ZGqrwCCn_dSAImhHYU8jH0jVvfU8cblc/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtNDNfZWQ5YmFlNmU1N2E1NWRiZWJiODk0OWFkYzgwNjkyZjYucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/lPw9B_HwaIBIENIchA_l3imzDi22ILhUaymbOm5uXMg/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxOWYtNjE4Mi03NjkwLWFiOWYtMmY1ZTE0M2YwOWYxL3BhZ2UtNDRfOTM1ZDNmZmQ4MWQxYjM5ZDFmNzJlZTg3MTE1NWNiNzMucG5n.jpg"
-                ]
-            ],
-            "pdf": "",
-            "flip": ""
-        },
-        {
-            "id": "lidl-129833fbc95bf0beb51f4f37a4ed9139",
-            "chain": "lidl",
-            "title": "Ne maisto prekių pasiūlymai",
-            "sig": "5a9ea39f437d8572c0e8bc5bde10a7a3",
-            "ref": "https://www.lidl.lt/l/lt/leidinys/ne-maisto-prekiu-pasiulymai-20261207-kw50/ar/0",
-            "pages": [
-                [
-                    "https://imgproxy.leaflets.schwarz/S0mvKB-bt7XJLkinQFX3ekL6DIkKej-jtQKdKVMThvg/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxYTUtMDMxYi03NGVlLWI3MDEtYThiNDVmMTc4ODE5L3BhZ2UtMDFfNzU2M2RmYzVhYWZlOWEzMDkxYzc3ZWYxMTlhOGVlN2MucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/g1DX8XoMrgAXLZ6usDjYHUncvJjci3QBy7c9HtU3fnA/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxYTUtMDMxYi03NGVlLWI3MDEtYThiNDVmMTc4ODE5L3BhZ2UtMDJfYmQ2M2ZjYjEyMzkzN2JjZmZkN2VkNDdjMzA0MWIwMWUucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/MgAZ8Y3qKy-DPXaKF-aIrMA6UlQ5qekUhzOIO9rNDWI/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxYTUtMDMxYi03NGVlLWI3MDEtYThiNDVmMTc4ODE5L3BhZ2UtMDNfZWI5OTBjNjEyZmVkZDY1ZWI1MjZmZjg0YTNkYjQ2ZmYucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/wR2dvXn5I7nfhEQj6SXcAMbbcHvtKxd2JMjnybsMhxs/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxYTUtMDMxYi03NGVlLWI3MDEtYThiNDVmMTc4ODE5L3BhZ2UtMDRfZjU5MDE2MTA3NmFjYjNjNGM3YmU1ZWQ0Yjk1MjYyYTkucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/UpPgCqI1F9TFBIZOLHpS1qXfxYfi1z-cCjvXlhPqHGQ/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxYTUtMDMxYi03NGVlLWI3MDEtYThiNDVmMTc4ODE5L3BhZ2UtMDVfNTkzODMzZTk4NzcyNzE2MmI1ODUwNTk1Yjk0NmJlYmMucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/N_rGa-Co5Wz27Y31cf2Orh6cGPqmk2CN7_ttgphYqTQ/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxYTUtMDMxYi03NGVlLWI3MDEtYThiNDVmMTc4ODE5L3BhZ2UtMDZfMmQ1YjQxNGE4Nzc5NWMzYmVmOGE0YTM1ZDg1OWFkMDgucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/4UrKfwvm6nMEltIoimTyuYTJtsP78Q0V4RQsplul7_Y/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxYTUtMDMxYi03NGVlLWI3MDEtYThiNDVmMTc4ODE5L3BhZ2UtMDdfYWIzY2JmMDIwN2Q5NDZlZmRhY2JiM2E4YTI1YWI1NDEucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/3wsTw2oerBhbzJR2bxSkmXe6jZtDJ6R5nnfWTy8xfWg/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxYTUtMDMxYi03NGVlLWI3MDEtYThiNDVmMTc4ODE5L3BhZ2UtMDhfODc3NTJhMTcyZjQ1NTkzYzg2ZTJjMjY0ZTEzNTQ0YWQucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/k-M9xWtJxhtnmMzNk_TqMCqgvzaX2fU0Ne-MlG9swMY/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxYTUtMDMxYi03NGVlLWI3MDEtYThiNDVmMTc4ODE5L3BhZ2UtMDlfYzZhMWZlMmEzYzUxYTllNGZhYTA1ZGFkZGMxM2VmYmQucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/woeiJQ3oC7EsFywJx-0IkYAWoHYtPHGxsqFaWyLLHHQ/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxYTUtMDMxYi03NGVlLWI3MDEtYThiNDVmMTc4ODE5L3BhZ2UtMTBfNDEzZDcxNWVmNmJhYWVlNTEzN2Q3NWVlMGY1ZDdmYzkucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/AA4pNu6rIvaK_o2lmnb8g9TuVlVbBn2i4nSCco9FKME/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxYTUtMDMxYi03NGVlLWI3MDEtYThiNDVmMTc4ODE5L3BhZ2UtMTFfN2U0ZTAzODUzMWZjZDg5ZTQ4NjZhMmI1NDUzZWE1NTEucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/rOb1zgJWw7T2BW5XieFzUyIVg_Y-BSWjzxkd_3XF4-Q/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxYTUtMDMxYi03NGVlLWI3MDEtYThiNDVmMTc4ODE5L3BhZ2UtMTJfYzg3YTA2ZGNhZmMzYmRhZTMwZTFiZThiOTM1YjhjMTgucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/x1uERS-U42oVjEyELh4lGeqeNEJXPnsmLA4i_PI7fVE/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxYTUtMDMxYi03NGVlLWI3MDEtYThiNDVmMTc4ODE5L3BhZ2UtMTNfNGFhNGQzM2VkNGRlMDg0M2FmMTBiMTcxNGZhOTExZmUucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/bcQNeln1o-VKFA3EhyF73jNezggSnZ3HZJEIHQENd-E/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxYTUtMDMxYi03NGVlLWI3MDEtYThiNDVmMTc4ODE5L3BhZ2UtMTRfNmMwZmZiMmM1M2NmZWM1MWJjYzYzNTYwYWVjYTI4NTAucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/7m6mQrjia7ulnVi_SdkQe1n86nQfMWRG3-GMDas0zeM/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxYTUtMDMxYi03NGVlLWI3MDEtYThiNDVmMTc4ODE5L3BhZ2UtMTVfNDk5YmYwMWIzMWI2NjMwNDcxYTNkYTRmNWZmMmRkMmQucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/Jdj9V6FelH-hlg_8Ydamwg285l76d4SgwGKe7iWZ090/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxYTUtMDMxYi03NGVlLWI3MDEtYThiNDVmMTc4ODE5L3BhZ2UtMTZfNjJmNzZhOGFmMjZjOTg1OWMxYzRlODNkMjBlMTk0YTUucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/37_HwwZx7vwOJyHaAa2vO-IBbFsoGDupqVb0_p-D5F4/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxYTUtMDMxYi03NGVlLWI3MDEtYThiNDVmMTc4ODE5L3BhZ2UtMTdfNzYwYmVkYTBlMDFjYzk3NzAzZjQyYWU1YzY0NzgzMGYucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/Ml_RHAadc6x93s0frd8UbLkZGPit1hD2xcTONzf3HSU/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxYTUtMDMxYi03NGVlLWI3MDEtYThiNDVmMTc4ODE5L3BhZ2UtMThfZGNkM2M4OGMxYjFjZWJjNTI5OTc1ODc3NzljMGIzNDAucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/o8XvrUCj9-aiWnSDvFv0al-JbARChdm_IR89gG0xyz8/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxYTUtMDMxYi03NGVlLWI3MDEtYThiNDVmMTc4ODE5L3BhZ2UtMTlfNmM2YWI5MDU5MzllMzM0NGU2ZjFmZDc3MzdiM2Y4M2UucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/vgL2JoAMzRpnFlnbHbsrz0JFUyhg2yUwXPkDHe5j8Vo/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxYTUtMDMxYi03NGVlLWI3MDEtYThiNDVmMTc4ODE5L3BhZ2UtMjBfNzAyMmNmMmJkNjIzM2Q4MzI1MDZhMzY4OWE3NWE5NTgucG5n.jpg"
-                ],
-                [
-                    "https://imgproxy.leaflets.schwarz/n1WjWBlSl0xYP1Pt_aizfsBiGx54Tl_g7dNxw2dCpvw/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxYTUtMDMxYi03NGVlLWI3MDEtYThiNDVmMTc4ODE5L3BhZ2UtMjFfYjRjNDk5Njg2YmRmZTc1YmM0NjdlNTc5MjE3NDcxNWIucG5n.jpg"
                 ]
             ],
             "pdf": "",
@@ -1676,130 +1417,130 @@
             "ref": "https://leidiniai.rimi.lt/2026/other/rimi-christmas-2026-lt/",
             "pages": [
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/1/Zoom.jpg?token=HS256-FHJFicXc8C24B_X6SfPeihctDg04I4nHAsmdZiudSLQ&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796664439"
+                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/1/Zoom.jpg?token=HS256-LJ9DiyBKzV3vz5Utwzk9GyO87TgH0Jl4MvyOKpP5xzE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796665736"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/2/Zoom.jpg?token=HS256-FHJFicXc8C24B_X6SfPeihctDg04I4nHAsmdZiudSLQ&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796664439"
+                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/2/Zoom.jpg?token=HS256-LJ9DiyBKzV3vz5Utwzk9GyO87TgH0Jl4MvyOKpP5xzE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796665736"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/3/Zoom.jpg?token=HS256-FHJFicXc8C24B_X6SfPeihctDg04I4nHAsmdZiudSLQ&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796664439"
+                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/3/Zoom.jpg?token=HS256-LJ9DiyBKzV3vz5Utwzk9GyO87TgH0Jl4MvyOKpP5xzE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796665736"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/4/Zoom.jpg?token=HS256-FHJFicXc8C24B_X6SfPeihctDg04I4nHAsmdZiudSLQ&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796664439"
+                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/4/Zoom.jpg?token=HS256-LJ9DiyBKzV3vz5Utwzk9GyO87TgH0Jl4MvyOKpP5xzE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796665736"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/5/Zoom.jpg?token=HS256-FHJFicXc8C24B_X6SfPeihctDg04I4nHAsmdZiudSLQ&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796664439"
+                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/5/Zoom.jpg?token=HS256-LJ9DiyBKzV3vz5Utwzk9GyO87TgH0Jl4MvyOKpP5xzE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796665736"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/6/Zoom.jpg?token=HS256-FHJFicXc8C24B_X6SfPeihctDg04I4nHAsmdZiudSLQ&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796664439"
+                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/6/Zoom.jpg?token=HS256-LJ9DiyBKzV3vz5Utwzk9GyO87TgH0Jl4MvyOKpP5xzE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796665736"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/7/Zoom.jpg?token=HS256-FHJFicXc8C24B_X6SfPeihctDg04I4nHAsmdZiudSLQ&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796664439"
+                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/7/Zoom.jpg?token=HS256-LJ9DiyBKzV3vz5Utwzk9GyO87TgH0Jl4MvyOKpP5xzE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796665736"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/8/Zoom.jpg?token=HS256-FHJFicXc8C24B_X6SfPeihctDg04I4nHAsmdZiudSLQ&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796664439"
+                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/8/Zoom.jpg?token=HS256-LJ9DiyBKzV3vz5Utwzk9GyO87TgH0Jl4MvyOKpP5xzE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796665736"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/9/Zoom.jpg?token=HS256-FHJFicXc8C24B_X6SfPeihctDg04I4nHAsmdZiudSLQ&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796664439"
+                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/9/Zoom.jpg?token=HS256-LJ9DiyBKzV3vz5Utwzk9GyO87TgH0Jl4MvyOKpP5xzE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796665736"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/10/Zoom.jpg?token=HS256-FHJFicXc8C24B_X6SfPeihctDg04I4nHAsmdZiudSLQ&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796664439"
+                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/10/Zoom.jpg?token=HS256-LJ9DiyBKzV3vz5Utwzk9GyO87TgH0Jl4MvyOKpP5xzE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796665736"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/11/Zoom.jpg?token=HS256-FHJFicXc8C24B_X6SfPeihctDg04I4nHAsmdZiudSLQ&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796664439"
+                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/11/Zoom.jpg?token=HS256-LJ9DiyBKzV3vz5Utwzk9GyO87TgH0Jl4MvyOKpP5xzE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796665736"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/12/Zoom.jpg?token=HS256-FHJFicXc8C24B_X6SfPeihctDg04I4nHAsmdZiudSLQ&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796664439"
+                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/12/Zoom.jpg?token=HS256-LJ9DiyBKzV3vz5Utwzk9GyO87TgH0Jl4MvyOKpP5xzE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796665736"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/13/Zoom.jpg?token=HS256-FHJFicXc8C24B_X6SfPeihctDg04I4nHAsmdZiudSLQ&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796664439"
+                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/13/Zoom.jpg?token=HS256-LJ9DiyBKzV3vz5Utwzk9GyO87TgH0Jl4MvyOKpP5xzE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796665736"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/14/Zoom.jpg?token=HS256-FHJFicXc8C24B_X6SfPeihctDg04I4nHAsmdZiudSLQ&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796664439"
+                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/14/Zoom.jpg?token=HS256-LJ9DiyBKzV3vz5Utwzk9GyO87TgH0Jl4MvyOKpP5xzE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796665736"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/15/Zoom.jpg?token=HS256-FHJFicXc8C24B_X6SfPeihctDg04I4nHAsmdZiudSLQ&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796664439"
+                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/15/Zoom.jpg?token=HS256-LJ9DiyBKzV3vz5Utwzk9GyO87TgH0Jl4MvyOKpP5xzE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796665736"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/16/Zoom.jpg?token=HS256-FHJFicXc8C24B_X6SfPeihctDg04I4nHAsmdZiudSLQ&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796664439"
+                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/16/Zoom.jpg?token=HS256-LJ9DiyBKzV3vz5Utwzk9GyO87TgH0Jl4MvyOKpP5xzE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796665736"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/17/Zoom.jpg?token=HS256-FHJFicXc8C24B_X6SfPeihctDg04I4nHAsmdZiudSLQ&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796664439"
+                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/17/Zoom.jpg?token=HS256-LJ9DiyBKzV3vz5Utwzk9GyO87TgH0Jl4MvyOKpP5xzE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796665736"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/18/Zoom.jpg?token=HS256-FHJFicXc8C24B_X6SfPeihctDg04I4nHAsmdZiudSLQ&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796664439"
+                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/18/Zoom.jpg?token=HS256-LJ9DiyBKzV3vz5Utwzk9GyO87TgH0Jl4MvyOKpP5xzE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796665736"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/19/Zoom.jpg?token=HS256-FHJFicXc8C24B_X6SfPeihctDg04I4nHAsmdZiudSLQ&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796664439"
+                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/19/Zoom.jpg?token=HS256-LJ9DiyBKzV3vz5Utwzk9GyO87TgH0Jl4MvyOKpP5xzE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796665736"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/20/Zoom.jpg?token=HS256-FHJFicXc8C24B_X6SfPeihctDg04I4nHAsmdZiudSLQ&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796664439"
+                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/20/Zoom.jpg?token=HS256-LJ9DiyBKzV3vz5Utwzk9GyO87TgH0Jl4MvyOKpP5xzE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796665736"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/21/Zoom.jpg?token=HS256-FHJFicXc8C24B_X6SfPeihctDg04I4nHAsmdZiudSLQ&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796664439"
+                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/21/Zoom.jpg?token=HS256-LJ9DiyBKzV3vz5Utwzk9GyO87TgH0Jl4MvyOKpP5xzE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796665736"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/22/Zoom.jpg?token=HS256-FHJFicXc8C24B_X6SfPeihctDg04I4nHAsmdZiudSLQ&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796664439"
+                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/22/Zoom.jpg?token=HS256-LJ9DiyBKzV3vz5Utwzk9GyO87TgH0Jl4MvyOKpP5xzE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796665736"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/23/Zoom.jpg?token=HS256-FHJFicXc8C24B_X6SfPeihctDg04I4nHAsmdZiudSLQ&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796664439"
+                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/23/Zoom.jpg?token=HS256-LJ9DiyBKzV3vz5Utwzk9GyO87TgH0Jl4MvyOKpP5xzE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796665736"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/24/Zoom.jpg?token=HS256-FHJFicXc8C24B_X6SfPeihctDg04I4nHAsmdZiudSLQ&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796664439"
+                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/24/Zoom.jpg?token=HS256-LJ9DiyBKzV3vz5Utwzk9GyO87TgH0Jl4MvyOKpP5xzE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796665736"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/25/Zoom.jpg?token=HS256-FHJFicXc8C24B_X6SfPeihctDg04I4nHAsmdZiudSLQ&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796664439"
+                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/25/Zoom.jpg?token=HS256-LJ9DiyBKzV3vz5Utwzk9GyO87TgH0Jl4MvyOKpP5xzE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796665736"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/26/Zoom.jpg?token=HS256-FHJFicXc8C24B_X6SfPeihctDg04I4nHAsmdZiudSLQ&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796664439"
+                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/26/Zoom.jpg?token=HS256-LJ9DiyBKzV3vz5Utwzk9GyO87TgH0Jl4MvyOKpP5xzE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796665736"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/27/Zoom.jpg?token=HS256-FHJFicXc8C24B_X6SfPeihctDg04I4nHAsmdZiudSLQ&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796664439"
+                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/27/Zoom.jpg?token=HS256-LJ9DiyBKzV3vz5Utwzk9GyO87TgH0Jl4MvyOKpP5xzE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796665736"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/28/Zoom.jpg?token=HS256-FHJFicXc8C24B_X6SfPeihctDg04I4nHAsmdZiudSLQ&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796664439"
+                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/28/Zoom.jpg?token=HS256-LJ9DiyBKzV3vz5Utwzk9GyO87TgH0Jl4MvyOKpP5xzE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796665736"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/29/Zoom.jpg?token=HS256-FHJFicXc8C24B_X6SfPeihctDg04I4nHAsmdZiudSLQ&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796664439"
+                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/29/Zoom.jpg?token=HS256-LJ9DiyBKzV3vz5Utwzk9GyO87TgH0Jl4MvyOKpP5xzE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796665736"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/30/Zoom.jpg?token=HS256-FHJFicXc8C24B_X6SfPeihctDg04I4nHAsmdZiudSLQ&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796664439"
+                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/30/Zoom.jpg?token=HS256-LJ9DiyBKzV3vz5Utwzk9GyO87TgH0Jl4MvyOKpP5xzE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796665736"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/31/Zoom.jpg?token=HS256-FHJFicXc8C24B_X6SfPeihctDg04I4nHAsmdZiudSLQ&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796664439"
+                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/31/Zoom.jpg?token=HS256-LJ9DiyBKzV3vz5Utwzk9GyO87TgH0Jl4MvyOKpP5xzE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796665736"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/32/Zoom.jpg?token=HS256-FHJFicXc8C24B_X6SfPeihctDg04I4nHAsmdZiudSLQ&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796664439"
+                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/32/Zoom.jpg?token=HS256-LJ9DiyBKzV3vz5Utwzk9GyO87TgH0Jl4MvyOKpP5xzE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796665736"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/33/Zoom.jpg?token=HS256-FHJFicXc8C24B_X6SfPeihctDg04I4nHAsmdZiudSLQ&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796664439"
+                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/33/Zoom.jpg?token=HS256-LJ9DiyBKzV3vz5Utwzk9GyO87TgH0Jl4MvyOKpP5xzE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796665736"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/34/Zoom.jpg?token=HS256-FHJFicXc8C24B_X6SfPeihctDg04I4nHAsmdZiudSLQ&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796664439"
+                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/34/Zoom.jpg?token=HS256-LJ9DiyBKzV3vz5Utwzk9GyO87TgH0Jl4MvyOKpP5xzE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796665736"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/35/Zoom.jpg?token=HS256-FHJFicXc8C24B_X6SfPeihctDg04I4nHAsmdZiudSLQ&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796664439"
+                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/35/Zoom.jpg?token=HS256-LJ9DiyBKzV3vz5Utwzk9GyO87TgH0Jl4MvyOKpP5xzE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796665736"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/36/Zoom.jpg?token=HS256-FHJFicXc8C24B_X6SfPeihctDg04I4nHAsmdZiudSLQ&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796664439"
+                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/36/Zoom.jpg?token=HS256-LJ9DiyBKzV3vz5Utwzk9GyO87TgH0Jl4MvyOKpP5xzE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796665736"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/37/Zoom.jpg?token=HS256-FHJFicXc8C24B_X6SfPeihctDg04I4nHAsmdZiudSLQ&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796664439"
+                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/37/Zoom.jpg?token=HS256-LJ9DiyBKzV3vz5Utwzk9GyO87TgH0Jl4MvyOKpP5xzE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796665736"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/38/Zoom.jpg?token=HS256-FHJFicXc8C24B_X6SfPeihctDg04I4nHAsmdZiudSLQ&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796664439"
+                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/38/Zoom.jpg?token=HS256-LJ9DiyBKzV3vz5Utwzk9GyO87TgH0Jl4MvyOKpP5xzE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796665736"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/39/Zoom.jpg?token=HS256-FHJFicXc8C24B_X6SfPeihctDg04I4nHAsmdZiudSLQ&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796664439"
+                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/39/Zoom.jpg?token=HS256-LJ9DiyBKzV3vz5Utwzk9GyO87TgH0Jl4MvyOKpP5xzE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796665736"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/40/Zoom.jpg?token=HS256-FHJFicXc8C24B_X6SfPeihctDg04I4nHAsmdZiudSLQ&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796664439"
+                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/40/Zoom.jpg?token=HS256-LJ9DiyBKzV3vz5Utwzk9GyO87TgH0Jl4MvyOKpP5xzE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796665736"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/41/Zoom.jpg?token=HS256-FHJFicXc8C24B_X6SfPeihctDg04I4nHAsmdZiudSLQ&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796664439"
+                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/41/Zoom.jpg?token=HS256-LJ9DiyBKzV3vz5Utwzk9GyO87TgH0Jl4MvyOKpP5xzE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796665736"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/42/Zoom.jpg?token=HS256-FHJFicXc8C24B_X6SfPeihctDg04I4nHAsmdZiudSLQ&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796664439"
+                    "https://cdn.ipaper.io/iPaper/Papers/04522cba-d3e8-47d7-9b95-8db7b9639987/Pages/42/Zoom.jpg?token=HS256-LJ9DiyBKzV3vz5Utwzk9GyO87TgH0Jl4MvyOKpP5xzE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f04522cba-d3e8-47d7-9b95-8db7b9639987%2fPages%2f&expires=1796665736"
                 ]
             ],
             "pdf": "",
@@ -1813,88 +1554,88 @@
             "ref": "https://leidiniai.rimi.lt/2026/other/grozio-prekiu-katalogas-nr-12/",
             "pages": [
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/1/Zoom.jpg?token=HS256-Kwtw3GzzOi3GNgWU2JpnTItLNybGCvhIgQx28tfIRbA&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796670682"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/1/Zoom.jpg?token=HS256-aoP7IXxWpwPQ1eTBN79tqLObGI1-eU5FSwVOkCuyqkE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796666477"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/2/Zoom.jpg?token=HS256-Kwtw3GzzOi3GNgWU2JpnTItLNybGCvhIgQx28tfIRbA&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796670682"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/2/Zoom.jpg?token=HS256-aoP7IXxWpwPQ1eTBN79tqLObGI1-eU5FSwVOkCuyqkE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796666477"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/3/Zoom.jpg?token=HS256-Kwtw3GzzOi3GNgWU2JpnTItLNybGCvhIgQx28tfIRbA&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796670682"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/3/Zoom.jpg?token=HS256-aoP7IXxWpwPQ1eTBN79tqLObGI1-eU5FSwVOkCuyqkE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796666477"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/4/Zoom.jpg?token=HS256-Kwtw3GzzOi3GNgWU2JpnTItLNybGCvhIgQx28tfIRbA&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796670682"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/4/Zoom.jpg?token=HS256-aoP7IXxWpwPQ1eTBN79tqLObGI1-eU5FSwVOkCuyqkE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796666477"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/5/Zoom.jpg?token=HS256-Kwtw3GzzOi3GNgWU2JpnTItLNybGCvhIgQx28tfIRbA&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796670682"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/5/Zoom.jpg?token=HS256-aoP7IXxWpwPQ1eTBN79tqLObGI1-eU5FSwVOkCuyqkE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796666477"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/6/Zoom.jpg?token=HS256-Kwtw3GzzOi3GNgWU2JpnTItLNybGCvhIgQx28tfIRbA&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796670682"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/6/Zoom.jpg?token=HS256-aoP7IXxWpwPQ1eTBN79tqLObGI1-eU5FSwVOkCuyqkE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796666477"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/7/Zoom.jpg?token=HS256-Kwtw3GzzOi3GNgWU2JpnTItLNybGCvhIgQx28tfIRbA&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796670682"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/7/Zoom.jpg?token=HS256-aoP7IXxWpwPQ1eTBN79tqLObGI1-eU5FSwVOkCuyqkE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796666477"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/8/Zoom.jpg?token=HS256-Kwtw3GzzOi3GNgWU2JpnTItLNybGCvhIgQx28tfIRbA&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796670682"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/8/Zoom.jpg?token=HS256-aoP7IXxWpwPQ1eTBN79tqLObGI1-eU5FSwVOkCuyqkE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796666477"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/9/Zoom.jpg?token=HS256-Kwtw3GzzOi3GNgWU2JpnTItLNybGCvhIgQx28tfIRbA&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796670682"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/9/Zoom.jpg?token=HS256-aoP7IXxWpwPQ1eTBN79tqLObGI1-eU5FSwVOkCuyqkE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796666477"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/10/Zoom.jpg?token=HS256-Kwtw3GzzOi3GNgWU2JpnTItLNybGCvhIgQx28tfIRbA&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796670682"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/10/Zoom.jpg?token=HS256-aoP7IXxWpwPQ1eTBN79tqLObGI1-eU5FSwVOkCuyqkE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796666477"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/11/Zoom.jpg?token=HS256-Kwtw3GzzOi3GNgWU2JpnTItLNybGCvhIgQx28tfIRbA&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796670682"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/11/Zoom.jpg?token=HS256-aoP7IXxWpwPQ1eTBN79tqLObGI1-eU5FSwVOkCuyqkE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796666477"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/12/Zoom.jpg?token=HS256-Kwtw3GzzOi3GNgWU2JpnTItLNybGCvhIgQx28tfIRbA&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796670682"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/12/Zoom.jpg?token=HS256-aoP7IXxWpwPQ1eTBN79tqLObGI1-eU5FSwVOkCuyqkE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796666477"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/13/Zoom.jpg?token=HS256-Kwtw3GzzOi3GNgWU2JpnTItLNybGCvhIgQx28tfIRbA&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796670682"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/13/Zoom.jpg?token=HS256-aoP7IXxWpwPQ1eTBN79tqLObGI1-eU5FSwVOkCuyqkE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796666477"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/14/Zoom.jpg?token=HS256-Kwtw3GzzOi3GNgWU2JpnTItLNybGCvhIgQx28tfIRbA&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796670682"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/14/Zoom.jpg?token=HS256-aoP7IXxWpwPQ1eTBN79tqLObGI1-eU5FSwVOkCuyqkE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796666477"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/15/Zoom.jpg?token=HS256-Kwtw3GzzOi3GNgWU2JpnTItLNybGCvhIgQx28tfIRbA&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796670682"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/15/Zoom.jpg?token=HS256-aoP7IXxWpwPQ1eTBN79tqLObGI1-eU5FSwVOkCuyqkE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796666477"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/16/Zoom.jpg?token=HS256-Kwtw3GzzOi3GNgWU2JpnTItLNybGCvhIgQx28tfIRbA&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796670682"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/16/Zoom.jpg?token=HS256-aoP7IXxWpwPQ1eTBN79tqLObGI1-eU5FSwVOkCuyqkE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796666477"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/17/Zoom.jpg?token=HS256-Kwtw3GzzOi3GNgWU2JpnTItLNybGCvhIgQx28tfIRbA&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796670682"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/17/Zoom.jpg?token=HS256-aoP7IXxWpwPQ1eTBN79tqLObGI1-eU5FSwVOkCuyqkE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796666477"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/18/Zoom.jpg?token=HS256-Kwtw3GzzOi3GNgWU2JpnTItLNybGCvhIgQx28tfIRbA&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796670682"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/18/Zoom.jpg?token=HS256-aoP7IXxWpwPQ1eTBN79tqLObGI1-eU5FSwVOkCuyqkE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796666477"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/19/Zoom.jpg?token=HS256-Kwtw3GzzOi3GNgWU2JpnTItLNybGCvhIgQx28tfIRbA&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796670682"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/19/Zoom.jpg?token=HS256-aoP7IXxWpwPQ1eTBN79tqLObGI1-eU5FSwVOkCuyqkE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796666477"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/20/Zoom.jpg?token=HS256-Kwtw3GzzOi3GNgWU2JpnTItLNybGCvhIgQx28tfIRbA&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796670682"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/20/Zoom.jpg?token=HS256-aoP7IXxWpwPQ1eTBN79tqLObGI1-eU5FSwVOkCuyqkE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796666477"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/21/Zoom.jpg?token=HS256-Kwtw3GzzOi3GNgWU2JpnTItLNybGCvhIgQx28tfIRbA&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796670682"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/21/Zoom.jpg?token=HS256-aoP7IXxWpwPQ1eTBN79tqLObGI1-eU5FSwVOkCuyqkE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796666477"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/22/Zoom.jpg?token=HS256-Kwtw3GzzOi3GNgWU2JpnTItLNybGCvhIgQx28tfIRbA&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796670682"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/22/Zoom.jpg?token=HS256-aoP7IXxWpwPQ1eTBN79tqLObGI1-eU5FSwVOkCuyqkE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796666477"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/23/Zoom.jpg?token=HS256-Kwtw3GzzOi3GNgWU2JpnTItLNybGCvhIgQx28tfIRbA&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796670682"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/23/Zoom.jpg?token=HS256-aoP7IXxWpwPQ1eTBN79tqLObGI1-eU5FSwVOkCuyqkE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796666477"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/24/Zoom.jpg?token=HS256-Kwtw3GzzOi3GNgWU2JpnTItLNybGCvhIgQx28tfIRbA&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796670682"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/24/Zoom.jpg?token=HS256-aoP7IXxWpwPQ1eTBN79tqLObGI1-eU5FSwVOkCuyqkE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796666477"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/25/Zoom.jpg?token=HS256-Kwtw3GzzOi3GNgWU2JpnTItLNybGCvhIgQx28tfIRbA&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796670682"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/25/Zoom.jpg?token=HS256-aoP7IXxWpwPQ1eTBN79tqLObGI1-eU5FSwVOkCuyqkE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796666477"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/26/Zoom.jpg?token=HS256-Kwtw3GzzOi3GNgWU2JpnTItLNybGCvhIgQx28tfIRbA&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796670682"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/26/Zoom.jpg?token=HS256-aoP7IXxWpwPQ1eTBN79tqLObGI1-eU5FSwVOkCuyqkE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796666477"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/27/Zoom.jpg?token=HS256-Kwtw3GzzOi3GNgWU2JpnTItLNybGCvhIgQx28tfIRbA&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796670682"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/27/Zoom.jpg?token=HS256-aoP7IXxWpwPQ1eTBN79tqLObGI1-eU5FSwVOkCuyqkE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796666477"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/28/Zoom.jpg?token=HS256-Kwtw3GzzOi3GNgWU2JpnTItLNybGCvhIgQx28tfIRbA&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796670682"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/28/Zoom.jpg?token=HS256-aoP7IXxWpwPQ1eTBN79tqLObGI1-eU5FSwVOkCuyqkE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1796666477"
                 ]
             ],
             "pdf": "",
@@ -2025,6 +1766,16 @@
             "flip": "https://online.fliphtml5.com/ywsdy/sikh/"
         },
         {
+            "id": "vynoteka-42f8d18845eab685cd7b50bc3c62edb4",
+            "chain": "vynoteka",
+            "title": "Maisto leidinys",
+            "sig": "3fea71b6a60800bf7250ad5f163e2c8a",
+            "ref": "https://vynoteka.lt/nr-25-kainos-galioja-2026-12-07-2026-12-20",
+            "pages": [],
+            "pdf": "https://vynoteka.lt/upload/media/bed557c2a652c06ba0c00611be2227f219ecc0e9_6b0fc1ccac5cc.pdf",
+            "flip": ""
+        },
+        {
             "id": "vynoteka-722e55c746639084e0e8f2efbf044f10",
             "chain": "vynoteka",
             "title": "Kalėdinių rinkinių katalogas 2026",
@@ -2117,16 +1868,6 @@
                 ]
             ],
             "pdf": "",
-            "flip": ""
-        },
-        {
-            "id": "tau-f63f572b2eeb2dc366770d2a2f585935",
-            "chain": "tau",
-            "title": "Leidinys Nr. 11",
-            "sig": "a001d2b6b2e37e50990c5e59ea46f4a3",
-            "ref": "https://www.elimart.lt/leidiniai",
-            "pages": [],
-            "pdf": "https://irp.cdn-website.com/75553b5e/files/uploaded/Elimart+Tau+Nr.11-7f7694c4.pdf",
             "flip": ""
         },
         {
