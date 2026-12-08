@@ -1,0 +1,14 @@
+name: Radijo zonde
+on:
+  push:
+    paths:
+      - radio/icy.py
+  workflow_dispatch:
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests
+      - run: python3 -u radio/icy.py
