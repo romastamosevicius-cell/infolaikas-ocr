@@ -58,15 +58,15 @@
     {
         "name": "ZIP FM",
         "slug": "zip-fm",
-        "url": "https://stream1.zipfm.lt/zipfm128.mp3",
-        "alt": "https://stream2.zipfm.lt/zipfm128.mp3",
+        "url": "https://stream4.radijas.lt/zipfm",
+        "alt": "https://stream1.zipfm.lt/zipfm128.mp3",
         "home": "https://zipfm.lt/"
     },
     {
         "name": "Radiocentras",
         "slug": "radiocentras",
-        "url": "https://stream2.rc.lt/rc128.mp3",
-        "alt": "",
+        "url": "https://stream4.radijas.lt/rc",
+        "alt": "https://stream1.rc.lt/rc128.mp3",
         "home": "https://rc.lt/"
     },
     {
@@ -93,8 +93,8 @@
     {
         "name": "Relax FM",
         "slug": "relax-fm",
-        "url": "https://stream1.relaxfm.lt/relaxfm128.mp3",
-        "alt": "https://stream4.radijas.lt/relaxfm",
+        "url": "https://stream4.radijas.lt/relaxfm",
+        "alt": "https://stream1.relaxfm.lt/relaxfm128.mp3",
         "home": "https://relaxfm.lt/"
     },
     {
