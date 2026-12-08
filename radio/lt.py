@@ -110,6 +110,15 @@ def scrape(home):
     return keep[:25]
 
 
+OTHERS = []
+
+
+def foreign(u, st):
+    n = norm(u)
+    own = norm(st["slug"])
+    return any(o != own and len(o) >= 4 and o in n and own not in n for o in OTHERS)
+
+
 def one(st):
     cur = [u for u in (st.get("url"), st.get("alt")) if u]
     cand = []
@@ -123,7 +132,7 @@ def one(st):
     cand += rb(st["name"]) + [u for u in scrape(st.get("home")) if (len(j) >= 4 and j in norm(u)) or (words and all(t in norm(u) for t in words))]
     seen, ok, res = set(), [], {}
     for u in cand:
-        if u in seen:
+        if u in seen or (u not in cur and foreign(u, st)):
             continue
         seen.add(u)
         g = check(u)
@@ -137,6 +146,7 @@ def one(st):
 
 def main():
     sts = json.load(open(SRC, encoding="utf-8"))
+    OTHERS.extend(norm(x["slug"]) for x in sts)
     with ThreadPoolExecutor(8) as ex:
         res = dict(ex.map(one, sts))
     for k, v in res.items():
