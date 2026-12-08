@@ -1,33 +1,37 @@
-import json, os, re, socket, ssl, time
-from urllib.parse import urlparse
-import requests
-
-HERE = os.path.dirname(os.path.abspath(__file__))
-sts = json.load(open(os.path.join(HERE, "lt-stations.json"), encoding="utf-8"))
-lt = json.load(open(os.path.join(HERE, "lt.json"), encoding="utf-8"))["stations"]
-
-
-def icy(url):
+import re, requests
+from urllib.parse import urljoin
+UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120 Safari/537.36"}
+PAGES = {
+ "lrt": ["https://www.lrt.lt/mediateka/tiesiogiai/lrt-radijas", "https://www.lrt.lt/mediateka/tiesiogiai/lrt-klasika"],
+ "phr": ["https://powerhitradio.tv3.lt/", "https://www.powerhitradio.lt/"],
+ "gold": ["https://powergold.tv3.lt/", "https://powerhitradio.tv3.lt/power-gold"],
+ "jazz": ["https://jazzfm.lt/"],
+ "m1dance": ["https://m-1dance.fm/", "https://www.m-1.fm/"],
+ "lietus": ["https://lietus.fm/", "https://m-1.lt/", "https://www.m-1.fm/lietus"],
+ "easy": ["https://www.ziniuradijas.lt/easy-fm/", "https://easyfm.lt/"],
+}
+KW = re.compile(r"(now[-_]?playing|nowplaying|current[-_]?song|currentsong|current[-_]?track|playlist|songinfo|song[-_]?info|metadata|onair|on[-_]?air|dabar|track|title|api/)", re.I)
+URLRE = re.compile(r"""["'`]((?:https?:)?//[^"'`\s]+|/[a-z0-9_\-/\.]*(?:api|json|now|play|song|track|meta|onair)[^"'`\s]*)["'`]""", re.I)
+seen = set()
+def grab(u):
     try:
-        with requests.get(url, headers={"Icy-MetaData": "1", "User-Agent": "Mozilla/5.0"}, stream=True, timeout=(6, 8)) as r:
-            mi = r.headers.get("icy-metaint")
-            h = {k: v for k, v in r.headers.items() if k.lower().startswith(("icy", "ice", "content-type"))}
-            if not mi:
-                return "BE icy-metaint", h
-            mi = int(mi)
-            buf = b""
-            for ch in r.raw.stream(4096, decode_content=False):
-                buf += ch
-                if len(buf) > mi + 4100:
-                    break
-            n = buf[mi] * 16
-            meta = buf[mi + 1: mi + 1 + n].decode("utf-8", "ignore")
-            return "META: " + meta.strip("\x00"), h
+        r = requests.get(u, headers=UA, timeout=15)
+        return r.status_code, r.url, r.text[:3000000]
     except Exception as e:
-        return "KLAIDA " + type(e).__name__, {}
-
-
-for st in sts:
-    url = (lt.get(st["slug"], {}).get("urls") or [st["url"]])[0]
-    res, h = icy(url)
-    print("@@", st["slug"], "|", url, "|", res[:160], "|", json.dumps(h)[:300])
+        return 0, u, ""
+for name, urls in PAGES.items():
+    for u in urls:
+        code, final, html = grab(u)
+        print("##", name, u, code, len(html))
+        if not html: continue
+        scripts = [urljoin(final, s) for s in re.findall(r'<script[^>]+src=["\']([^"\']+)', html)]
+        texts = [(final, html)]
+        for s in scripts[:25]:
+            if any(x in s for x in ("google", "facebook", "gtag", "cookie", "jquery", "doubleclick", "adservice", "hotjar")): continue
+            c, f, t = grab(s)
+            if t: texts.append((s, t))
+        for src, t in texts:
+            for m in URLRE.findall(t):
+                if KW.search(m) and m not in seen and not m.endswith((".css", ".png", ".jpg", ".svg", ".woff2", ".webp")):
+                    seen.add(m)
+                    print("@@", name, "|", src[-60:], "|", m[:200])
