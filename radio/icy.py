@@ -1,18 +1,18 @@
-import requests, re
-UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120 Safari/537.36", "X-Requested-With": "XMLHttpRequest"}
-for u in ["https://relaxfm.lt/wp-content/uploads/rfm_cache/relaxfm_current.json", "https://relaxfm.lt/wp-content/uploads/rfm_cache/stations.json",
-          "https://zipfm.lt/wp-content/uploads/rfm_cache/zipfm_current.json", "https://rc.lt/wp-content/uploads/rfm_cache/rc_current.json",
-          "https://powerhitradio.tv3.lt/Pwr/lastSong/", "https://powerhitradio.tv3.lt/Pwr/lastSong", "https://eteris.startfm.lt/status-json.xsl",
-          "https://api-m1play.15min.lt/api/public/stations", "https://api-m1play.15min.lt/api/public/now-playing", "https://api-m1play.15min.lt/api/public/channels"]:
+import requests, time
+def icy(url):
     try:
-        r = requests.get(u, headers=UA, timeout=15)
-        print("@@", u, r.status_code, r.headers.get("content-type"), "|", r.text[:1500].replace("\n", " "))
+        with requests.get(url, headers={"Icy-MetaData": "1", "User-Agent": "Mozilla/5.0"}, stream=True, timeout=(6, 8)) as r:
+            mi = r.headers.get("icy-metaint")
+            if not mi: return "%s BE META %s" % (r.status_code, r.headers.get("content-type"))
+            mi = int(mi); buf = b""
+            for ch in r.raw.stream(4096, decode_content=False):
+                buf += ch
+                if len(buf) > mi + 4100: break
+            return "META " + buf[mi + 1: mi + 1 + buf[mi] * 16].decode("utf-8", "ignore").strip("\x00")
     except Exception as e:
-        print("@@", u, "ERR", e)
-for site in ["https://zipfm.lt/", "https://rc.lt/"]:
-    t = requests.get(site, headers=UA, timeout=15).text
-    for m in set(re.findall(r"""["']([^"'\s]*(?:rfm_cache|_current|current\.json|nowplaying|now_playing|dabar)[^"'\s]*)["']""", t)):
-        print("@@ ref", site, m[:200])
-t = requests.get("https://powerhitradio.tv3.lt/", headers=UA, timeout=15).text
-for m in re.finditer(r"lastSong", t):
-    print("@@ ctx phr", t[max(0, m.start()-500):m.start()+400].replace("\n", " "))
+        return "ERR " + type(e).__name__
+U = ["https://stream4.radijas.lt/relaxfm", "https://stream4.radijas.lt/zipfm", "https://stream4.radijas.lt/rc", "https://stream4.radijas.lt/radiocentras", "https://stream4.radijas.lt/rockfm",
+     "https://stream1.relaxfm.lt/relaxfm128.mp3", "https://stream1.zipfm.lt/zipfm128.mp3", "https://stream2.zipfm.lt/zipfm128.mp3", "https://stream2.rc.lt/rc128.mp3", "https://stream1.rc.lt/rc128.mp3"]
+for rnd in range(2):
+    for u in U: print("@@", rnd, u, "|", icy(u)[:150])
+    if rnd == 0: time.sleep(240)
