@@ -18,6 +18,28 @@ def norm(s):
     return re.sub(r"[^a-z0-9]", "", s)
 
 
+GEN = {"radijas", "radio", "stotis", "radijo", "fm", "the", "lt"}
+QUAL = r"(128|192|256|320|64|mp3|aac|hq|lq|lithuania|lietuva|kbps|k)"
+
+
+def tokens(st):
+    t = set()
+    for w in re.split(r"[\s\-]+", st["name"]) + st["slug"].split("-"):
+        n = norm(w)
+        if len(n) >= 3 and n not in GEN:
+            t.add(n)
+    j = norm(st["slug"])
+    if len(j) >= 4:
+        t.add(j)
+    return t
+
+
+def same_name(a, b):
+    x, y = norm(a), norm(b)
+    y = re.sub(QUAL + "+$", "", y)
+    return x == y
+
+
 def check(url):
     if not url or not url.startswith("https://"):
         return None
@@ -31,6 +53,8 @@ def check(url):
                 body = r.raw.read(4096, decode_content=True) or b""
                 return r.url if b"#EXTM3U" in body else None
             if ct and not ct.startswith(AUDIO) and "mpeg" not in ct and "aac" not in ct:
+                return None
+            if r.headers.get("content-length"):
                 return None
             got = 0
             for chunk in r.iter_content(4096):
@@ -49,7 +73,7 @@ def rb(name):
             r = requests.get(base + "/json/stations/search", params={"name": name, "countrycode": "LT", "hidebroken": "true", "order": "clickcount", "reverse": "true", "limit": 15}, headers=UA, timeout=20)
             if r.ok:
                 for s in r.json():
-                    if norm(name) in norm(s.get("name")) or norm(s.get("name")) in norm(name):
+                    if same_name(name, s.get("name")):
                         for u in (s.get("url_resolved"), s.get("url")):
                             if u:
                                 out.append(u.replace("http://", "https://", 1) if u.startswith("http://") else u)
@@ -93,7 +117,10 @@ def one(st):
         cand.append(u)
         if u.startswith("http://"):
             cand.append("https://" + u[7:])
-    cand += rb(st["name"]) + scrape(st.get("home"))
+    tk = tokens(st)
+    j = norm(st["slug"])
+    words = tk - {j}
+    cand += rb(st["name"]) + [u for u in scrape(st.get("home")) if (len(j) >= 4 and j in norm(u)) or (words and all(t in norm(u) for t in words))]
     seen, ok, res = set(), [], {}
     for u in cand:
         if u in seen:
