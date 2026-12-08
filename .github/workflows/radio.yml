@@ -4,8 +4,11 @@ on:
   push:
     paths:
       - radio/build.py
+      - radio/lt.py
+      - radio/lt-stations.json
   schedule:
     - cron: "17 3 * * 0"
+    - cron: "41 4 * * *"
   workflow_dispatch:
 
 permissions:
@@ -23,7 +26,10 @@ jobs:
       - uses: actions/checkout@v4
       - name: Idiegti
         run: pip install -q requests pillow
+      - name: Lietuviskos stotys
+        run: python3 -u radio/lt.py
       - name: Surinkti stotis
+        if: github.event.schedule != '41 4 * * *'
         run: python3 -u radio/build.py
       - name: Issaugoti
         run: |

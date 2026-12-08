@@ -1,0 +1,289 @@
+[
+    {
+        "name": "LRT Radijas",
+        "slug": "lrt-radijas",
+        "url": "https://stream-live.lrt.lt/radijas/master.m3u8",
+        "alt": "",
+        "home": "https://www.lrt.lt/mediateka/tiesiogiai/lrt-radijas"
+    },
+    {
+        "name": "LRT Klasika",
+        "slug": "lrt-klasika",
+        "url": "https://stream-live.lrt.lt/klasika/master.m3u8",
+        "alt": "",
+        "home": "https://www.lrt.lt/mediateka/tiesiogiai/lrt-klasika"
+    },
+    {
+        "name": "LRT Opus",
+        "slug": "lrt-opus",
+        "url": "https://stream-live.lrt.lt/opus/master.m3u8",
+        "alt": "",
+        "home": "https://www.lrt.lt/mediateka/tiesiogiai/lrt-opus"
+    },
+    {
+        "name": "M-1",
+        "slug": "m-1",
+        "url": "https://stream.m-1.fm/m1/aacp64",
+        "alt": "",
+        "home": "https://m-1.15min.lt/"
+    },
+    {
+        "name": "Lietus",
+        "slug": "lietus",
+        "url": "https://radio.m-1.fm/lietus/MP3320",
+        "alt": "http://radio.m-1.fm/lietus/MP3320",
+        "home": "https://m-1.lt/"
+    },
+    {
+        "name": "M-1 Plius",
+        "slug": "m-1-plius",
+        "url": "https://radio.m-1.fm/m1plius/aacp64",
+        "alt": "http://radio.m-1.fm/m1plius/mp3",
+        "home": "https://www.pliusas.fm/"
+    },
+    {
+        "name": "M-1 Dance",
+        "slug": "m-1-dance",
+        "url": "https://radio.m-1.fm/m-1dance/aac",
+        "alt": "",
+        "home": ""
+    },
+    {
+        "name": "Laluna",
+        "slug": "laluna",
+        "url": "https://radio.m-1.fm/laluna/mp3",
+        "alt": "",
+        "home": "https://www.laluna.lt/"
+    },
+    {
+        "name": "ZIP FM",
+        "slug": "zip-fm",
+        "url": "https://stream1.zipfm.lt/zipfm128.mp3",
+        "alt": "https://stream2.zipfm.lt/zipfm128.mp3",
+        "home": "https://zipfm.lt/"
+    },
+    {
+        "name": "Radiocentras",
+        "slug": "radiocentras",
+        "url": "https://stream2.rc.lt/rc128.mp3",
+        "alt": "",
+        "home": "https://rc.lt/"
+    },
+    {
+        "name": "Power Hit Radio",
+        "slug": "power-hit-radio",
+        "url": "https://ice.leviracloud.eu/phr192-mp3",
+        "alt": "https://stream.rcs.revma.com/f31w7e0fveuvv",
+        "home": "https://powerhitradio.tv3.lt/"
+    },
+    {
+        "name": "Power Gold",
+        "slug": "power-gold",
+        "url": "https://n12-eu.rcs.revma.com/asdpz3qfbhuvv",
+        "alt": "https://stream.powerhitradio.lt/PHR_GOLD_AAC",
+        "home": "https://powerhitradio.tv3.lt/"
+    },
+    {
+        "name": "Radio 3",
+        "slug": "radio-3",
+        "url": "https://stream.rcs.revma.com/8cwskd80zxcwv",
+        "alt": "",
+        "home": "https://radio3.tv3.lt/"
+    },
+    {
+        "name": "Relax FM",
+        "slug": "relax-fm",
+        "url": "https://stream1.relaxfm.lt/relaxfm128.mp3",
+        "alt": "https://stream4.radijas.lt/relaxfm",
+        "home": "https://relaxfm.lt/"
+    },
+    {
+        "name": "Rock FM",
+        "slug": "rock-fm",
+        "url": "https://stream2.rockfm.lt/crf128.mp3",
+        "alt": "",
+        "home": "https://rockfm.lt/"
+    },
+    {
+        "name": "Gold FM",
+        "slug": "gold-fm",
+        "url": "https://stream.goldfm.lt/goldfm.mp3",
+        "alt": "http://stream.goldfm.lt/goldfm.aac",
+        "home": "https://goldfm.lt/"
+    },
+    {
+        "name": "Geras FM",
+        "slug": "geras-fm",
+        "url": "https://stream.goldfm.lt/gerasfm.mp3",
+        "alt": "http://stream.goldfm.lt/gerasfm.aac",
+        "home": "https://www.gerasfm.lt/"
+    },
+    {
+        "name": "Radio R",
+        "slug": "radio-r",
+        "url": "https://stream1.relaxfm.lt/rrb128.mp3",
+        "alt": "",
+        "home": "https://radior.lt/"
+    },
+    {
+        "name": "Easy FM",
+        "slug": "easy-fm",
+        "url": "https://netradio.ziniur.lt/easyfm.mp3",
+        "alt": "",
+        "home": "https://www.ziniuradijas.lt/easy-fm/"
+    },
+    {
+        "name": "Žinių radijas",
+        "slug": "ziniu-radijas",
+        "url": "https://netradio.ziniur.lt/ziniur_64.mp3",
+        "alt": "http://netradio.ziniur.lt/ziniur_64.mp3",
+        "home": "https://www.ziniuradijas.lt/"
+    },
+    {
+        "name": "Jazz FM",
+        "slug": "jazz-fm",
+        "url": "https://wowzaott1.penki.lt/jazzfm/jazzfm.stream/playlist.m3u8",
+        "alt": "",
+        "home": "https://jazzfm.lt/"
+    },
+    {
+        "name": "TOP FM",
+        "slug": "top-fm",
+        "url": "https://radio.topfm.lt/listen/topfm/topfm-320",
+        "alt": "",
+        "home": "https://topfm.lt/"
+    },
+    {
+        "name": "European Hit Radio",
+        "slug": "european-hit-radio",
+        "url": "https://stream.ehr.lt:8443/ehr",
+        "alt": "",
+        "home": "https://europeanhitradio.lt/"
+    },
+    {
+        "name": "Vilnius FM",
+        "slug": "vilnius-fm",
+        "url": "https://stream.vilniusfm.lt/stream",
+        "alt": "",
+        "home": "https://vilniusfm.lt/"
+    },
+    {
+        "name": "Radijo stotis Kelyje",
+        "slug": "kelyje",
+        "url": "https://solid55.streamupsolutions.com/proxy/opcubjpd/stream",
+        "alt": "http://212.95.45.82:8014/stream",
+        "home": "https://radijaskelyje.lt/"
+    },
+    {
+        "name": "FM99",
+        "slug": "fm99",
+        "url": "https://securestream.casthost.net:8617/fm99",
+        "alt": "",
+        "home": "https://fm99.lt/"
+    },
+    {
+        "name": "Relax FM Sentimentai",
+        "slug": "relax-sentimentai",
+        "url": "https://klausyk.radijas.lt/listen/sentimentai/live",
+        "alt": "",
+        "home": "https://relaxfm.lt/"
+    },
+    {
+        "name": "100 hitų",
+        "slug": "100-hitu",
+        "url": "https://klausyk.radijas.lt/listen/100hitu/live",
+        "alt": "",
+        "home": "https://100hitu.lt/"
+    },
+    {
+        "name": "ZIP FM Iš kasetės",
+        "slug": "zip-fm-is-kasetes",
+        "url": "https://klausyk.radijas.lt/listen/is-kasetes/live",
+        "alt": "",
+        "home": "https://zipfm.lt/"
+    },
+    {
+        "name": "Radio R Energy",
+        "slug": "radio-r-energy",
+        "url": "https://klausyk.radijas.lt/listen/energy/live",
+        "alt": "",
+        "home": "https://radior.lt/"
+    },
+    {
+        "name": "Radio Fiesta",
+        "slug": "radio-fiesta",
+        "url": "https://stream2.radiofiesta.lt/rfs128.mp3",
+        "alt": "",
+        "home": "https://radiofiesta.lt/"
+    },
+    {
+        "name": "Upso radijas",
+        "slug": "upso-radijas",
+        "url": "https://klausyk.upsoradijas.lt/upsas_320",
+        "alt": "",
+        "home": "https://upsas.lt/"
+    },
+    {
+        "name": "Utenos radijas",
+        "slug": "utenos-radijas",
+        "url": "https://gyvai.ursrv.eu/stream",
+        "alt": "",
+        "home": "https://utenosradijas.lt/"
+    },
+    {
+        "name": "Taktas FM",
+        "slug": "taktas-fm",
+        "url": "https://c20.radioboss.fm:8752/stream",
+        "alt": "",
+        "home": "https://taktasfm.lt/"
+    },
+    {
+        "name": "Patejago radijas",
+        "slug": "patejago-radijas",
+        "url": "https://radio.patejago.lt/stream",
+        "alt": "",
+        "home": "https://www.patejago.lt/"
+    },
+    {
+        "name": "PMR",
+        "slug": "pmr",
+        "url": "https://stream.pmr.lt/pmr.mp3",
+        "alt": "",
+        "home": "https://pmr.lt/"
+    },
+    {
+        "name": "Marijos radijas",
+        "slug": "marijos-radijas",
+        "url": "http://stream.marijosradijas.lt:8001/marijosradijas.mp3",
+        "alt": "",
+        "home": "http://www.marijosradijas.lt/"
+    },
+    {
+        "name": "XFM",
+        "slug": "xfm",
+        "url": "http://88.119.151.74:8001/xfm",
+        "alt": "",
+        "home": "http://xfm.lt/"
+    },
+    {
+        "name": "Start FM",
+        "slug": "start-fm",
+        "url": "http://eteris.startfm.lt/startfm.mp3",
+        "alt": "",
+        "home": "http://www.startfm.lt/"
+    },
+    {
+        "name": "Super FM",
+        "slug": "super-fm",
+        "url": "http://82.140.131.217:8000/superfm.mp3",
+        "alt": "",
+        "home": "http://www.superfmradio.lt/"
+    },
+    {
+        "name": "Vaikų radijas",
+        "slug": "vaiku-radijas",
+        "url": "http://88.119.151.74:8001/vaikuradijas",
+        "alt": "",
+        "home": "http://www.vaikuradijas.lt/"
+    }
+]
