@@ -116,7 +116,7 @@ OTHERS = []
 def foreign(u, st):
     n = norm(u)
     own = norm(st["slug"])
-    return any(o != own and len(o) >= 4 and o in n and own not in n for o in OTHERS)
+    return any(o != own and len(o) >= 4 and o in n and (own not in n or (own in o and len(o) > len(own))) for o in OTHERS)
 
 
 def one(st):
