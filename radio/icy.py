@@ -1,37 +1,33 @@
-import re, requests
-from urllib.parse import urljoin
+import json, re, requests
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120 Safari/537.36"}
-PAGES = {
- "lrt": ["https://www.lrt.lt/mediateka/tiesiogiai/lrt-radijas", "https://www.lrt.lt/mediateka/tiesiogiai/lrt-klasika"],
- "phr": ["https://powerhitradio.tv3.lt/", "https://www.powerhitradio.lt/"],
- "gold": ["https://powergold.tv3.lt/", "https://powerhitradio.tv3.lt/power-gold"],
- "jazz": ["https://jazzfm.lt/"],
- "m1dance": ["https://m-1dance.fm/", "https://www.m-1.fm/"],
- "lietus": ["https://lietus.fm/", "https://m-1.lt/", "https://www.m-1.fm/lietus"],
- "easy": ["https://www.ziniuradijas.lt/easy-fm/", "https://easyfm.lt/"],
-}
-KW = re.compile(r"(now[-_]?playing|nowplaying|current[-_]?song|currentsong|current[-_]?track|playlist|songinfo|song[-_]?info|metadata|onair|on[-_]?air|dabar|track|title|api/)", re.I)
-URLRE = re.compile(r"""["'`]((?:https?:)?//[^"'`\s]+|/[a-z0-9_\-/\.]*(?:api|json|now|play|song|track|meta|onair)[^"'`\s]*)["'`]""", re.I)
-seen = set()
-def grab(u):
+for st in ["lr", "radijas", "lrt-radijas", "klasika", "lrt-klasika", "opus", "lrt-opus", "LR", "LR1", "1", "2", "3"]:
     try:
-        r = requests.get(u, headers=UA, timeout=15)
-        return r.status_code, r.url, r.text[:3000000]
+        r = requests.get("https://www.lrt.lt/api/json/rds?station=" + st, headers=UA, timeout=10)
+        print("@@ rds", st, r.status_code, r.text[:300].replace("\n", " "))
     except Exception as e:
-        return 0, u, ""
-for name, urls in PAGES.items():
-    for u in urls:
-        code, final, html = grab(u)
-        print("##", name, u, code, len(html))
-        if not html: continue
-        scripts = [urljoin(final, s) for s in re.findall(r'<script[^>]+src=["\']([^"\']+)', html)]
-        texts = [(final, html)]
-        for s in scripts[:25]:
-            if any(x in s for x in ("google", "facebook", "gtag", "cookie", "jquery", "doubleclick", "adservice", "hotjar")): continue
-            c, f, t = grab(s)
-            if t: texts.append((s, t))
-        for src, t in texts:
-            for m in URLRE.findall(t):
-                if KW.search(m) and m not in seen and not m.endswith((".css", ".png", ".jpg", ".svg", ".woff2", ".webp")):
-                    seen.add(m)
-                    print("@@", name, "|", src[-60:], "|", m[:200])
+        print("@@ rds", st, "ERR", e)
+try:
+    t = requests.get("https://www.lrt.lt/_next/static/chunks/2r8-70r4w6tep.js", headers=UA, timeout=15).text
+    for m in re.finditer(r"rds\?station", t):
+        print("@@ ctx", t[max(0, m.start() - 600):m.start() + 200].replace("\n", " "))
+except Exception as e:
+    print("@@ ctx ERR", e)
+
+def icy(url):
+    try:
+        with requests.get(url, headers={"Icy-MetaData": "1", "User-Agent": "Mozilla/5.0"}, stream=True, timeout=(6, 8)) as r:
+            mi = r.headers.get("icy-metaint")
+            if not mi:
+                return str(r.status_code) + " BE META " + (r.headers.get("content-type") or "")
+            mi = int(mi); buf = b""
+            for ch in r.raw.stream(4096, decode_content=False):
+                buf += ch
+                if len(buf) > mi + 4100: break
+            n = buf[mi] * 16
+            return "META " + buf[mi + 1: mi + 1 + n].decode("utf-8", "ignore").strip("\x00")
+    except Exception as e:
+        return "ERR " + type(e).__name__
+for u in ["https://stream.rcs.revma.com/f31w7e0fveuvv", "https://stream.powerhitradio.lt/PHR_GOLD_AAC", "https://stream.powerhitradio.lt/PHR_AAC", "https://stream.powerhitradio.lt/PHR_MP3",
+          "https://stream.m-1.fm/lietus/mp3", "https://stream.m-1.fm/lietus/aacp64", "https://radio.m-1.fm/lietus/mp3", "https://stream.m-1.fm/m-1dance/aac", "https://stream.m-1.fm/m1dance/aacp64", "https://radio.m-1.fm/m-1dance/mp3",
+          "https://netradio.ziniur.lt/easyfm.mp3", "https://ice.leviracloud.eu/phr96-aac"]:
+    print("@@ icy", u, "|", icy(u)[:200])
