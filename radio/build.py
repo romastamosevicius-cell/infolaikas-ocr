@@ -22,7 +22,7 @@ NAMEREQ = {
     "kpop": ["k-pop", "kpop", "k pop", "bts", "korea", "seoul", "popasia", "blackpink"],
     "afrobeat": ["afro", "africa", "naija", "lagos", "ghana", "nigeria"],
 }
-CC_BLOCK = {"funk": {"BR"}, "country": {"BR"}, "klasika": {"IR", "MA", "TN", "TR", "EG", "SA", "DZ", "IQ", "SY", "JO", "LB", "AE", "PK"}}
+CC_BLOCK = {"funk": {"BR"}, "country": {"BR"}, "folk": {"RS", "BA", "HR", "AL", "MK", "RO", "HU", "SK", "BG", "ME", "KR", "ZM", "XK", "SI"}, "klasika": {"IR", "MA", "TN", "TR", "EG", "SA", "DZ", "IQ", "SY", "JO", "LB", "AE", "PK"}}
 EXCL = {
     "rnb": ["rock", "classic rock", "country", "charts", "top 40", "africa", "african", "uganda", "afrobeat"],
     "hiphop": ["rock", "alternative", "metal", "indie", "lounge", "africa", "african", "uganda", "arabic"],
