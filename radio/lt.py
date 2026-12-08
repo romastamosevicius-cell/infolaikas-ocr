@@ -143,6 +143,7 @@ def one(st):
             ok.append(u if u.startswith("https://") and "m3u8" not in g else g)
         if len(ok) >= 4:
             break
+    ok.sort(key=lambda u: 1 if ".m3u8" in u.lower() else 0)
     return st["slug"], {"name": st["name"], "urls": ok, "cur_ok": bool(res.get(st.get("url") or "", False))}
 
 

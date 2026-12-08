@@ -30,8 +30,8 @@
     {
         "name": "Lietus",
         "slug": "lietus",
-        "url": "https://radio.m-1.fm/lietus/MP3320",
-        "alt": "http://radio.m-1.fm/lietus/MP3320",
+        "url": "https://stream.m-1.fm/lietus/mp3",
+        "alt": "https://stream.m-1.fm/lietus/aacp64",
         "home": "https://m-1.lt/"
     },
     {
