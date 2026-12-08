@@ -8,7 +8,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "stiliai.json")
 LOGOS = os.path.join(HERE, "logos")
 UA = {"User-Agent": "infolaikas.lt-radijas/1.0 (+https://infolaikas.lt/radijas/)"}
-SERVERS = ["https://de1.api.radio-browser.info", "https://fi1.api.radio-browser.info", "https://nl1.api.radio-browser.info", "https://de2.api.radio-browser.info"]
+SERVERS = ["https://de1.api.radio-browser.info", "https://de2.api.radio-browser.info", "https://at1.api.radio-browser.info", "https://all.api.radio-browser.info"]
 MAX, MIN, CAND = 40, 8, 90
 SKIP_CC = {"RU", "BY", "LT"}
 NAME_BLOCK = ["uganda", "iran", "maroc", "morocco", "quran", "coran", "islam", "radio rmf"]
@@ -129,14 +129,20 @@ CC = {"DE": "Vokietija", "US": "JAV", "GB": "Jungtinė Karalystė", "FR": "Pranc
 AUDIO = ("audio/", "application/ogg", "application/octet-stream", "video/mp2t")
 
 
+API_FAIL = [0]
+
+
 def api(path, params):
-    for base in SERVERS:
-        try:
-            r = requests.get(base + path, params=params, headers=UA, timeout=25)
-            if r.ok:
-                return r.json()
-        except Exception as e:
-            print("API klaida", base, e)
+    for attempt in range(3):
+        for base in SERVERS:
+            try:
+                r = requests.get(base + path, params=params, headers=UA, timeout=25)
+                if r.ok:
+                    return r.json()
+            except Exception as e:
+                print("API klaida", base, type(e).__name__)
+        time.sleep(10)
+    API_FAIL[0] += 1
     return []
 
 
@@ -314,6 +320,12 @@ def logo(uuid, fav, home):
 
 def main():
     os.makedirs(LOGOS, exist_ok=True)
+    prev_styles = {}
+    if os.path.exists(OUT):
+        try:
+            prev_styles = {x["slug"]: x for x in json.load(open(OUT, encoding="utf-8")).get("styles", [])}
+        except Exception:
+            prev_styles = {}
     seen = set()
     out = []
     for slug, name, tags in STYLES:
@@ -379,7 +391,17 @@ def main():
             if p["logo"]:
                 seen.add(p["logo"])
         print(slug, "kandidatu:", len(cand), "atrinkta:", len(picked), "su logo:", sum(1 for p in picked if p["logo"]))
+        old = prev_styles.get(slug)
+        if len(picked) < MIN and old and len(old.get("stations", [])) >= MIN and len(picked) < len(old["stations"]) // 2:
+            print(slug, "- paliekamas ankstesnis sarasas")
+            picked = old["stations"]
+            for p in picked:
+                if p.get("logo"):
+                    seen.add(p["logo"])
         out.append({"slug": slug, "name": name, "on": len(picked) >= MIN, "stations": picked})
+    if API_FAIL[0] > 5:
+        print("Per daug API klaidu, failai nekeiciami")
+        sys.exit(0)
     for f in os.listdir(LOGOS):
         if f not in seen:
             os.remove(os.path.join(LOGOS, f))

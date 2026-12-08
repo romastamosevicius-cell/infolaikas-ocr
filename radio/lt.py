@@ -7,7 +7,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(HERE, "lt-stations.json")
 OUT = os.path.join(HERE, "lt.json")
 UA = {"User-Agent": "Mozilla/5.0 (compatible; infolaikas.lt-radijas/1.0)"}
-SERVERS = ["https://de1.api.radio-browser.info", "https://fi1.api.radio-browser.info", "https://nl1.api.radio-browser.info"]
+SERVERS = ["https://de1.api.radio-browser.info", "https://de2.api.radio-browser.info", "https://at1.api.radio-browser.info", "https://all.api.radio-browser.info"]
 AUDIO = ("audio/", "application/ogg", "application/octet-stream", "video/mp2t")
 
 
@@ -137,6 +137,8 @@ def one(st):
         seen.add(u)
         g = check(u)
         res[u] = bool(g)
+        if g and ".m3u8" in g:
+            g = g.split("?")[0] if "DVR" in g else g
         if g and g not in ok:
             ok.append(u if u.startswith("https://") and "m3u8" not in g else g)
         if len(ok) >= 4:
