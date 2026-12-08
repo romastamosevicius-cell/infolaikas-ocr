@@ -15,6 +15,21 @@ NAME_BLOCK = ["uganda", "iran", "maroc", "morocco", "quran", "coran", "islam", "
 KEYREQ = {
     "klasika": ["klassik", "classical", "classic fm", "opera", "orchestra", "symphon", "piano", "baroque", "classica", "classique", "klasyczn", "klassisk", "mozart", "bach", "beethoven", "chamber"],
 }
+NAMEKW = {
+    "pop": ["pop", "hits", "top 40", "charts"], "sokiu-muzika": ["dance", "edm", "eurodance", "club", "party"],
+    "elektronine-muzika": ["electro", "electronic", "electronica", "synth"], "house": ["house"], "techno": ["techno"], "trance": ["trance"],
+    "drum-and-bass": ["drum and bass", "drum & bass", "drum&bass", "drum n bass", "drumandbass", "dnb", "d&b", "jungle"],
+    "dubstep": ["dubstep", "bass"], "hiphop": ["hip hop", "hip-hop", "hiphop", "rap", "trap"], "rnb": ["rnb", "r&b", "r'n'b", "soul", "motown"],
+    "funk": ["funk"], "disco": ["disco"], "afrobeat": ["afro"], "regis": ["reggae", "ska", "dub", "jamaica", "rasta", "roots"],
+    "reggaeton": ["reggaeton", "reggaetón", "urbano", "perreo", "dembow"], "lotynu": ["latin", "latino", "salsa", "bachata", "cumbia", "merengue", "tropical"],
+    "kpop": ["k-pop", "kpop", "k pop", "bts", "korea"], "80-uju-hitai": ["80", "eighties"], "90-uju-hitai": ["90", "nineties"],
+    "2000-uju-hitai": ["2000", "00s", "00er"], "senieji-hitai": ["oldies", "60", "70", "gold", "golden", "classic hits"],
+    "rokas": ["rock"], "alternatyvi-muzika": ["indie", "alternative", "alternativ"], "punk": ["punk"], "metalas": ["metal"], "bliuzas": ["blues"],
+    "country": ["country", "americana", "bluegrass", "nashville", "outlaw"], "folk": ["folk", "acoustic", "celtic"],
+    "chill": ["chill", "lounge", "downtempo", "relax"], "lofi": ["lofi", "lo-fi", "lo fi", "chillhop"], "ambient": ["ambient", "drone", "space", "sleep", "meditation"],
+    "dziazas": ["jazz"], "klasika": ["classic", "klassik", "classical", "opera", "baroque", "symph", "piano", "mozart", "bach", "klasyka"],
+    "soundtrack": ["movie", "film", "soundtrack", "cinema", "score", "kino"], "kaledine-muzika": ["christmas", "xmas", "weihnacht", "noel", "navidad", "santa", "holiday"],
+}
 FAR = {"IR", "DZ", "EG", "MA", "TN", "SA", "IQ", "SY", "JO", "LB", "PK", "IN", "CN", "TW", "HK", "MY", "ID", "TH", "ET", "TR", "KZ", "KG", "UZ", "BD", "VN", "PH", "AF", "AZ"}
 FAR_OK = {"kpop", "afrobeat"}
 NAMEREQ = {
@@ -143,7 +158,15 @@ def relevant(s, slug, tags):
     name = (s.get("name") or "").lower()
     if not hit:
         return False
-    if hit[0] > 1 and not any(t in name for t in tags):
+    kws = NAMEKW.get(slug, []) + list(tags)
+    named = any(re.search(r"(?<![a-z0-9])" + re.escape(k), name) for k in kws)
+    if slug == "klasika" and "rock" in name:
+        return False
+    if named:
+        s["_tier"] = 0
+    elif hit[0] == 0 and len(st) <= 5:
+        s["_tier"] = 1
+    else:
         return False
     cc = (s.get("countrycode") or "").upper()
     if cc in FAR and slug not in FAR_OK:
@@ -314,7 +337,7 @@ def main():
                 if 0 < br < 64:
                     continue
                 cand[u] = s
-        ranked = sorted(cand.values(), key=lambda s: (int(s.get("clickcount") or 0) * 3 + int(s.get("votes") or 0)), reverse=True)
+        ranked = sorted(cand.values(), key=lambda s: (-s.get("_tier", 1), int(s.get("clickcount") or 0) * 3 + int(s.get("votes") or 0)), reverse=True)
         pool, names = [], set()
         for s in ranked[:CAND]:
             nm = clean(s.get("name"))
@@ -349,8 +372,9 @@ def main():
                 "br": int(s.get("bitrate") or 0),
                 "home": s.get("homepage") or "",
                 "logo": lg,
+                "tier": s.get("_tier", 1),
             })
-        picked.sort(key=lambda p: 0 if p["logo"] else 1)
+        picked.sort(key=lambda p: (p["tier"], 0 if p["logo"] else 1))
         for p in picked:
             if p["logo"]:
                 seen.add(p["logo"])
