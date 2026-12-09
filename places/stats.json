@@ -1,0 +1,253 @@
+{
+ "at": "2026-12-09 14:15",
+ "viso": 7498,
+ "su_nuotrauka": 2794,
+ "su_vikipedija": 3711,
+ "tipai": {
+  "pilys": {
+   "viso": 29,
+   "foto": 21,
+   "wiki": 27
+  },
+  "muziejai": {
+   "viso": 481,
+   "foto": 88,
+   "wiki": 102
+  },
+  "kopos-kalvos": {
+   "viso": 107,
+   "foto": 14,
+   "wiki": 29
+  },
+  "apzvalgos-bokstai": {
+   "viso": 386,
+   "foto": 23,
+   "wiki": 59
+  },
+  "parkai": {
+   "viso": 96,
+   "foto": 85,
+   "wiki": 88
+  },
+  "vienuolynai": {
+   "viso": 16,
+   "foto": 12,
+   "wiki": 15
+  },
+  "piliakalniai": {
+   "viso": 947,
+   "foto": 406,
+   "wiki": 888
+  },
+  "dvarai": {
+   "viso": 539,
+   "foto": 246,
+   "wiki": 330
+  },
+  "kitos": {
+   "viso": 590,
+   "foto": 10,
+   "wiki": 107
+  },
+  "baznycios": {
+   "viso": 1451,
+   "foto": 1406,
+   "wiki": 1443
+  },
+  "medziai": {
+   "viso": 494,
+   "foto": 339,
+   "wiki": 367
+  },
+  "paminklai": {
+   "viso": 197,
+   "foto": 130,
+   "wiki": 178
+  },
+  "akmenys": {
+   "viso": 260,
+   "foto": 2,
+   "wiki": 74
+  },
+  "pazintiniai-takai": {
+   "viso": 278,
+   "foto": 9,
+   "wiki": 3
+  },
+  "kriokliai": {
+   "viso": 2,
+   "foto": 1,
+   "wiki": 0
+  },
+  "papludimiai": {
+   "viso": 91,
+   "foto": 2,
+   "wiki": 0
+  },
+  "stovyklavietes": {
+   "viso": 301,
+   "foto": 0,
+   "wiki": 1
+  },
+  "pramogos": {
+   "viso": 42,
+   "foto": 0,
+   "wiki": 0
+  },
+  "poilsiavietes": {
+   "viso": 1191,
+   "foto": 0,
+   "wiki": 0
+  }
+ },
+ "savivaldybes": {
+  "visaginas": 14,
+  "ignalinos-rajonas": 164,
+  "zarasu-rajonas": 195,
+  "vilkaviskio-rajonas": 117,
+  "sakiu-rajonas": 133,
+  "utenos-rajonas": 163,
+  "svencioniu-rajonas": 235,
+  "siauliai": 48,
+  "panevezys": 24,
+  "elektrenai": 86,
+  "vilnius": 404,
+  "marijampole": 78,
+  "kazlu-ruda": 77,
+  "kalvarija": 32,
+  "kauno-rajonas": 197,
+  "vilniaus-rajonas": 247,
+  "pagegiai": 55,
+  "moletu-rajonas": 168,
+  "anyksciu-rajonas": 226,
+  "klaipeda": 82,
+  "salcininku-rajonas": 116,
+  "sirvintu-rajonas": 100,
+  "traku-rajonas": 162,
+  "palanga": 62,
+  "kretingos-rajonas": 194,
+  "ukmerges-rajonas": 150,
+  "panevezio-rajonas": 172,
+  "kaunas": 209,
+  "druskininkai": 70,
+  "varenos-rajonas": 202,
+  "neringa": 113,
+  "lazdiju-rajonas": 170,
+  "alytaus-rajonas": 111,
+  "alytus": 26,
+  "rokiskio-rajonas": 136,
+  "birzu-rajonas": 118,
+  "kupiskio-rajonas": 84,
+  "rietavas": 33,
+  "pasvalio-rajonas": 84,
+  "silutes-rajonas": 141,
+  "skuodo-rajonas": 102,
+  "klaipedos-rajonas": 112,
+  "mazeikiu-rajonas": 113,
+  "pakruojo-rajonas": 79,
+  "joniskio-rajonas": 111,
+  "siauliu-rajonas": 151,
+  "akmenes-rajonas": 65,
+  "radviliskio-rajonas": 107,
+  "kelmes-rajonas": 179,
+  "prienu-rajonas": 104,
+  "plunges-rajonas": 137,
+  "telsiu-rajonas": 111,
+  "jonavos-rajonas": 113,
+  "raseiniu-rajonas": 135,
+  "taurages-rajonas": 110,
+  "kaisiadoriu-rajonas": 158,
+  "silales-rajonas": 133,
+  "kedainiu-rajonas": 108,
+  "jurbarko-rajonas": 136,
+  "birstonas": 36
+ },
+ "marsrutai": 96,
+ "pries": {
+  "viso": null,
+  "at": null
+ },
+ "trukme_min": 107.4,
+ "log": [
+  "ribu apskritis 10",
+  "overpass https://overpass-api.de/api/interpreter 502",
+  "overpass https://overpass-api.de/api/interpreter 502",
+  "overpass https://maps.mail.ru/osm/tools/overpass/api/interpreter 504",
+  "overpass klaida https://overpass.private.coffee/api/interpreter Expecting value: line 1 column 1 (char 0)",
+  "overpass klaida https://overpass.kumi.systems/api/interpreter Expecting value: line 1 column 1 (char 0)",
+  "overpass https://overpass-api.de/api/interpreter 502",
+  "apskritys 10",
+  "wikidata pilys Q23413 26",
+  "wikidata piliakalniai Q744099 900",
+  "wikidata vienuolynai Q44613 16",
+  "wikidata dvarai Q879050 286",
+  "wikidata baznycios Q16970 1451",
+  "wikidata muziejai Q33506 108",
+  "wikidata muziejai Q756102 0",
+  "wikidata apzvalgos-bokstai Q1440300 15",
+  "wikidata kopos-kalvos Q25391 9",
+  "wikidata kopos-kalvos Q54050 22",
+  "wikidata kriokliai Q34038 0",
+  "wikidata medziai Q10884 371",
+  "wikidata parkai Q22698 94",
+  "wikidata parkai Q167346 0",
+  "wikidata pramogos Q43501 0",
+  "wikidata pazintiniai-takai Q2143825 6",
+  "wikidata paminklai Q4989906 197",
+  "wikidata papludimiai Q40080 3",
+  "wikidata kitos Q570116 17",
+  "wikidata viso 3521",
+  "overpass klaida https://overpass-api.de/api/interpreter HTTPSConnectionPool(host='overpass-api.de', port=443): Read timed out. (read timeout=400)",
+  "overpass klaida https://maps.mail.ru/osm/tools/overpass/api/interpreter HTTPSConnectionPool(host='maps.mail.ru', port=443): Read timed out. (read timeout=400)",
+  "overpass klaida https://overpass.private.coffee/api/interpreter Expecting value: line 1 column 1 (char 0)",
+  "overpass klaida https://overpass.kumi.systems/api/interpreter Expecting value: line 1 column 1 (char 0)",
+  "overpass klaida https://overpass-api.de/api/interpreter HTTPSConnectionPool(host='overpass-api.de', port=443): Read timed out. (read timeout=400)",
+  "overpass https://maps.mail.ru/osm/tools/overpass/api/interpreter 504",
+  "overpass klaida https://overpass.private.coffee/api/interpreter Expecting value: line 1 column 1 (char 0)",
+  "overpass klaida https://overpass.kumi.systems/api/interpreter Expecting value: line 1 column 1 (char 0)",
+  "overpass klaida https://overpass-api.de/api/interpreter HTTPSConnectionPool(host='overpass-api.de', port=443): Read timed out. (read timeout=400)",
+  "osm objektai 5361",
+  "overpass https://overpass-api.de/api/interpreter 502",
+  "overpass https://maps.mail.ru/osm/tools/overpass/api/interpreter 504",
+  "overpass klaida https://overpass.private.coffee/api/interpreter Expecting value: line 1 column 1 (char 0)",
+  "overpass klaida https://overpass.kumi.systems/api/interpreter Expecting value: line 1 column 1 (char 0)",
+  "overpass https://overpass-api.de/api/interpreter 502",
+  "takai 282",
+  "sujungta su esamais 1650 is viso 7514",
+  "Lietuvoje 7498 atmesta uz ribu 16",
+  "overpass https://overpass-api.de/api/interpreter 502",
+  "overpass https://maps.mail.ru/osm/tools/overpass/api/interpreter 504",
+  "overpass klaida https://overpass.private.coffee/api/interpreter Expecting value: line 1 column 1 (char 0)",
+  "overpass klaida https://overpass.kumi.systems/api/interpreter Expecting value: line 1 column 1 (char 0)",
+  "overpass https://overpass-api.de/api/interpreter 502",
+  "overpass https://overpass-api.de/api/interpreter 502",
+  "overpass https://maps.mail.ru/osm/tools/overpass/api/interpreter 504",
+  "overpass klaida https://overpass.private.coffee/api/interpreter Expecting value: line 1 column 1 (char 0)",
+  "overpass klaida https://overpass.kumi.systems/api/interpreter Expecting value: line 1 column 1 (char 0)",
+  "overpass https://overpass-api.de/api/interpreter 502",
+  "overpass https://maps.mail.ru/osm/tools/overpass/api/interpreter 504",
+  "overpass klaida https://overpass.private.coffee/api/interpreter Expecting value: line 1 column 1 (char 0)",
+  "overpass klaida https://overpass.kumi.systems/api/interpreter Expecting value: line 1 column 1 (char 0)",
+  "patogumai parking 13111",
+  "patogumai toilets 990",
+  "patogumai water 347",
+  "overpass https://overpass-api.de/api/interpreter 502",
+  "overpass https://maps.mail.ru/osm/tools/overpass/api/interpreter 504",
+  "patogumai camp 331",
+  "patogumai picnic 1402",
+  "overpass https://overpass-api.de/api/interpreter 502",
+  "overpass https://maps.mail.ru/osm/tools/overpass/api/interpreter 504",
+  "overpass klaida https://overpass.private.coffee/api/interpreter Expecting value: line 1 column 1 (char 0)",
+  "overpass klaida https://overpass.kumi.systems/api/interpreter Expecting value: line 1 column 1 (char 0)",
+  "overpass https://overpass-api.de/api/interpreter 502",
+  "overpass https://maps.mail.ru/osm/tools/overpass/api/interpreter 504",
+  "overpass klaida https://overpass.private.coffee/api/interpreter Expecting value: line 1 column 1 (char 0)",
+  "overpass klaida https://overpass.kumi.systems/api/interpreter Expecting value: line 1 column 1 (char 0)",
+  "patogumai playground 2246",
+  "commons uzklausu 2799",
+  "commons kategoriju 223",
+  "commons uzklausu 177",
+  "vikipedijos uzklausu 3774",
+  "marsrutai 96"
+ ]
+}
