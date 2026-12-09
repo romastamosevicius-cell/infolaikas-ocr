@@ -10,7 +10,7 @@ CACHE = os.path.join(D, 'cache')
 os.makedirs(CACHE, exist_ok=True)
 UA = {'User-Agent': 'infolaikas-places/1.0 (https://infolaikas.lt)'}
 WD = 'https://query.wikidata.org/sparql'
-OP = ['https://overpass-api.de/api/interpreter', 'https://overpass.kumi.systems/api/interpreter', 'https://overpass.private.coffee/api/interpreter']
+OP = ['https://overpass-api.de/api/interpreter', 'https://maps.mail.ru/osm/tools/overpass/api/interpreter', 'https://overpass.private.coffee/api/interpreter', 'https://overpass.kumi.systems/api/interpreter']
 NOW = int(time.time())
 LOG = []
 
@@ -46,7 +46,7 @@ def wd(q, tries=5):
     raise SystemExit('Wikidata nepasiekiama')
 
 
-def op(q, tries=3):
+def op(q, tries=6):
     for i in range(tries):
         for u in OP:
             try:
@@ -57,7 +57,7 @@ def op(q, tries=3):
             except Exception as e:
                 log('overpass klaida', u, e)
             time.sleep(10)
-        time.sleep(30)
+        time.sleep(60 * (i + 1))
     raise SystemExit('Overpass nepasiekiamas')
 
 
@@ -292,7 +292,11 @@ def trails():
 
 
 def boundaries(level):
-    els = op('[out:json][timeout:600];area["ISO3166-1"="LT"][admin_level=2]->.a;rel["boundary"="administrative"]["admin_level"="%d"](area.a);out tags geom;' % level)
+    ids = [e['id'] for e in op('[out:json][timeout:300];area["ISO3166-1"="LT"][admin_level=2]->.a;rel["boundary"="administrative"]["admin_level"="%d"](area.a);out ids;' % level)]
+    els = []
+    for i in range(0, len(ids), 8):
+        els += op('[out:json][timeout:300];rel(id:%s);out tags geom;' % ','.join(str(x) for x in ids[i:i + 8]))
+        time.sleep(3)
     out = []
     for e in els:
         outer, inner = [], []
