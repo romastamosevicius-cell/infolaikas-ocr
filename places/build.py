@@ -142,6 +142,7 @@ ORDER = [t['slug'] for t in TYPES['types']]
 RANK = {s: i for i, s in enumerate(ORDER)}
 TW = {t['slug']: t.get('w', 5) for t in TYPES['types']}
 MUNIS = TYPES['munis']
+RESERVED = set(ORDER) | {'marsrutai', 'zemelapis', 'salia-manes', 'paieska'}
 
 
 def better_type(a, b):
@@ -661,6 +662,35 @@ def main():
         o['slug'] = slugify(o['n']) or o['id'].lower()
 
     ents.sort(key=lambda o: (-o['score'], o['n']))
+    prev_path = {}
+    try:
+        pj = json.load(open(os.path.join(D, 'data', 'idx.json'), encoding='utf-8'))
+        for r in pj['rows']:
+            if r[1]:
+                prev_path[r[0]] = r[1]
+    except Exception:
+        pass
+    used = set(prev_path.values())
+    for o in ents:
+        o['p'] = 1 if (o['t'] not in TYPES['no_page'] and (o.get('img') or o.get('wiki'))) else 0
+        if not o['p']:
+            continue
+        if o['id'] in prev_path:
+            o['path'] = prev_path[o['id']]
+            continue
+        base = o['slug'] or 'vieta'
+        if base in RESERVED:
+            base += '-' + o['t']
+        cand = [base]
+        if o.get('near'):
+            cand.append(base + '-' + slugify(o['near'][0]))
+        cand += [base + '-' + str(i) for i in range(2, 50)]
+        for c in cand:
+            pth = o['m'] + '/' + c
+            if pth not in used:
+                used.add(pth)
+                o['path'] = pth
+                break
     munis = [{k: v for k, v in m.items() if k != 'geom'} for m in mlist]
     for m in munis:
         c = mlist[[x['slug'] for x in mlist].index(m['slug'])]['geom'].representative_point()
@@ -682,8 +712,21 @@ def main():
     stats = {'at': time.strftime('%Y-%m-%d %H:%M'), 'viso': len(ents), 'su_nuotrauka': sum(1 for o in ents if o.get('img')), 'su_vikipedija': sum(1 for o in ents if o.get('wiki')),
              'tipai': by_t, 'savivaldybes': {m['slug']: m['n_all'] for m in munis}, 'marsrutai': len(rts), 'pries': {'viso': prev.get('viso'), 'at': prev.get('at')}, 'trukme_min': round((time.time() - t0) / 60, 1), 'log': LOG[-80:]}
 
-    w = lambda n, d: json.dump(d, open(os.path.join(D, n), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
-    w('places.json', {'v': 1, 'at': stats['at'], 'items': ents})
+    out_dir = os.path.join(D, 'data')
+    os.makedirs(os.path.join(out_dir, 'm'), exist_ok=True)
+    w = lambda n, d: json.dump(d, open(os.path.join(out_dir, n), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    idx = []
+    shards = {}
+    for o in ents:
+        pg = 1 if o.get('p') else 0
+        th = ''
+        if o.get('img'):
+            th = re.sub(r'/(\d+)px-', '/500px-', o['img']['u']) if '/thumb/' in o['img']['u'] else o['img']['u']
+        idx.append([o['id'], o.get('path', ''), o['n'], o['t'], o['m'], o['lat'], o['lon'], o['score'], pg, th, (o.get('near') or ['', 0])[0], (o.get('near') or ['', 0])[1], o.get('st', ''), o.get('c', '')])
+        shards.setdefault(o['m'], {})[o['id']] = o
+    w('idx.json', {'at': stats['at'], 'cols': ['id', 'path', 'n', 't', 'm', 'lat', 'lon', 'score', 'page', 'thumb', 'near', 'near_km', 'st', 'c'], 'rows': idx})
+    for m in munis:
+        w('m/' + m['slug'] + '.json', shards.get(m['slug'], {}))
     w('munis.json', {'munis': munis, 'counties': [{'slug': k, 'n': v} for k, v in sorted(counties.items())]})
     w('routes.json', {'routes': rts})
     json.dump(stats, open(os.path.join(D, 'stats.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
