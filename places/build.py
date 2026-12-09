@@ -370,6 +370,53 @@ def commons_meta(files):
     return cache
 
 
+GEO_BAD = re.compile(r'(\.svg$|\.pdf$|\.tif|map|žemėlap|zemelap|herb|coat_of_arms|coat of arms|flag|vėliav|logo|schema|plan\b|diagram|location|locator)', re.I)
+
+
+def geo_photos(ents):
+    cache = cache_load('geo')
+    todo = [o for o in ents if not o.get('img') and (o['id'] not in cache or NOW - cache[o['id']].get('at', 0) > 120 * 86400)]
+    log('geo paieska', len(todo))
+    for k, o in enumerate(todo):
+        j = api('https://commons.wikimedia.org/w/api.php', {'action': 'query', 'list': 'geosearch', 'gscoord': '%s|%s' % (o['lat'], o['lon']), 'gsradius': '150', 'gsnamespace': '6', 'gslimit': '12', 'format': 'json'})
+        res = []
+        for g in ((j or {}).get('query', {}).get('geosearch', []) if j else []):
+            t = g.get('title', '')
+            if not t.startswith('File:') or GEO_BAD.search(t):
+                continue
+            res.append([t[5:], round(g.get('dist', 999))])
+        cache[o['id']] = {'at': NOW, 'r': res}
+        if k % 200 == 199:
+            cache_save('geo', cache)
+            log('geo', k + 1, 'is', len(todo))
+        time.sleep(0.15)
+    cache_save('geo', cache)
+    return cache
+
+
+def geo_pick(o, cand):
+    words = [w for w in re.findall(r'[a-z0-9]+', fold(o['n'])) if len(w) >= 4 and w not in ('poilsiaviete', 'stovyklaviete', 'piliakalnis', 'baznycia', 'papludimys', 'kitos', 'vieta', 'apzvalgos', 'aikstele', 'takas', 'pazintinis', 'parkas', 'dvaras', 'akmuo', 'muziejus')]
+    near = (o.get('near') or [''])[0]
+    nw = [w for w in re.findall(r'[a-z0-9]+', fold(near)) if len(w) >= 4]
+    best = None
+    for f, d in cand:
+        ff = fold(f)
+        name_hit = any(w[:6] in ff for w in words)
+        near_hit = any(w[:6] in ff for w in nw)
+        if name_hit and d <= 150:
+            sc = 3
+        elif near_hit and d <= 60:
+            sc = 2
+        elif d <= 25:
+            sc = 1
+        else:
+            continue
+        key = (sc, -d)
+        if best is None or key > best[0]:
+            best = (key, f)
+    return best[1] if best else None
+
+
 def lic_ok(l):
     return bool(re.match(r'^\s*(cc[ -]?by|cc0|public domain|pd\b|pd-)', l or '', re.I))
 
@@ -649,10 +696,31 @@ def main():
     cmeta = cat_files(cats)
     meta = commons_meta(sorted({v['f'] for v in cmeta.values() if v.get('f')} | set(files)))
     wk = wiki_extracts(sorted({o['_wiki'] for o in ents if o.get('_wiki')}))
+    for o in ents:
+        f = o.get('_file')
+        c = o.get('_cat')
+        has = (f and lic_ok(meta.get(f, {}).get('lic'))) or (c and cmeta.get(c, {}).get('f') and lic_ok(meta.get(cmeta[c]['f'], {}).get('lic')))
+        if has:
+            o['_has'] = 1
+    geo = geo_photos([o for o in ents if not o.get('_has')])
+    gpick = {}
+    for o in ents:
+        if o.get('_has'):
+            continue
+        g = geo.get(o['id'], {}).get('r') or []
+        f = geo_pick(o, g) if g else None
+        if f:
+            gpick[o['id']] = f
+    if gpick:
+        meta = commons_meta(sorted(set(gpick.values()) | set(meta.keys()) & set(files)))
+    log('geo nuotraukos', len(gpick))
 
     for o in ents:
+        o.pop('_has', None)
         f = o.pop('_file', None)
         c = o.pop('_cat', None)
+        if not f and o['id'] in gpick:
+            f = gpick[o['id']]
         cand = [f] if f else []
         if c and cmeta.get(c, {}).get('f'):
             cand.append(cmeta[c]['f'])
@@ -713,7 +781,9 @@ def main():
         b['viso'] += 1
         b['foto'] += 1 if o.get('img') else 0
         b['wiki'] += 1 if o.get('wiki') else 0
-    stats = {'at': time.strftime('%Y-%m-%d %H:%M'), 'viso': len(ents), 'su_nuotrauka': sum(1 for o in ents if o.get('img')), 'su_vikipedija': sum(1 for o in ents if o.get('wiki')),
+    import hashlib
+    hsh = hashlib.md5(json.dumps([[o['id'], o.get('path', ''), o['n'], o['t'], o['m'], o.get('img', {}).get('f', ''), bool(o.get('wiki')), o.get('p')] for o in ents], ensure_ascii=False).encode('utf-8')).hexdigest()
+    stats = {'at': prev.get('at') if prev.get('hash') == hsh and prev.get('at') else time.strftime('%Y-%m-%d %H:%M'), 'hash': hsh, 'viso': len(ents), 'su_nuotrauka': sum(1 for o in ents if o.get('img')), 'su_vikipedija': sum(1 for o in ents if o.get('wiki')),
              'tipai': by_t, 'savivaldybes': {m['slug']: m['n_all'] for m in munis}, 'marsrutai': len(rts), 'pries': {'viso': prev.get('viso'), 'at': prev.get('at')}, 'trukme_min': round((time.time() - t0) / 60, 1), 'log': LOG[-80:]}
 
     out_dir = os.path.join(D, 'data')

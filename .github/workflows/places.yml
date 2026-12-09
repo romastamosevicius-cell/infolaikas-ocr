@@ -6,7 +6,7 @@ on:
       - places/build.py
       - places/types.json
   schedule:
-    - cron: "23 2 * * 1"
+    - cron: "23 2 3 * *"
   workflow_dispatch:
 
 permissions:
@@ -19,7 +19,7 @@ concurrency:
 jobs:
   places:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 240
     steps:
       - uses: actions/checkout@v4
       - name: Idiegti
