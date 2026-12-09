@@ -261,7 +261,7 @@ def osm_items():
 
 
 def trails():
-    els = op('[out:json][timeout:600];area["ISO3166-1"="LT"][admin_level=2]->.a;rel["route"="hiking"]["name"](area.a);out tags geom;')
+    els = op('[out:json][timeout:600];area["ISO3166-1"="LT"][admin_level=2]->.a;rel["route"="hiking"]["name"](area.a);out body geom;')
     out = []
     for e in els:
         lines = []
@@ -296,7 +296,7 @@ def boundaries(suffix):
     log('ribu', suffix, len(ids))
     els = []
     for i in range(0, len(ids), 4):
-        els += op('[out:json][timeout:300];rel(id:%s);out tags geom;' % ','.join(str(x) for x in ids[i:i + 4]))
+        els += op('[out:json][timeout:300];rel(id:%s);out body geom;' % ','.join(str(x) for x in ids[i:i + 4]))
         time.sleep(2)
     out = []
     for e in els:
@@ -309,6 +309,7 @@ def boundaries(suffix):
             (inner if m.get('role') == 'inner' else outer).append(ln)
         po = unary_union(list(polygonize(unary_union(outer)))) if outer else None
         if po is None or po.is_empty:
+            log('tuscia riba', e.get('tags', {}).get('name', ''), len(e.get('members', [])))
             continue
         if inner:
             pi = unary_union(list(polygonize(unary_union(inner))))
