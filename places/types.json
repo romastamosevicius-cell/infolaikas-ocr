@@ -1,0 +1,679 @@
+{
+ "types": [
+  {
+   "slug": "pilys",
+   "w": 15,
+   "wd": [
+    "Q23413"
+   ],
+   "osm": [
+    {
+     "historic": "castle"
+    }
+   ]
+  },
+  {
+   "slug": "piliakalniai",
+   "w": 9,
+   "wd": [
+    "Q744099"
+   ],
+   "osm": [
+    {
+     "historic": "archaeological_site",
+     "archaeological_site": "fortification"
+    },
+    {
+     "historic": "archaeological_site",
+     "site_type": "fortification"
+    },
+    {
+     "historic": "archaeological_site",
+     "name~": "piliakaln"
+    }
+   ]
+  },
+  {
+   "slug": "vienuolynai",
+   "w": 10,
+   "wd": [
+    "Q44613"
+   ],
+   "osm": []
+  },
+  {
+   "slug": "dvarai",
+   "w": 10,
+   "wd": [
+    "Q879050"
+   ],
+   "osm": [
+    {
+     "historic": "manor"
+    }
+   ]
+  },
+  {
+   "slug": "baznycios",
+   "w": 6,
+   "wd": [
+    "Q16970"
+   ],
+   "osm": []
+  },
+  {
+   "slug": "muziejai",
+   "w": 10,
+   "wd": [
+    "Q33506",
+    "Q756102"
+   ],
+   "osm": [
+    {
+     "tourism": "museum"
+    }
+   ]
+  },
+  {
+   "slug": "apzvalgos-bokstai",
+   "w": 12,
+   "wd": [
+    "Q1440300"
+   ],
+   "osm": [
+    {
+     "man_made": "tower",
+     "tower:type": "observation"
+    },
+    {
+     "tourism": "viewpoint"
+    }
+   ]
+  },
+  {
+   "slug": "kopos-kalvos",
+   "w": 12,
+   "wd": [
+    "Q25391",
+    "Q54050"
+   ],
+   "osm": [
+    {
+     "natural": "dune"
+    },
+    {
+     "natural": "peak"
+    }
+   ]
+  },
+  {
+   "slug": "kriokliai",
+   "w": 10,
+   "wd": [
+    "Q34038"
+   ],
+   "osm": [
+    {
+     "waterway": "waterfall"
+    }
+   ]
+  },
+  {
+   "slug": "medziai",
+   "w": 6,
+   "wd": [
+    "Q10884"
+   ],
+   "osm": [
+    {
+     "natural": "tree",
+     "denotation": "natural_monument"
+    },
+    {
+     "natural": "tree",
+     "name~": "azuol|pusis|egle|liepa|uosis|kadag|bukas|guoba"
+    }
+   ]
+  },
+  {
+   "slug": "akmenys",
+   "w": 6,
+   "wd": [],
+   "osm": [
+    {
+     "natural": "stone"
+    }
+   ]
+  },
+  {
+   "slug": "parkai",
+   "w": 8,
+   "wd": [
+    "Q22698",
+    "Q167346"
+   ],
+   "osm": [
+    {
+     "leisure": "garden",
+     "garden:type": "botanical"
+    }
+   ]
+  },
+  {
+   "slug": "pramogos",
+   "w": 10,
+   "wd": [
+    "Q43501"
+   ],
+   "osm": [
+    {
+     "tourism": "zoo"
+    },
+    {
+     "tourism": "theme_park"
+    }
+   ]
+  },
+  {
+   "slug": "pazintiniai-takai",
+   "w": 10,
+   "wd": [
+    "Q2143825"
+   ],
+   "osm": []
+  },
+  {
+   "slug": "paminklai",
+   "w": 3,
+   "wd": [
+    "Q4989906"
+   ],
+   "osm": []
+  },
+  {
+   "slug": "papludimiai",
+   "w": 4,
+   "wd": [
+    "Q40080"
+   ],
+   "osm": [
+    {
+     "natural": "beach"
+    }
+   ]
+  },
+  {
+   "slug": "stovyklavietes",
+   "w": 3,
+   "wd": [],
+   "osm": [
+    {
+     "tourism": "camp_site"
+    }
+   ]
+  },
+  {
+   "slug": "poilsiavietes",
+   "w": 2,
+   "wd": [],
+   "osm": [
+    {
+     "tourism": "picnic_site"
+    }
+   ]
+  },
+  {
+   "slug": "kitos",
+   "w": 6,
+   "wd": [
+    "Q570116"
+   ],
+   "osm": [
+    {
+     "tourism": "attraction"
+    }
+   ]
+  }
+ ],
+ "no_page": [
+  "papludimiai",
+  "stovyklavietes",
+  "poilsiavietes"
+ ],
+ "themes": [
+  "piliakalniai",
+  "dvarai",
+  "apzvalgos-bokstai",
+  "baznycios"
+ ],
+ "amenities": {
+  "parking": "nwr[\"amenity\"=\"parking\"](area.a);",
+  "toilets": "nwr[\"amenity\"=\"toilets\"](area.a);",
+  "water": "nwr[\"amenity\"=\"drinking_water\"](area.a);",
+  "camp": "nwr[\"tourism\"=\"camp_site\"](area.a);",
+  "picnic": "nwr[\"tourism\"=\"picnic_site\"](area.a);",
+  "playground": "nwr[\"leisure\"=\"playground\"](area.a);"
+ },
+ "munis": [
+  {
+   "k": "m",
+   "gen": "Vilniaus",
+   "n": "Vilnius",
+   "loc": "Vilniuje",
+   "slug": "vilnius"
+  },
+  {
+   "k": "m",
+   "gen": "Kauno",
+   "n": "Kaunas",
+   "loc": "Kaune",
+   "slug": "kaunas"
+  },
+  {
+   "k": "m",
+   "gen": "Klaipėdos",
+   "n": "Klaipėda",
+   "loc": "Klaipėdoje",
+   "slug": "klaipeda"
+  },
+  {
+   "k": "m",
+   "gen": "Šiaulių",
+   "n": "Šiauliai",
+   "loc": "Šiauliuose",
+   "slug": "siauliai"
+  },
+  {
+   "k": "m",
+   "gen": "Panevėžio",
+   "n": "Panevėžys",
+   "loc": "Panevėžyje",
+   "slug": "panevezys"
+  },
+  {
+   "k": "m",
+   "gen": "Alytaus",
+   "n": "Alytus",
+   "loc": "Alytuje",
+   "slug": "alytus"
+  },
+  {
+   "k": "m",
+   "gen": "Palangos",
+   "n": "Palanga",
+   "loc": "Palangoje",
+   "slug": "palanga"
+  },
+  {
+   "k": "s",
+   "gen": "Birštono",
+   "n": "Birštonas",
+   "loc": "Birštone",
+   "slug": "birstonas"
+  },
+  {
+   "k": "s",
+   "gen": "Druskininkų",
+   "n": "Druskininkai",
+   "loc": "Druskininkuose",
+   "slug": "druskininkai"
+  },
+  {
+   "k": "s",
+   "gen": "Neringos",
+   "n": "Neringa",
+   "loc": "Neringoje",
+   "slug": "neringa"
+  },
+  {
+   "k": "s",
+   "gen": "Visagino",
+   "n": "Visaginas",
+   "loc": "Visagine",
+   "slug": "visaginas"
+  },
+  {
+   "k": "s",
+   "gen": "Elektrėnų",
+   "n": "Elektrėnai",
+   "loc": "Elektrėnuose",
+   "slug": "elektrenai"
+  },
+  {
+   "k": "s",
+   "gen": "Kalvarijos",
+   "n": "Kalvarija",
+   "loc": "Kalvarijoje",
+   "slug": "kalvarija"
+  },
+  {
+   "k": "s",
+   "gen": "Kazlų Rūdos",
+   "n": "Kazlų Rūda",
+   "loc": "Kazlų Rūdoje",
+   "slug": "kazlu-ruda"
+  },
+  {
+   "k": "s",
+   "gen": "Marijampolės",
+   "n": "Marijampolė",
+   "loc": "Marijampolėje",
+   "slug": "marijampole"
+  },
+  {
+   "k": "s",
+   "gen": "Pagėgių",
+   "n": "Pagėgiai",
+   "loc": "Pagėgiuose",
+   "slug": "pagegiai"
+  },
+  {
+   "k": "s",
+   "gen": "Rietavo",
+   "n": "Rietavas",
+   "loc": "Rietave",
+   "slug": "rietavas"
+  },
+  {
+   "k": "r",
+   "gen": "Akmenės",
+   "n": "Akmenės rajonas",
+   "loc": "Akmenės rajone",
+   "slug": "akmenes-rajonas"
+  },
+  {
+   "k": "r",
+   "gen": "Alytaus",
+   "n": "Alytaus rajonas",
+   "loc": "Alytaus rajone",
+   "slug": "alytaus-rajonas"
+  },
+  {
+   "k": "r",
+   "gen": "Anykščių",
+   "n": "Anykščių rajonas",
+   "loc": "Anykščių rajone",
+   "slug": "anyksciu-rajonas"
+  },
+  {
+   "k": "r",
+   "gen": "Biržų",
+   "n": "Biržų rajonas",
+   "loc": "Biržų rajone",
+   "slug": "birzu-rajonas"
+  },
+  {
+   "k": "r",
+   "gen": "Ignalinos",
+   "n": "Ignalinos rajonas",
+   "loc": "Ignalinos rajone",
+   "slug": "ignalinos-rajonas"
+  },
+  {
+   "k": "r",
+   "gen": "Jonavos",
+   "n": "Jonavos rajonas",
+   "loc": "Jonavos rajone",
+   "slug": "jonavos-rajonas"
+  },
+  {
+   "k": "r",
+   "gen": "Joniškio",
+   "n": "Joniškio rajonas",
+   "loc": "Joniškio rajone",
+   "slug": "joniskio-rajonas"
+  },
+  {
+   "k": "r",
+   "gen": "Jurbarko",
+   "n": "Jurbarko rajonas",
+   "loc": "Jurbarko rajone",
+   "slug": "jurbarko-rajonas"
+  },
+  {
+   "k": "r",
+   "gen": "Kaišiadorių",
+   "n": "Kaišiadorių rajonas",
+   "loc": "Kaišiadorių rajone",
+   "slug": "kaisiadoriu-rajonas"
+  },
+  {
+   "k": "r",
+   "gen": "Kauno",
+   "n": "Kauno rajonas",
+   "loc": "Kauno rajone",
+   "slug": "kauno-rajonas"
+  },
+  {
+   "k": "r",
+   "gen": "Kelmės",
+   "n": "Kelmės rajonas",
+   "loc": "Kelmės rajone",
+   "slug": "kelmes-rajonas"
+  },
+  {
+   "k": "r",
+   "gen": "Kėdainių",
+   "n": "Kėdainių rajonas",
+   "loc": "Kėdainių rajone",
+   "slug": "kedainiu-rajonas"
+  },
+  {
+   "k": "r",
+   "gen": "Klaipėdos",
+   "n": "Klaipėdos rajonas",
+   "loc": "Klaipėdos rajone",
+   "slug": "klaipedos-rajonas"
+  },
+  {
+   "k": "r",
+   "gen": "Kretingos",
+   "n": "Kretingos rajonas",
+   "loc": "Kretingos rajone",
+   "slug": "kretingos-rajonas"
+  },
+  {
+   "k": "r",
+   "gen": "Kupiškio",
+   "n": "Kupiškio rajonas",
+   "loc": "Kupiškio rajone",
+   "slug": "kupiskio-rajonas"
+  },
+  {
+   "k": "r",
+   "gen": "Lazdijų",
+   "n": "Lazdijų rajonas",
+   "loc": "Lazdijų rajone",
+   "slug": "lazdiju-rajonas"
+  },
+  {
+   "k": "r",
+   "gen": "Mažeikių",
+   "n": "Mažeikių rajonas",
+   "loc": "Mažeikių rajone",
+   "slug": "mazeikiu-rajonas"
+  },
+  {
+   "k": "r",
+   "gen": "Molėtų",
+   "n": "Molėtų rajonas",
+   "loc": "Molėtų rajone",
+   "slug": "moletu-rajonas"
+  },
+  {
+   "k": "r",
+   "gen": "Pakruojo",
+   "n": "Pakruojo rajonas",
+   "loc": "Pakruojo rajone",
+   "slug": "pakruojo-rajonas"
+  },
+  {
+   "k": "r",
+   "gen": "Panevėžio",
+   "n": "Panevėžio rajonas",
+   "loc": "Panevėžio rajone",
+   "slug": "panevezio-rajonas"
+  },
+  {
+   "k": "r",
+   "gen": "Pasvalio",
+   "n": "Pasvalio rajonas",
+   "loc": "Pasvalio rajone",
+   "slug": "pasvalio-rajonas"
+  },
+  {
+   "k": "r",
+   "gen": "Plungės",
+   "n": "Plungės rajonas",
+   "loc": "Plungės rajone",
+   "slug": "plunges-rajonas"
+  },
+  {
+   "k": "r",
+   "gen": "Prienų",
+   "n": "Prienų rajonas",
+   "loc": "Prienų rajone",
+   "slug": "prienu-rajonas"
+  },
+  {
+   "k": "r",
+   "gen": "Radviliškio",
+   "n": "Radviliškio rajonas",
+   "loc": "Radviliškio rajone",
+   "slug": "radviliskio-rajonas"
+  },
+  {
+   "k": "r",
+   "gen": "Raseinių",
+   "n": "Raseinių rajonas",
+   "loc": "Raseinių rajone",
+   "slug": "raseiniu-rajonas"
+  },
+  {
+   "k": "r",
+   "gen": "Rokiškio",
+   "n": "Rokiškio rajonas",
+   "loc": "Rokiškio rajone",
+   "slug": "rokiskio-rajonas"
+  },
+  {
+   "k": "r",
+   "gen": "Skuodo",
+   "n": "Skuodo rajonas",
+   "loc": "Skuodo rajone",
+   "slug": "skuodo-rajonas"
+  },
+  {
+   "k": "r",
+   "gen": "Šakių",
+   "n": "Šakių rajonas",
+   "loc": "Šakių rajone",
+   "slug": "sakiu-rajonas"
+  },
+  {
+   "k": "r",
+   "gen": "Šalčininkų",
+   "n": "Šalčininkų rajonas",
+   "loc": "Šalčininkų rajone",
+   "slug": "salcininku-rajonas"
+  },
+  {
+   "k": "r",
+   "gen": "Šiaulių",
+   "n": "Šiaulių rajonas",
+   "loc": "Šiaulių rajone",
+   "slug": "siauliu-rajonas"
+  },
+  {
+   "k": "r",
+   "gen": "Šilalės",
+   "n": "Šilalės rajonas",
+   "loc": "Šilalės rajone",
+   "slug": "silales-rajonas"
+  },
+  {
+   "k": "r",
+   "gen": "Šilutės",
+   "n": "Šilutės rajonas",
+   "loc": "Šilutės rajone",
+   "slug": "silutes-rajonas"
+  },
+  {
+   "k": "r",
+   "gen": "Širvintų",
+   "n": "Širvintų rajonas",
+   "loc": "Širvintų rajone",
+   "slug": "sirvintu-rajonas"
+  },
+  {
+   "k": "r",
+   "gen": "Švenčionių",
+   "n": "Švenčionių rajonas",
+   "loc": "Švenčionių rajone",
+   "slug": "svencioniu-rajonas"
+  },
+  {
+   "k": "r",
+   "gen": "Tauragės",
+   "n": "Tauragės rajonas",
+   "loc": "Tauragės rajone",
+   "slug": "taurages-rajonas"
+  },
+  {
+   "k": "r",
+   "gen": "Telšių",
+   "n": "Telšių rajonas",
+   "loc": "Telšių rajone",
+   "slug": "telsiu-rajonas"
+  },
+  {
+   "k": "r",
+   "gen": "Trakų",
+   "n": "Trakų rajonas",
+   "loc": "Trakų rajone",
+   "slug": "traku-rajonas"
+  },
+  {
+   "k": "r",
+   "gen": "Ukmergės",
+   "n": "Ukmergės rajonas",
+   "loc": "Ukmergės rajone",
+   "slug": "ukmerges-rajonas"
+  },
+  {
+   "k": "r",
+   "gen": "Utenos",
+   "n": "Utenos rajonas",
+   "loc": "Utenos rajone",
+   "slug": "utenos-rajonas"
+  },
+  {
+   "k": "r",
+   "gen": "Varėnos",
+   "n": "Varėnos rajonas",
+   "loc": "Varėnos rajone",
+   "slug": "varenos-rajonas"
+  },
+  {
+   "k": "r",
+   "gen": "Vilkaviškio",
+   "n": "Vilkaviškio rajonas",
+   "loc": "Vilkaviškio rajone",
+   "slug": "vilkaviskio-rajonas"
+  },
+  {
+   "k": "r",
+   "gen": "Vilniaus",
+   "n": "Vilniaus rajonas",
+   "loc": "Vilniaus rajone",
+   "slug": "vilniaus-rajonas"
+  },
+  {
+   "k": "r",
+   "gen": "Zarasų",
+   "n": "Zarasų rajonas",
+   "loc": "Zarasų rajone",
+   "slug": "zarasu-rajonas"
+  }
+ ]
+}

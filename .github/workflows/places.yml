@@ -3,7 +3,10 @@ name: Lankytinos vietos
 on:
   push:
     paths:
-      - places/*.py
+      - places/build.py
+      - places/types.json
+  schedule:
+    - cron: "23 2 * * 1"
   workflow_dispatch:
 
 permissions:
@@ -16,19 +19,19 @@ concurrency:
 jobs:
   places:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
       - name: Idiegti
-        run: pip install -q requests
-      - name: Zondas
-        run: python3 -u places/probe.py
+        run: pip install -q requests shapely
+      - name: Surinkti
+        run: python3 -u places/build.py
       - name: Issaugoti
         run: |
           git config user.name "infolaikas-places"
           git config user.email "places@users.noreply.github.com"
           git add -A places
           git diff --cached --quiet && exit 0
-          git commit -q -m "Lankytinos vietos: zondas"
+          git commit -q -m "Lankytinos vietos: duomenys"
           git pull -q --rebase origin main
           git push -q
