@@ -728,9 +728,9 @@ def main():
         th = ''
         if o.get('img'):
             th = re.sub(r'/(\d+)px-', '/500px-', o['img']['u']) if '/thumb/' in o['img']['u'] else o['img']['u']
-        idx.append([o['id'], o.get('path', ''), o['n'], o['t'], o['m'], o['lat'], o['lon'], o['score'], pg, th, (o.get('near') or ['', 0])[0], (o.get('near') or ['', 0])[1], o.get('st', ''), o.get('c', '')])
+        idx.append([o['id'], o.get('path', ''), o['n'], o['t'], o['m'], o['lat'], o['lon'], o['score'], pg, th, (o.get('near') or ['', 0])[0], (o.get('near') or ['', 0])[1], o.get('st', ''), o.get('c', ''), o.get('near_t', '')])
         shards.setdefault(o['m'], {})[o['id']] = o
-    w('idx.json', {'at': stats['at'], 'cols': ['id', 'path', 'n', 't', 'm', 'lat', 'lon', 'score', 'page', 'thumb', 'near', 'near_km', 'st', 'c'], 'rows': idx})
+    w('idx.json', {'at': stats['at'], 'cols': ['id', 'path', 'n', 't', 'm', 'lat', 'lon', 'score', 'page', 'thumb', 'near', 'near_km', 'st', 'c', 'nt'], 'rows': idx})
     for m in munis:
         w('m/' + m['slug'] + '.json', shards.get(m['slug'], {}))
     w('munis.json', {'munis': munis, 'counties': [{'slug': k, 'n': v} for k, v in sorted(counties.items())]})
