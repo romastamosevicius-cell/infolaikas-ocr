@@ -1,0 +1,622 @@
+{
+ "wikidata": {
+  "_visi_su_koordinatemis": 39660,
+  "_visi_su_nuotrauka": 13501,
+  "pilys": {
+   "viso": 28,
+   "su_nuotrauka": 23,
+   "su_lt_pavadinimu": 26,
+   "pvz": [
+    "Kernavė",
+    "Klaipėdos pilis",
+    "Siesikų pilis",
+    "Panemunės pilis",
+    "Trakų salos pilis",
+    "Gedimino pilis",
+    "Voruta",
+    "Trakų pusiasalio pilis"
+   ]
+  },
+  "piliakalniai": {
+   "viso": 902,
+   "su_nuotrauka": 448,
+   "su_lt_pavadinimu": 902,
+   "pvz": [
+    "Didžiosios Kuosinės piliakalnis",
+    "Didžiokų piliakalnis",
+    "Dirdų piliakalnis",
+    "Dirmiškių piliakalnis",
+    "Dovilų piliakalnis",
+    "Druskininkėlių piliakalnis",
+    "Dryžių piliakalnis",
+    "Dubių piliakalnis"
+   ]
+  },
+  "dvarai": {
+   "viso": 288,
+   "su_nuotrauka": 246,
+   "su_lt_pavadinimu": 287,
+   "pvz": [
+    "Salantų dvaras",
+    "Kartenos dvaras",
+    "Jokūbavo dvaras",
+    "Žižmaukos dvaras",
+    "Narkyčių dvaras",
+    "Keidų dvaras",
+    "Beinoravos dvaras",
+    "Paudruvės dvaras"
+   ]
+  },
+  "bažnyčios": {
+   "viso": 1456,
+   "su_nuotrauka": 1425,
+   "su_lt_pavadinimu": 1452,
+   "pvz": [
+    "Kūlupėnų bažnyčia",
+    "Labanoro Švč. Mergelės Marijos Gimimo bažnyčia",
+    "Labūnavos Dievo Apvaizdos bažnyčia",
+    "Lančiūnavos Šv. Kazimiero bažnyčia",
+    "Lapių Šv. Jono Krikštytojo bažnyčia",
+    "Lauko Sodos Šv. Joakimo bažnyčia",
+    "Laukžemės Šv. apaštalo Andriejaus bažnyčia",
+    "Lavoriškių Šv. Jono Krikštytojo bažnyčia"
+   ]
+  },
+  "vienuolynai": {
+   "viso": 18,
+   "su_nuotrauka": 11,
+   "su_lt_pavadinimu": 16,
+   "pvz": [
+    "Jonavos trinitorių vienuolynas",
+    "Bernardinių vienuolynas",
+    "Tytuvėnų bernardinų vienuolynas",
+    "Pažaislio vienuolynas",
+    "Vilniaus Šv. Kotrynos bažnyčia",
+    "Palendrių Šv. Benedikto vienuolynas",
+    "Surdegio stačiatikių Šv. Dvasios vyrų vienuolynas",
+    "Vievio stačiatikių vienuolynas"
+   ]
+  },
+  "muziejai": {
+   "viso": 122,
+   "su_nuotrauka": 91,
+   "su_lt_pavadinimu": 108,
+   "pvz": [
+    "Okupacijų ir laisvės kovų muziejus",
+    "Senovinės bitininkystės muziejus",
+    "Grūto parkas",
+    "Europos parkas",
+    "Lukiškių kalėjimas",
+    "Medinės miesto architektūros muziejus",
+    "Etnografinė pajūrio žvejo sodyba",
+    "Žvejybos laivų ekspozicija"
+   ]
+  },
+  "apžvalgos bokštai": {
+   "viso": 22,
+   "su_nuotrauka": 21,
+   "su_lt_pavadinimu": 15,
+   "pvz": [
+    "Sartų ežero apžvalgos bokštas",
+    "Lapnugario kalnas",
+    "Aukštumalos apžvalgos platforma",
+    "Krokų lankos apžvalgos bokštelis",
+    "Siberijos apžvalgos bokštas",
+    "Paplatelės tako apžvalgos bokštas",
+    "Kintų apžvalgos bokštelis",
+    "Rumšiškių apžvalgos bokštas"
+   ]
+  },
+  "ežerai": {
+   "viso": 3907,
+   "su_nuotrauka": 885,
+   "su_lt_pavadinimu": 3900,
+   "pvz": [
+    "Metelys",
+    "Drūkšiai",
+    "Svirkų ežeras",
+    "Sartai",
+    "Luodis",
+    "Šventas",
+    "Kojeliškių ežeras",
+    "Kragų ežeras"
+   ]
+  },
+  "kriokliai": {
+   "viso": 0,
+   "su_nuotrauka": 0,
+   "su_lt_pavadinimu": 0,
+   "pvz": []
+  },
+  "rieduliai": {
+   "viso": 0,
+   "su_nuotrauka": 0,
+   "su_lt_pavadinimu": 0,
+   "pvz": []
+  },
+  "medžiai": {
+   "viso": 371,
+   "su_nuotrauka": 339,
+   "su_lt_pavadinimu": 371,
+   "pvz": [
+    "Girniūnų ąžuolas",
+    "Girsūdų ąžuolas",
+    "Gojaus miško ąžuolas",
+    "Obelų Rago trylikamienis kadagys",
+    "Kairių uosis",
+    "Albino pušis",
+    "Storasis Klovainių ąžuolas",
+    "Paežerių ąžuolas"
+   ]
+  },
+  "parkai": {
+   "viso": 104,
+   "su_nuotrauka": 86,
+   "su_lt_pavadinimu": 100,
+   "pvz": [
+    "Vingio parkas (Priekulė)",
+    "Liepų parkas",
+    "Kaltinėnų Dvasingumo Parkas",
+    "Druskininkų vandens parkas",
+    "Žemaitijos nacionalinis parkas",
+    "Aukštaitijos nacionalinis parkas",
+    "Anykščių regioninis parkas",
+    "Dzūkijos nacionalinis parkas"
+   ]
+  },
+  "paplūdimiai": {
+   "viso": 4,
+   "su_nuotrauka": 4,
+   "su_lt_pavadinimu": 3,
+   "pvz": [
+    "Palangos paplūdimys",
+    "Nidos",
+    "Kuršių nerija"
+   ]
+  },
+  "zoologijos sodai": {
+   "viso": 3,
+   "su_nuotrauka": 2,
+   "su_lt_pavadinimu": 2,
+   "pvz": [
+    "Lietuvos zoologijos sodas",
+    "Lietuvos jūrų muziejaus delfinariumas"
+   ]
+  },
+  "botanikos sodai": {
+   "viso": 10,
+   "su_nuotrauka": 7,
+   "su_lt_pavadinimu": 10,
+   "pvz": [
+    "Vytauto Didžiojo universiteto Botanikos sodas",
+    "Vilniaus universiteto Botanikos sodas",
+    "Klaipėdos universiteto Botanikos sodas",
+    "Palangos botanikos parkas",
+    "Dubravos arboretumas",
+    "Skinderiškio dendrologinis parkas",
+    "Šiaulių universiteto Gamtos mokslų fakulteto Botanikos sodas",
+    "Juozo Leleikos miniatiūrinių spygliuočių dendrologinė kolekcija"
+   ]
+  },
+  "skansenai": {
+   "viso": 9,
+   "su_nuotrauka": 9,
+   "su_lt_pavadinimu": 9,
+   "pvz": [
+    "Senovinės bitininkystės muziejus",
+    "Grūto parkas",
+    "Europos parkas",
+    "Raganų kalnas",
+    "Lietuvos etnografijos muziejus",
+    "Klaipėdos skulptūrų parkas",
+    "Panerių skulptūrų parkas",
+    "Prano Sederevičiaus skulptūrų ansamblis"
+   ]
+  },
+  "kalvos": {
+   "viso": 37,
+   "su_nuotrauka": 21,
+   "su_lt_pavadinimu": 33,
+   "pvz": [
+    "Aukštojas",
+    "Rambyno kalnas",
+    "Pamėnkalnis",
+    "Medvėgalis",
+    "Ladakalnis",
+    "Urbo kalnas",
+    "Kruopynė",
+    "Olando kepurė"
+   ]
+  },
+  "kopos": {
+   "viso": 9,
+   "su_nuotrauka": 9,
+   "su_lt_pavadinimu": 9,
+   "pvz": [
+    "Urbo kalnas",
+    "Didžioji kopa",
+    "Pilkosios kopos",
+    "Karvaičių kopa",
+    "Parnidžio kopa",
+    "Skirpsto kopa",
+    "Vecekrugo kopa",
+    "Agilos kopa"
+   ]
+  },
+  "nacionaliniai parkai": {
+   "viso": 5,
+   "su_nuotrauka": 5,
+   "su_lt_pavadinimu": 5,
+   "pvz": [
+    "Kuršių nerijos nacionalinis parkas",
+    "Trakų istorinis nacionalinis parkas",
+    "Žemaitijos nacionalinis parkas",
+    "Aukštaitijos nacionalinis parkas",
+    "Dzūkijos nacionalinis parkas"
+   ]
+  },
+  "draustiniai": {
+   "viso": 9,
+   "su_nuotrauka": 5,
+   "su_lt_pavadinimu": 9,
+   "pvz": [
+    "Praviršulio tyrelis",
+    "Čepkeliai",
+    "Žuvinto biosferos rezervatas",
+    "Dubravos rezervatinė apyrubė",
+    "Jiesios kraštovaizdžio draustinis",
+    "Karklės ichtiologinis draustinis",
+    "Virbalgirio botaninis-zoologinis draustinis",
+    "Alojos telmologinis draustinis"
+   ]
+  },
+  "saugomos teritorijos": {
+   "viso": 1171,
+   "su_nuotrauka": 228,
+   "su_lt_pavadinimu": 617,
+   "pvz": [
+    "Šarkučių geomorfologinis draustinis",
+    "Šatrijos kraštovaizdžio draustinis",
+    "Šalčios hidrografinis draustinis",
+    "Šilinės botaninis draustinis",
+    "Šešupės kraštovaizdžio draustinis",
+    "Šešuvos botaninis draustinis",
+    "Šunupio geomorfologinis draustinis",
+    "Širvintos hidrografinis draustinis"
+   ]
+  },
+  "pažintiniai takai": {
+   "viso": 7,
+   "su_nuotrauka": 6,
+   "su_lt_pavadinimu": 6,
+   "pvz": [
+    "Maršruto aplink Platelių ežerą",
+    "Pėsčiųjų maršrutas Aplink Nidą",
+    "Jūrų takas",
+    "Žalgirių pažintinis takas",
+    "Kintų girininkijos pažintinės rekreacijos takas",
+    "Pakalnės pažintinis takas, Pakalnė"
+   ]
+  },
+  "lankytinos vietos": {
+   "viso": 50,
+   "su_nuotrauka": 45,
+   "su_lt_pavadinimu": 41,
+   "pvz": [
+    "Karalienės Luizos tiltas",
+    "Druskininkai",
+    "Lietuvos zoologijos sodas",
+    "Pasakų parkas",
+    "Vichy vandens parkas",
+    "Lietuvos jūrų muziejaus delfinariumas",
+    "Mūšos tyrelio pažintinis takas",
+    "Pasaka"
+   ]
+  },
+  "paminklai": {
+   "viso": 228,
+   "su_nuotrauka": 134,
+   "su_lt_pavadinimu": 205,
+   "pvz": [
+    "Holokausto aukų atminimo vieta, Palanga",
+    "Holokausto aukų atminimo vieta, Vilnius",
+    "Holokausto aukų atminimo vieta, Antšunijai",
+    "Holokausto aukų atminimo vieta, Ignalina",
+    "Holokausto aukų atminimo vieta, Kaunas",
+    "Holokausto aukų kapai, Norutaičiai",
+    "Holokausto aukų atminimo vieta, Mažintai",
+    "Holokausto aukų atminimo vieta, Triliškės"
+   ]
+  },
+  "piliavietės": {
+   "viso": 189,
+   "su_nuotrauka": 31,
+   "su_lt_pavadinimu": 189,
+   "pvz": [
+    "Pabarės pilkapynas",
+    "Vytogalos kapinynas",
+    "Kabelių senovės gyvenvietės",
+    "Gibaičių kapinynas",
+    "Gintarų pilkapynas",
+    "Gintarų senovės gyvenvietė",
+    "Girkalių kapinynas",
+    "Glyno gyvenvietės"
+   ]
+  }
+ },
+ "osm": {
+  "lankytinos vietos (attraction)": {
+   "viso": 1993,
+   "su_pavadinimu": 1992,
+   "su_nuotrauka": 1478,
+   "pvz": [
+    "Frank Zappa",
+    "Siauriausia Vilniaus gatvė",
+    "Liudvinavas / Ļudvinova / Людзвінова",
+    "Parnidžio kopa",
+    "Naglių gamtinio rezervato pažintinis takas",
+    "Trys kryžiai",
+    "Vilniaus aukštutinė pilis",
+    "Druskininkų Vandens Parkas"
+   ]
+  },
+  "apžvalgos aikštelės (viewpoint)": {
+   "viso": 451,
+   "su_pavadinimu": 412,
+   "su_nuotrauka": 149,
+   "pvz": [
+    "Rambynas",
+    "Negyvosios kopos",
+    "Karvaičių apžvalgos aikštelė",
+    "Trijų kryžių apžvalgos aikštelė",
+    "Panemunės šilo panorama",
+    "Balbieriškio atodanga",
+    "Mergakalnio regykla",
+    "Vetygalos atodanga"
+   ]
+  },
+  "apžvalgos bokštai": {
+   "viso": 238,
+   "su_pavadinimu": 92,
+   "su_nuotrauka": 41,
+   "pvz": [
+    "Bičiulių apžvalgos bokštas",
+    "Paplatelės tako apžvalgos bokštas",
+    "Rusnės apžvalgos bokštas",
+    "Ąžuolų kalnas",
+    "Rubikių apžvalgos bokštas",
+    "Puvočių apžvalgos bokštas",
+    "Čepkelių raisto apžvalgos bokštas",
+    "Švenčionių apžvalgos bokštas"
+   ]
+  },
+  "muziejai": {
+   "viso": 476,
+   "su_pavadinimu": 475,
+   "su_nuotrauka": 131,
+   "pvz": [
+    "Veliuonos krašto istorijos muziejus",
+    "Lietuvos jūrų muziejus",
+    "Gintaro galerija-muziejus",
+    "Adomo Mickevičiaus memorialinis muziejus",
+    "Lietuvos liaudies buities muziejus",
+    "Šaltojo Karo muziejus",
+    "Okupacijų ir laisvės kovų muziejus",
+    "Šeimyniškėlių (Vorutos) piliakalnio istorinis kompleksas"
+   ]
+  },
+  "stovyklavietės": {
+   "viso": 333,
+   "su_pavadinimu": 310,
+   "su_nuotrauka": 34,
+   "pvz": [
+    "Zervynos",
+    "Trakiškių stovyklavietė",
+    "Grūdos stovyklavietė",
+    "Stovyklavietė „Kertuoja“",
+    "Bražuolės stovyklavietė",
+    "Vilnius City Camping",
+    "Obuolių sala",
+    "Pušelė"
+   ]
+  },
+  "pikniko vietos": {
+   "viso": 1402,
+   "su_pavadinimu": 1208,
+   "su_nuotrauka": 50,
+   "pvz": [
+    "Poilsiavietė „Prie grybo“",
+    "Priešais Neries-Dūkštos santaką",
+    "Tapelių vakarinė poilsiavietė",
+    "Tapelių pietinė poilsiavietė",
+    "Prie Ūlos skardžio",
+    "Podvarko poilsiavietė",
+    "Mažojo Siaurio poilsiavietė",
+    "Poilsiavietė Karmazinų take prie kelio"
+   ]
+  },
+  "zoo": {
+   "viso": 21,
+   "su_pavadinimu": 21,
+   "su_nuotrauka": 5,
+   "pvz": [
+    "Mindaugo Ivanausko zoo sodyba",
+    "Pašilių stumbrynas",
+    "Žvėrinčius",
+    "Laukinių gyvūnų aptvaras „Danielynas“",
+    "Gyvūnų aptvaras",
+    "HBH žvėrinčius",
+    "Paukščių kaimas",
+    "Alpakos Trakai"
+   ]
+  },
+  "pramogų parkai": {
+   "viso": 22,
+   "su_pavadinimu": 22,
+   "su_nuotrauka": 7,
+   "pvz": [
+    "Lokės pėda",
+    "ONE nuotykių parkas",
+    "Kartlandas",
+    "Wakepark Palanga",
+    "Vandenlenčių parkas Flip point",
+    "Nuotykių ir laipynių parkas Minimelts",
+    "Splash Wake Park",
+    "Vandenlenčių parkas"
+   ]
+  },
+  "pilys": {
+   "viso": 15,
+   "su_pavadinimu": 15,
+   "su_nuotrauka": 14,
+   "pvz": [
+    "Medininkų pilis",
+    "Vilniaus aukštutinė pilis",
+    "Trakų pusiasalio pilis",
+    "Panemunės pilis",
+    "Klaipėdos pilis",
+    "Gedimino pilis",
+    "Valdovų rūmai",
+    "Biržų Radvilų pilis"
+   ]
+  },
+  "archeologija (piliakalniai ir kt.)": {
+   "viso": 1096,
+   "su_pavadinimu": 1095,
+   "su_nuotrauka": 965,
+   "pvz": [
+    "Kertuojos piliakalnis",
+    "Raguvėlė",
+    "Velžių piliakalnis",
+    "Vosgėlių piliakalnis",
+    "Vaikeso ež. salos piliakalnis",
+    "Žaibiškių II piliakalnis",
+    "Naglio kalnas",
+    "Bubių piliakalnis"
+   ]
+  },
+  "dvarai": {
+   "viso": 426,
+   "su_pavadinimu": 426,
+   "su_nuotrauka": 380,
+   "pvz": [
+    "Šventos dvarvietė",
+    "Veriškių (Verusavos) buv. dvaro sodyba",
+    "Vyžuonėlių dvaras",
+    "Degsnio dvaras",
+    "Kaltanėnų dvaro sodybos fragmentai",
+    "Tuskulėnų dvaras",
+    "Abramavičių rūmai",
+    "Goreckių rūmai"
+   ]
+  },
+  "paminklai": {
+   "viso": 1,
+   "su_pavadinimu": 1,
+   "su_nuotrauka": 0,
+   "pvz": [
+    "1927 Metų sukilimo dalyviams"
+   ]
+  },
+  "paplūdimiai": {
+   "viso": 432,
+   "su_pavadinimu": 92,
+   "su_nuotrauka": 2,
+   "pvz": [
+    "Keramikos Pliažas",
+    "Valakampių nudistų paplūdimys",
+    "Daugų irklavimo bazės paplūdimys",
+    "Marijampolės nudistų paplūdimys",
+    "Alytaus nudistų paplūdimys",
+    "Preilos nudistų paplūdimys",
+    "Pervalkos nudistų paplūdimys",
+    "Vėlykščio nudistų paplūdimys"
+   ]
+  },
+  "kriokliai": {
+   "viso": 9,
+   "su_pavadinimu": 2,
+   "su_nuotrauka": 2,
+   "pvz": [
+    "Marvelės kaskados",
+    "Vilsos kriokliai"
+   ]
+  },
+  "gamtos paminklai medžiai": {
+   "viso": 89,
+   "su_pavadinimu": 88,
+   "su_nuotrauka": 62,
+   "pvz": [
+    "Dvikamienė pušis",
+    "Asalnų pušis",
+    "Ąžuolų karalienė",
+    "Stelmužės ąžuolas",
+    "Teodoro Grotuso ąžuolas",
+    "Raganų eglė",
+    "Eglės sesės",
+    "Viškonių ąžuolas"
+   ]
+  },
+  "akmenys": {
+   "viso": 693,
+   "su_pavadinimu": 263,
+   "su_nuotrauka": 131,
+   "pvz": [
+    "Puntukas",
+    "Pavarių akmuo",
+    "Puntuko brolis",
+    "Airėnų akmuo su ženklais",
+    "Lygumų akmuo",
+    "Skleipių akmuo",
+    "Liutkevičių akmuo",
+    "Akmuo Rapolas"
+   ]
+  },
+  "draustiniai/rezervatai": {
+   "viso": 39,
+   "su_pavadinimu": 39,
+   "su_nuotrauka": 11,
+   "pvz": [
+    "Padievyčio kraštovaizdžio draustinis",
+    "Minijos kraštovaizdžio draustinis",
+    "Žąsūgalos kraštovaizdžio draustinis",
+    "Ruškio kraštovaizdžio draustinis",
+    "Stemplių kraštovaizdžio draustinis",
+    "Aukštojo tyro telmologinis draustinis",
+    "Vilkaičių geomorfologinis draustinis",
+    "Sydeklio hidrografinis draustinis"
+   ]
+  },
+  "pėsčiųjų maršrutai": {
+   "viso": 288,
+   "su_pavadinimu": 288,
+   "su_nuotrauka": 1,
+   "pvz": [
+    "Karšuvos girios pažintinės gamtinės ekskursijos takas",
+    "Dūkštos pažintinis takas",
+    "Karmazinų pažintinis pėsčiųjų takas",
+    "Saidės pažintinis pėsčiųjų takas",
+    "Dūkštų ažuolyno pažintinis takas",
+    "Kintų girininkijos pažintinės rekreacijos takas",
+    "Aukštumalos pažintinis takas",
+    "Varnikų pažintinis takas"
+   ]
+  },
+  "dviračių maršrutai": {
+   "viso": 55,
+   "su_pavadinimu": 49,
+   "su_nuotrauka": 0,
+   "pvz": [
+    "Kapčiamiestis - Vilnius",
+    "Vilnius - Kaunas - Šilutė - Klaipėda",
+    "Vilnius - LT/LV siena",
+    "Belmontas",
+    "Labanoras",
+    "Trakų Vokės, Lentvario, Užutrakio parkai ir Trakų pilis per vieną dieną",
+    "Vilniaus dviračių trasos",
+    "Euroroute R1 - part Lithuania"
+   ]
+  }
+ },
+ "at": "2026-12-09 07:30"
+}
