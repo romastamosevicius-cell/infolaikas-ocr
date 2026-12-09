@@ -291,12 +291,13 @@ def trails():
     return out
 
 
-def boundaries(level):
-    ids = [e['id'] for e in op('[out:json][timeout:300];area["ISO3166-1"="LT"][admin_level=2]->.a;rel["boundary"="administrative"]["admin_level"="%d"](area.a);out ids;' % level)]
+def boundaries(suffix):
+    ids = [e['id'] for e in op('[out:json][timeout:300];area["ISO3166-1"="LT"][admin_level=2]->.a;rel["boundary"="administrative"]["name"~"%s$"](area.a);out ids;' % suffix)]
+    log('ribu', suffix, len(ids))
     els = []
-    for i in range(0, len(ids), 8):
-        els += op('[out:json][timeout:300];rel(id:%s);out tags geom;' % ','.join(str(x) for x in ids[i:i + 8]))
-        time.sleep(3)
+    for i in range(0, len(ids), 4):
+        els += op('[out:json][timeout:300];rel(id:%s);out tags geom;' % ','.join(str(x) for x in ids[i:i + 4]))
+        time.sleep(2)
     out = []
     for e in els:
         outer, inner = [], []
@@ -569,7 +570,7 @@ def routes(ents, munis, counties):
 
 def main():
     t0 = time.time()
-    munis_geo = boundaries(5)
+    munis_geo = boundaries('savivaldybė')
     mlist = []
     for b in munis_geo:
         m = muni_key(b['name'])
@@ -580,7 +581,7 @@ def main():
     log('savivaldybes', len(mlist))
     if len(mlist) < 55:
         raise SystemExit('Per mazai savivaldybiu ribu')
-    counties_geo = boundaries(4)
+    counties_geo = boundaries('apskritis')
     counties = {county_slug(b['name']): b['name'] for b in counties_geo}
     log('apskritys', len(counties))
 
