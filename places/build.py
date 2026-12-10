@@ -423,6 +423,10 @@ def geo_pick(o, cand):
     return best[1] if best else None
 
 
+SETTLE = re.compile(r'^.{1,120}?\s[–-]\s+((?:[a-ząčęėįšųūž]+\s+){0,3})(miestas|miestelis|kaimas|gyvenvietė|viensėdis|kurortas|bažnytkaimis|vienkiemis|užusienis|kolonija)\b', re.I)
+TYPEW = re.compile(r'(piliakaln|pilkap|dvar|pil(is|ies)|bažnyč|koplyč|muziej|park|ąžuol|egl|akmen|tak|bokšt|kalv|kop|vienuolyn|paminkl|krioklys|paplūdim|stovyklav|poilsiav|sodyb|malūn|kapin|aikštel|ežer)', re.I)
+
+
 def geo_gal(o, cand):
     words = [w for w in re.findall(r'[a-z0-9]+', fold(o['n'])) if len(w) >= 4]
     out = []
@@ -775,6 +779,18 @@ def main():
         o['score'] = score(o)
         o['slug'] = slugify(o['n']) or o['id'].lower()
 
+    keep = []
+    for o in ents:
+        m = SETTLE.match((o.get('wiki') or {}).get('x', ''))
+        if m and not TYPEW.search(m.group(1)):
+            if TYPEW.search(o['n']):
+                o.pop('wiki', None)
+                o['score'] = score(o)
+            else:
+                continue
+        keep.append(o)
+    log('gyvenvietes atmestos', len(ents) - len(keep))
+    ents = keep
     ents.sort(key=lambda o: (-o['score'], o['n']))
     prev_path = {}
     try:
