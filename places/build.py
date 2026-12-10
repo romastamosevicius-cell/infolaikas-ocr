@@ -12,6 +12,8 @@ UA = {'User-Agent': 'infolaikas-places/1.0 (https://infolaikas.lt)'}
 WD = 'https://query.wikidata.org/sparql'
 OP = ['https://overpass-api.de/api/interpreter', 'https://maps.mail.ru/osm/tools/overpass/api/interpreter', 'https://overpass.private.coffee/api/interpreter', 'https://overpass.kumi.systems/api/interpreter']
 NOW = int(time.time())
+T0 = time.time()
+GEO_LEFT = [0]
 LOG = []
 
 
@@ -383,7 +385,12 @@ def geo_photos(ents):
     cache = cache_load('geo')
     todo = [o for o in ents if (o['id'] not in cache or NOW - cache[o['id']].get('at', 0) > 120 * 86400)]
     log('geo paieska', len(todo))
+    fails = 0
     for k, o in enumerate(todo):
+        if time.time() - T0 > 110 * 60 or fails >= 25:
+            GEO_LEFT[0] = len(todo) - k
+            log('geo sustabdyta, liko', GEO_LEFT[0], 'klaidu is eiles', fails)
+            break
         j = api('https://commons.wikimedia.org/w/api.php', {'action': 'query', 'list': 'geosearch', 'gscoord': '%s|%s' % (o['lat'], o['lon']), 'gsradius': '150', 'gsnamespace': '6', 'gslimit': '12', 'format': 'json'})
         res = []
         for g in ((j or {}).get('query', {}).get('geosearch', []) if j else []):
@@ -391,6 +398,11 @@ def geo_photos(ents):
             if not t.startswith('File:') or GEO_BAD.search(t):
                 continue
             res.append([t[5:], round(g.get('dist', 999))])
+        if j is None:
+            fails += 1
+            time.sleep(10)
+            continue
+        fails = 0
         cache[o['id']] = {'at': NOW, 'r': res}
         if k % 200 == 199:
             cache_save('geo', cache)
@@ -639,6 +651,13 @@ def routes(ents, munis, counties):
 
 def main():
     t0 = time.time()
+    try:
+        ps = json.load(open(os.path.join(D, 'stats.json'), encoding='utf-8'))
+    except Exception:
+        ps = {}
+    if os.environ.get('GITHUB_EVENT_NAME') == 'schedule' and time.gmtime().tm_mday != 3 and not ps.get('geo_liko'):
+        print('nieko nereikia', flush=True)
+        return
     munis_geo = boundaries('savivaldybė')
     mlist = []
     for b in munis_geo:
@@ -840,7 +859,7 @@ def main():
     import hashlib
     hsh = hashlib.md5(json.dumps([[o['id'], o.get('path', ''), o['n'], o['t'], o['m'], o.get('img', {}).get('f', ''), bool(o.get('wiki')), o.get('p')] for o in ents], ensure_ascii=False).encode('utf-8')).hexdigest()
     stats = {'at': prev.get('at') if prev.get('hash') == hsh and prev.get('at') else time.strftime('%Y-%m-%d %H:%M'), 'hash': hsh, 'viso': len(ents), 'su_nuotrauka': sum(1 for o in ents if o.get('img')), 'su_vikipedija': sum(1 for o in ents if o.get('wiki')), 'su_galerija': sum(1 for o in ents if o.get('gal')), 'galerijos_nuotr': sum(len(o.get('gal') or []) for o in ents),
-             'tipai': by_t, 'savivaldybes': {m['slug']: m['n_all'] for m in munis}, 'marsrutai': len(rts), 'pries': {'viso': prev.get('viso'), 'at': prev.get('at')}, 'trukme_min': round((time.time() - t0) / 60, 1), 'log': LOG[-80:]}
+             'tipai': by_t, 'savivaldybes': {m['slug']: m['n_all'] for m in munis}, 'marsrutai': len(rts), 'geo_liko': GEO_LEFT[0], 'pries': {'viso': prev.get('viso'), 'at': prev.get('at')}, 'trukme_min': round((time.time() - t0) / 60, 1), 'log': LOG[-80:]}
 
     out_dir = os.path.join(D, 'data')
     os.makedirs(os.path.join(out_dir, 'm'), exist_ok=True)
