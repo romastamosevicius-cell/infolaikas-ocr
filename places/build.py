@@ -373,9 +373,15 @@ def commons_meta(files):
 GEO_BAD = re.compile(r'(\.svg$|\.pdf$|\.tif|map|žemėlap|zemelap|herb|coat_of_arms|coat of arms|flag|vėliav|logo|schema|plan\b|diagram|location|locator)', re.I)
 
 
+def bearing(la1, lo1, la2, lo2):
+    y = math.sin(math.radians(lo2 - lo1)) * math.cos(math.radians(la2))
+    x = math.cos(math.radians(la1)) * math.sin(math.radians(la2)) - math.sin(math.radians(la1)) * math.cos(math.radians(la2)) * math.cos(math.radians(lo2 - lo1))
+    return int(round((math.degrees(math.atan2(y, x)) % 360) / 45)) % 8
+
+
 def geo_photos(ents):
     cache = cache_load('geo')
-    todo = [o for o in ents if not o.get('img') and (o['id'] not in cache or NOW - cache[o['id']].get('at', 0) > 120 * 86400)]
+    todo = [o for o in ents if (o['id'] not in cache or NOW - cache[o['id']].get('at', 0) > 120 * 86400)]
     log('geo paieska', len(todo))
     for k, o in enumerate(todo):
         j = api('https://commons.wikimedia.org/w/api.php', {'action': 'query', 'list': 'geosearch', 'gscoord': '%s|%s' % (o['lat'], o['lon']), 'gsradius': '150', 'gsnamespace': '6', 'gslimit': '12', 'format': 'json'})
@@ -415,6 +421,17 @@ def geo_pick(o, cand):
         if best is None or key > best[0]:
             best = (key, f)
     return best[1] if best else None
+
+
+def geo_gal(o, cand):
+    words = [w for w in re.findall(r'[a-z0-9]+', fold(o['n'])) if len(w) >= 4]
+    out = []
+    for f, d in cand:
+        ff = fold(f)
+        if (any(w[:6] in ff for w in words) and d <= 150) or d <= 40:
+            out.append((0 if any(w[:6] in ff for w in words) else 1, d, f))
+    out.sort()
+    return [x[2] for x in out[:8]]
 
 
 def lic_ok(l):
@@ -664,8 +681,11 @@ def main():
 
     places = points('node["place"~"^(city|town|village)$"]["name"](area.a);')
     pg = Grid(0.05)
+    tg_ = Grid(0.1)
     for la, lo, tg in places:
         pg.add(la, lo, (tg['name'], tg.get('place')))
+        if tg.get('place') in ('city', 'town'):
+            tg_.add(la, lo, (tg['name'], la, lo))
     amen = TYPES['amenities']
     ag = {}
     for k, sel in amen.items():
@@ -682,6 +702,9 @@ def main():
         if n:
             o['near'] = [n[0][1][0], round(n[0][0], 1)]
             o['near_t'] = n[0][1][1]
+        tw = tg_.near(o['lat'], o['lon'], 60)
+        if tw:
+            o['tw'] = [tw[0][1][0], round(tw[0][0], 1), bearing(tw[0][1][1], tw[0][1][2], o['lat'], o['lon'])]
         a = {}
         for k, g in ag.items():
             r = g.near(o['lat'], o['lon'], 1.5)
@@ -702,7 +725,7 @@ def main():
         has = (f and lic_ok(meta.get(f, {}).get('lic'))) or (c and cmeta.get(c, {}).get('f') and lic_ok(meta.get(cmeta[c]['f'], {}).get('lic')))
         if has:
             o['_has'] = 1
-    geo = geo_photos([o for o in ents if not o.get('_has')])
+    geo = geo_photos([o for o in ents if o['t'] not in TYPES['no_page']])
     gpick = {}
     for o in ents:
         if o.get('_has'):
@@ -711,8 +734,14 @@ def main():
         f = geo_pick(o, g) if g else None
         if f:
             gpick[o['id']] = f
-    if gpick:
-        meta = commons_meta(sorted(set(gpick.values()) | set(meta.keys()) & set(files)))
+    gcand = {}
+    for o in ents:
+        g = geo.get(o['id'], {}).get('r') or []
+        if g:
+            gcand[o['id']] = geo_gal(o, g)
+    allf = set(gpick.values()) | {f for v in gcand.values() for f in v}
+    if allf:
+        meta = commons_meta(sorted(allf | (set(meta.keys()) & set(files))))
     log('geo nuotraukos', len(gpick))
 
     for o in ents:
@@ -729,6 +758,17 @@ def main():
             if mt and mt.get('url') and lic_ok(mt.get('lic')) and mt.get('mime', '').startswith('image/'):
                 o['img'] = {'f': x, 'u': mt['url'], 'w': mt['w'], 'h': mt['h'], 'a': mt['author'], 'l': mt['lic'], 'lu': mt['licurl'], 'p': mt['page']}
                 break
+        if o.get('img'):
+            gal = []
+            for x in gcand.get(o['id'], []):
+                mt = meta.get(x)
+                if x == o['img']['f'] or not mt or not mt.get('url') or not lic_ok(mt.get('lic')) or not mt.get('mime', '').startswith('image/'):
+                    continue
+                gal.append({'f': x, 'u': mt['url'], 'w': mt['w'], 'h': mt['h'], 'a': mt['author'], 'l': mt['lic'], 'lu': mt['licurl'], 'p': mt['page']})
+                if len(gal) >= 5:
+                    break
+            if gal:
+                o['gal'] = gal
         w = o.pop('_wiki', None)
         if w and wk.get(w, {}).get('x') and len(wk[w]['x']) > 60:
             o['wiki'] = {'t': wk[w]['title'], 'x': wk[w]['x']}
@@ -783,7 +823,7 @@ def main():
         b['wiki'] += 1 if o.get('wiki') else 0
     import hashlib
     hsh = hashlib.md5(json.dumps([[o['id'], o.get('path', ''), o['n'], o['t'], o['m'], o.get('img', {}).get('f', ''), bool(o.get('wiki')), o.get('p')] for o in ents], ensure_ascii=False).encode('utf-8')).hexdigest()
-    stats = {'at': prev.get('at') if prev.get('hash') == hsh and prev.get('at') else time.strftime('%Y-%m-%d %H:%M'), 'hash': hsh, 'viso': len(ents), 'su_nuotrauka': sum(1 for o in ents if o.get('img')), 'su_vikipedija': sum(1 for o in ents if o.get('wiki')),
+    stats = {'at': prev.get('at') if prev.get('hash') == hsh and prev.get('at') else time.strftime('%Y-%m-%d %H:%M'), 'hash': hsh, 'viso': len(ents), 'su_nuotrauka': sum(1 for o in ents if o.get('img')), 'su_vikipedija': sum(1 for o in ents if o.get('wiki')), 'su_galerija': sum(1 for o in ents if o.get('gal')), 'galerijos_nuotr': sum(len(o.get('gal') or []) for o in ents),
              'tipai': by_t, 'savivaldybes': {m['slug']: m['n_all'] for m in munis}, 'marsrutai': len(rts), 'pries': {'viso': prev.get('viso'), 'at': prev.get('at')}, 'trukme_min': round((time.time() - t0) / 60, 1), 'log': LOG[-80:]}
 
     out_dir = os.path.join(D, 'data')
@@ -796,9 +836,9 @@ def main():
         th = ''
         if o.get('img'):
             th = re.sub(r'/(\d+)px-', '/500px-', o['img']['u']) if '/thumb/' in o['img']['u'] else o['img']['u']
-        idx.append([o['id'], o.get('path', ''), o['n'], o['t'], o['m'], o['lat'], o['lon'], o['score'], pg, th, (o.get('near') or ['', 0])[0], (o.get('near') or ['', 0])[1], o.get('st', ''), o.get('c', ''), o.get('near_t', ''), 1 if o.get('p') else 0])
+        idx.append([o['id'], o.get('path', ''), o['n'], o['t'], o['m'], o['lat'], o['lon'], o['score'], pg, th, (o.get('near') or ['', 0])[0], (o.get('near') or ['', 0])[1], o.get('st', ''), o.get('c', ''), o.get('near_t', ''), 1 if o.get('p') else 0, len(o.get('gal') or [])])
         shards.setdefault(o['m'], {})[o['id']] = o
-    w('idx.json', {'at': stats['at'], 'cols': ['id', 'path', 'n', 't', 'm', 'lat', 'lon', 'score', 'page', 'thumb', 'near', 'near_km', 'st', 'c', 'nt', 'q'], 'rows': idx})
+    w('idx.json', {'at': stats['at'], 'cols': ['id', 'path', 'n', 't', 'm', 'lat', 'lon', 'score', 'page', 'thumb', 'near', 'near_km', 'st', 'c', 'nt', 'q', 'g'], 'rows': idx})
     for m in munis:
         w('m/' + m['slug'] + '.json', shards.get(m['slug'], {}))
     w('munis.json', {'munis': munis, 'counties': [{'slug': k, 'n': v} for k, v in sorted(counties.items())]})

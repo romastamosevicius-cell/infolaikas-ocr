@@ -33,5 +33,5 @@ jobs:
           git add -A places
           git diff --cached --quiet && exit 0
           git commit -q -m "Lankytinos vietos: duomenys"
-          git pull -q --rebase origin main
+          git pull -q --rebase -X theirs origin main
           git push -q
