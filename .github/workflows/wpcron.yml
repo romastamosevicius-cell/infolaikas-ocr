@@ -1,0 +1,20 @@
+name: wp-cron
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+concurrency:
+  group: wpcron
+  cancel-in-progress: false
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Paleisti WordPress foninius darbus
+        run: |
+          for i in 1 2 3; do
+            code=$(curl -s -o /dev/null -m 90 -A "infolaikas-cron/1.0 (+https://github.com/romastamosevicius-cell/infolaikas-ocr)" -w "%{http_code}" "https://infolaikas.lt/wp-cron.php?doing_wp_cron=$(date +%s)" || true)
+            echo "bandymas $i: $code"
+            sleep 45
+          done
