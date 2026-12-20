@@ -582,7 +582,8 @@ def dedupe_near(ents):
     for o in ents:
         k = (exact_name(o['n']), o.get('m', ''), o['t'], (o.get('near') or [''])[0])
         a = first.get(k)
-        if a and hav(a['lat'], a['lon'], o['lat'], o['lon']) <= 2.0:
+        lim = 0 if o['t'] in ('stovyklavietes', 'poilsiavietes', 'papludimiai') else (1.0 if (a and (a['id'][0] == 'Q') != (o['id'][0] == 'Q')) else 0.6)
+        if a and hav(a['lat'], a['lon'], o['lat'], o['lon']) <= lim:
             gone.add(o['id'])
             ALIAS[o['id']] = a['id']
             for k2, v in o.items():
