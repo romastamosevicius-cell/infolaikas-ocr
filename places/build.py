@@ -1,4 +1,5 @@
-import json, math, os, re, time, unicodedata, difflib
+import json
+import glob, math, os, re, time, unicodedata, difflib
 import requests
 from shapely.geometry import LineString, Point, shape
 from shapely.ops import polygonize, unary_union, linemerge
@@ -575,6 +576,50 @@ def dedupe(ents):
 
 ALIAS = {}
 
+FROZEN = ('n', 't', 'lat', 'lon', 'm', 'c', 'inc', 'h', 'ele', 'km', 'her', 'slug', 'trail', 'wd', 'near', 'near_t', 'tw')
+KEEP = ('oh', 'fee', 'web', 'wc', 'amen', 'img')
+
+
+def stabilize(ents):
+    old = {}
+    for f in glob.glob(os.path.join(D, 'data', 'm', '*.json')):
+        try:
+            old.update(json.load(open(f, encoding='utf-8')))
+        except Exception:
+            pass
+    if not old:
+        return ents
+    live = {o['id'] for o in ents}
+    kept = back = 0
+    for o in ents:
+        p = old.get(o['id'])
+        if not p:
+            continue
+        for k in FROZEN:
+            if k in p:
+                o[k] = p[k]
+        for k in KEEP:
+            if p.get(k) and not o.get(k):
+                o[k] = p[k]
+        if p.get('img'):
+            o['img'] = p['img']
+        if p.get('gal'):
+            seen = {g['f'] for g in p['gal']}
+            o['gal'] = (p['gal'] + [g for g in (o.get('gal') or []) if g['f'] not in seen])[:5]
+        pw, nw = p.get('wiki') or {}, o.get('wiki') or {}
+        if pw and (not nw or len(nw.get('x', '')) < len(pw.get('x', '')) * 0.6):
+            o['wiki'] = pw
+        kept += 1
+    for i, p in old.items():
+        if i in live or i in ALIAS or not p.get('path'):
+            continue
+        q = dict(p)
+        q.pop('path', None)
+        ents.append(q)
+        back += 1
+    log('stabilizuota', kept, 'grazinta dingusiu', back)
+    return ents
+
 DRV_FROM = [(54.68715, 25.27964), (54.89685, 23.89236), (55.71034, 21.13107)]
 
 
@@ -916,6 +961,7 @@ def main():
     ents = keep
     ents.sort(key=lambda o: (-o['score'], o['n']))
     ents = dedupe_near(ents)
+    ents = stabilize(ents)
     prev_path = {}
     try:
         pj = json.load(open(os.path.join(D, 'data', 'idx.json'), encoding='utf-8'))
