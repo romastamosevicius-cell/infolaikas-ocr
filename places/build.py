@@ -916,7 +916,6 @@ def main():
     ents = keep
     ents.sort(key=lambda o: (-o['score'], o['n']))
     ents = dedupe_near(ents)
-    drive(ents)
     prev_path = {}
     try:
         pj = json.load(open(os.path.join(D, 'data', 'idx.json'), encoding='utf-8'))
