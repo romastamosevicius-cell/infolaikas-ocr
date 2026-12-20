@@ -966,6 +966,12 @@ def main():
     stats = {'at': prev.get('at') if prev.get('hash') == hsh and prev.get('at') else time.strftime('%Y-%m-%d %H:%M'), 'hash': hsh, 'viso': len(ents), 'su_nuotrauka': sum(1 for o in ents if o.get('img')), 'su_vikipedija': sum(1 for o in ents if o.get('wiki')), 'su_galerija': sum(1 for o in ents if o.get('gal')), 'galerijos_nuotr': sum(len(o.get('gal') or []) for o in ents),
              'tipai': by_t, 'savivaldybes': {m['slug']: m['n_all'] for m in munis}, 'marsrutai': len(rts), 'geo_liko': GEO_LEFT[0], 'pries': {'viso': prev.get('viso'), 'at': prev.get('at')}, 'trukme_min': round((time.time() - t0) / 60, 1), 'log': LOG[-80:]}
 
+    pv = prev.get('viso') or 0
+    if pv and len(ents) < pv * 0.9:
+        raise SystemExit('Vietu sumazejo per daug: %d -> %d, duomenys neisaugoti' % (pv, len(ents)))
+    pf = prev.get('su_nuotrauka') or 0
+    if pf and stats['su_nuotrauka'] < pf * 0.85:
+        raise SystemExit('Nuotrauku sumazejo per daug: %d -> %d, duomenys neisaugoti' % (pf, stats['su_nuotrauka']))
     out_dir = os.path.join(D, 'data')
     os.makedirs(os.path.join(out_dir, 'm'), exist_ok=True)
     w = lambda n, d: json.dump(d, open(os.path.join(out_dir, n), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
