@@ -576,6 +576,7 @@ def dedupe(ents):
 
 ALIAS = {}
 
+GONE = []
 FROZEN = ('n', 't', 'lat', 'lon', 'm', 'c', 'inc', 'h', 'ele', 'km', 'her', 'slug', 'trail', 'wd', 'near', 'near_t', 'tw')
 KEEP = ('oh', 'fee', 'web', 'wc', 'amen', 'img')
 
@@ -616,6 +617,7 @@ def stabilize(ents):
         q = dict(p)
         q.pop('path', None)
         ents.append(q)
+        GONE.append([i, p.get('n', ''), p.get('path', '')])
         back += 1
     log('stabilizuota', kept, 'grazinta dingusiu', back)
     return ents
@@ -1010,7 +1012,7 @@ def main():
     import hashlib
     hsh = hashlib.md5(json.dumps([[o['id'], o.get('path', ''), o['n'], o['t'], o['m'], o.get('img', {}).get('f', ''), bool(o.get('wiki')), o.get('p')] for o in ents], ensure_ascii=False).encode('utf-8')).hexdigest()
     stats = {'at': prev.get('at') if prev.get('hash') == hsh and prev.get('at') else time.strftime('%Y-%m-%d %H:%M'), 'hash': hsh, 'viso': len(ents), 'su_nuotrauka': sum(1 for o in ents if o.get('img')), 'su_vikipedija': sum(1 for o in ents if o.get('wiki')), 'su_galerija': sum(1 for o in ents if o.get('gal')), 'galerijos_nuotr': sum(len(o.get('gal') or []) for o in ents),
-             'tipai': by_t, 'savivaldybes': {m['slug']: m['n_all'] for m in munis}, 'marsrutai': len(rts), 'geo_liko': GEO_LEFT[0], 'pries': {'viso': prev.get('viso'), 'at': prev.get('at')}, 'trukme_min': round((time.time() - t0) / 60, 1), 'log': LOG[-80:]}
+             'tipai': by_t, 'savivaldybes': {m['slug']: m['n_all'] for m in munis}, 'marsrutai': len(rts), 'geo_liko': GEO_LEFT[0], 'dingusios': GONE, 'pries': {'viso': prev.get('viso'), 'at': prev.get('at')}, 'trukme_min': round((time.time() - t0) / 60, 1), 'log': LOG[-80:]}
 
     pv = prev.get('viso') or 0
     if pv and len(ents) < pv * 0.9:
