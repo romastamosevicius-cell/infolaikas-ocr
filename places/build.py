@@ -575,6 +575,48 @@ def dedupe(ents):
 
 ALIAS = {}
 
+DRV_FROM = [(54.68715, 25.27964), (54.89685, 23.89236), (55.71034, 21.13107)]
+
+
+def drive(ents):
+    c = cache_load('drv')
+    todo = []
+    for o in ents:
+        k = '%.4f,%.4f' % (o['lat'], o['lon'])
+        if k in c:
+            if c[k]:
+                o['drv'] = c[k]
+        else:
+            todo.append((k, o))
+    t1 = time.time()
+    done = 0
+    for i in range(0, len(todo), 90):
+        if time.time() - t1 > 1800:
+            log('keliai sustabdyti, liko', len(todo) - i)
+            GEO_LEFT[0] += len(todo) - i
+            break
+        part = todo[i:i + 90]
+        pts = ';'.join('%.5f,%.5f' % (lo, la) for la, lo in DRV_FROM) + ';' + ';'.join('%.5f,%.5f' % (o['lon'], o['lat']) for k, o in part)
+        r = api('https://router.project-osrm.org/table/v1/driving/' + pts + '?sources=0;1;2&destinations=' + ';'.join(str(j + 3) for j in range(len(part))) + '&annotations=distance,duration', None)
+        time.sleep(1.2)
+        if not r or r.get('code') != 'Ok':
+            continue
+        for j, (k, o) in enumerate(part):
+            snap = ((r.get('destinations') or [{}] * len(part))[j] or {}).get('distance', 0) or 0
+            if snap > 1500:
+                c[k] = None
+                continue
+            v = []
+            for si in range(3):
+                d = (r.get('distances') or [[None]])[si][j]
+                t = (r.get('durations') or [[None]])[si][j]
+                v.append([round(d / 1000), round(t / 60)] if d is not None and t is not None else None)
+            c[k] = v
+            o['drv'] = v
+            done += 1
+    cache_save('drv', c)
+    log('keliai', done, 'nauju, viso su keliais', sum(1 for o in ents if o.get('drv')))
+
 
 def dedupe_near(ents):
     first = {}
@@ -874,6 +916,7 @@ def main():
     ents = keep
     ents.sort(key=lambda o: (-o['score'], o['n']))
     ents = dedupe_near(ents)
+    drive(ents)
     prev_path = {}
     try:
         pj = json.load(open(os.path.join(D, 'data', 'idx.json'), encoding='utf-8'))
