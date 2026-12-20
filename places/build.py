@@ -531,7 +531,68 @@ def merge(wdi, osm):
         ents.append(o)
         grid.add(o['lat'], o['lon'], o)
     log('sujungta su esamais', merged, 'is viso', len(ents))
-    return ents
+    return dedupe(ents)
+
+
+def exact_name(s):
+    return re.sub(r'[^a-z0-9]+', ' ', fold(s)).strip()
+
+
+def qnum(o):
+    return int(o['id'][1:]) if re.match(r'^Q[0-9]+$', o['id']) else 10 ** 12
+
+
+def dedupe(ents):
+    groups = {}
+    for o in ents:
+        groups.setdefault(exact_name(o['n']), []).append(o)
+    gone = set()
+    for g in groups.values():
+        if len(g) < 2:
+            continue
+        g.sort(key=qnum)
+        for i, a in enumerate(g):
+            if a['id'] in gone:
+                continue
+            for b in g[i + 1:]:
+                if b['id'] in gone or hav(a['lat'], a['lon'], b['lat'], b['lon']) > 0.3:
+                    continue
+                gone.add(b['id'])
+                ALIAS[b['id']] = a['id']
+                a['t'] = better_type(a['t'], b['t'])
+                for x in b.get('osm', []):
+                    if x not in a.setdefault('osm', []):
+                        a['osm'].append(x)
+                a.setdefault('_tags', {})
+                for k, v in b.get('_tags', {}).items():
+                    a['_tags'].setdefault(k, v)
+                for k, v in b.items():
+                    if k not in a:
+                        a[k] = v
+    log('dubliai sujungti', len(gone))
+    return [o for o in ents if o['id'] not in gone]
+
+
+ALIAS = {}
+
+
+def dedupe_near(ents):
+    first = {}
+    gone = set()
+    for o in ents:
+        k = (exact_name(o['n']), o.get('m', ''), o['t'], (o.get('near') or [''])[0])
+        a = first.get(k)
+        if a and hav(a['lat'], a['lon'], o['lat'], o['lon']) <= 2.0:
+            gone.add(o['id'])
+            ALIAS[o['id']] = a['id']
+            for k2, v in o.items():
+                if k2 not in a:
+                    a[k2] = v
+            continue
+        if not a:
+            first[k] = o
+    log('dubliai salia sujungti', len(gone))
+    return [o for o in ents if o['id'] not in gone]
 
 
 def enrich_tags(o):
@@ -811,6 +872,7 @@ def main():
     log('gyvenvietes atmestos', len(ents) - len(keep))
     ents = keep
     ents.sort(key=lambda o: (-o['score'], o['n']))
+    ents = dedupe_near(ents)
     prev_path = {}
     try:
         pj = json.load(open(os.path.join(D, 'data', 'idx.json'), encoding='utf-8'))
@@ -873,6 +935,25 @@ def main():
             th = re.sub(r'/(\d+)px-', '/500px-', o['img']['u']) if '/thumb/' in o['img']['u'] else o['img']['u']
         idx.append([o['id'], o.get('path', ''), o['n'], o['t'], o['m'], o['lat'], o['lon'], o['score'], pg, th, (o.get('near') or ['', 0])[0], (o.get('near') or ['', 0])[1], o.get('st', ''), o.get('c', ''), o.get('near_t', ''), 1 if o.get('p') else 0, len(o.get('gal') or [])])
         shards.setdefault(o['m'], {})[o['id']] = o
+    try:
+        old_alias = json.load(open(os.path.join(D, 'data', 'aliases.json'), encoding='utf-8'))
+    except Exception:
+        old_alias = {}
+    live = {o['id'] for o in ents}
+    al = {k: v for k, v in old_alias.items() if k not in live}
+    al.update({k: v for k, v in ALIAS.items() if k not in live})
+    w('aliases.json', al)
+    try:
+        old_lm = json.load(open(os.path.join(D, 'data', 'lm.json'), encoding='utf-8'))
+    except Exception:
+        old_lm = {}
+    today = time.strftime('%Y-%m-%d')
+    lm = {}
+    for o in ents:
+        hx = hashlib.md5(json.dumps(o, ensure_ascii=False, sort_keys=True).encode('utf-8')).hexdigest()[:12]
+        pv = old_lm.get(o['id'])
+        lm[o['id']] = pv if pv and pv[0] == hx else [hx, today]
+    w('lm.json', lm)
     w('idx.json', {'at': stats['at'], 'cols': ['id', 'path', 'n', 't', 'm', 'lat', 'lon', 'score', 'page', 'thumb', 'near', 'near_km', 'st', 'c', 'nt', 'q', 'g'], 'rows': idx})
     for m in munis:
         w('m/' + m['slug'] + '.json', shards.get(m['slug'], {}))
