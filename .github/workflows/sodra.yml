@@ -1,0 +1,36 @@
+name: Sodra
+
+on:
+  push:
+    paths:
+      - sodra/build.py
+      - .github/workflows/sodra.yml
+  schedule:
+    - cron: "35 3 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sodra
+  cancel-in-progress: false
+
+jobs:
+  sodra:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Atsisiusti Sodros failus
+        run: python3 -u sodra/build.py
+      - name: Issaugoti
+        if: always()
+        run: |
+          git config user.name "infolaikas-sodra"
+          git config user.email "sodra@users.noreply.github.com"
+          git add -A sodra
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Sodra: duomenys"
+          for i in 1 2 3 4; do git pull --rebase -q && git push -q && exit 0; sleep 7; done
+          exit 1
