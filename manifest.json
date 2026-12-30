@@ -1,176 +1,6 @@
 {
-    "t": 1798563735,
+    "t": 1798650143,
     "leaflets": [
-        {
-            "id": "maxima-7d7d3e20130c9b8a4f19230e05f004a1",
-            "chain": "maxima",
-            "title": "Kalėdų mėnuo",
-            "sig": "ede1d691eba2631d417d3864e4a42121",
-            "ref": "https://www.maxima.lt/leidiniai/kaledu_menuo",
-            "pages": [
-                [
-                    "https://cdn.ipaper.io/iPaper/Papers/58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a/Pages/1/Zoom.jpg?token=HS256-FpiXYarHNOu8Lo7LGYJtOIvZRnoFIKe-_IU2lgZpxUY&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a%2fPages%2f&expires=1798639486"
-                ],
-                [
-                    "https://cdn.ipaper.io/iPaper/Papers/58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a/Pages/2/Zoom.jpg?token=HS256-FpiXYarHNOu8Lo7LGYJtOIvZRnoFIKe-_IU2lgZpxUY&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a%2fPages%2f&expires=1798639486"
-                ],
-                [
-                    "https://cdn.ipaper.io/iPaper/Papers/58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a/Pages/3/Zoom.jpg?token=HS256-FpiXYarHNOu8Lo7LGYJtOIvZRnoFIKe-_IU2lgZpxUY&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a%2fPages%2f&expires=1798639486"
-                ],
-                [
-                    "https://cdn.ipaper.io/iPaper/Papers/58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a/Pages/4/Zoom.jpg?token=HS256-FpiXYarHNOu8Lo7LGYJtOIvZRnoFIKe-_IU2lgZpxUY&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a%2fPages%2f&expires=1798639486"
-                ],
-                [
-                    "https://cdn.ipaper.io/iPaper/Papers/58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a/Pages/5/Zoom.jpg?token=HS256-FpiXYarHNOu8Lo7LGYJtOIvZRnoFIKe-_IU2lgZpxUY&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a%2fPages%2f&expires=1798639486"
-                ],
-                [
-                    "https://cdn.ipaper.io/iPaper/Papers/58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a/Pages/6/Zoom.jpg?token=HS256-FpiXYarHNOu8Lo7LGYJtOIvZRnoFIKe-_IU2lgZpxUY&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a%2fPages%2f&expires=1798639486"
-                ],
-                [
-                    "https://cdn.ipaper.io/iPaper/Papers/58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a/Pages/7/Zoom.jpg?token=HS256-FpiXYarHNOu8Lo7LGYJtOIvZRnoFIKe-_IU2lgZpxUY&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a%2fPages%2f&expires=1798639486"
-                ],
-                [
-                    "https://cdn.ipaper.io/iPaper/Papers/58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a/Pages/8/Zoom.jpg?token=HS256-FpiXYarHNOu8Lo7LGYJtOIvZRnoFIKe-_IU2lgZpxUY&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a%2fPages%2f&expires=1798639486"
-                ],
-                [
-                    "https://cdn.ipaper.io/iPaper/Papers/58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a/Pages/9/Zoom.jpg?token=HS256-FpiXYarHNOu8Lo7LGYJtOIvZRnoFIKe-_IU2lgZpxUY&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a%2fPages%2f&expires=1798639486"
-                ],
-                [
-                    "https://cdn.ipaper.io/iPaper/Papers/58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a/Pages/10/Zoom.jpg?token=HS256-FpiXYarHNOu8Lo7LGYJtOIvZRnoFIKe-_IU2lgZpxUY&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a%2fPages%2f&expires=1798639486"
-                ],
-                [
-                    "https://cdn.ipaper.io/iPaper/Papers/58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a/Pages/11/Zoom.jpg?token=HS256-FpiXYarHNOu8Lo7LGYJtOIvZRnoFIKe-_IU2lgZpxUY&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a%2fPages%2f&expires=1798639486"
-                ],
-                [
-                    "https://cdn.ipaper.io/iPaper/Papers/58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a/Pages/12/Zoom.jpg?token=HS256-FpiXYarHNOu8Lo7LGYJtOIvZRnoFIKe-_IU2lgZpxUY&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a%2fPages%2f&expires=1798639486"
-                ],
-                [
-                    "https://cdn.ipaper.io/iPaper/Papers/58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a/Pages/13/Zoom.jpg?token=HS256-FpiXYarHNOu8Lo7LGYJtOIvZRnoFIKe-_IU2lgZpxUY&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a%2fPages%2f&expires=1798639486"
-                ],
-                [
-                    "https://cdn.ipaper.io/iPaper/Papers/58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a/Pages/14/Zoom.jpg?token=HS256-FpiXYarHNOu8Lo7LGYJtOIvZRnoFIKe-_IU2lgZpxUY&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a%2fPages%2f&expires=1798639486"
-                ],
-                [
-                    "https://cdn.ipaper.io/iPaper/Papers/58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a/Pages/15/Zoom.jpg?token=HS256-FpiXYarHNOu8Lo7LGYJtOIvZRnoFIKe-_IU2lgZpxUY&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a%2fPages%2f&expires=1798639486"
-                ],
-                [
-                    "https://cdn.ipaper.io/iPaper/Papers/58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a/Pages/16/Zoom.jpg?token=HS256-FpiXYarHNOu8Lo7LGYJtOIvZRnoFIKe-_IU2lgZpxUY&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a%2fPages%2f&expires=1798639486"
-                ],
-                [
-                    "https://cdn.ipaper.io/iPaper/Papers/58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a/Pages/17/Zoom.jpg?token=HS256-FpiXYarHNOu8Lo7LGYJtOIvZRnoFIKe-_IU2lgZpxUY&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a%2fPages%2f&expires=1798639486"
-                ],
-                [
-                    "https://cdn.ipaper.io/iPaper/Papers/58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a/Pages/18/Zoom.jpg?token=HS256-FpiXYarHNOu8Lo7LGYJtOIvZRnoFIKe-_IU2lgZpxUY&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a%2fPages%2f&expires=1798639486"
-                ],
-                [
-                    "https://cdn.ipaper.io/iPaper/Papers/58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a/Pages/19/Zoom.jpg?token=HS256-FpiXYarHNOu8Lo7LGYJtOIvZRnoFIKe-_IU2lgZpxUY&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a%2fPages%2f&expires=1798639486"
-                ],
-                [
-                    "https://cdn.ipaper.io/iPaper/Papers/58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a/Pages/20/Zoom.jpg?token=HS256-FpiXYarHNOu8Lo7LGYJtOIvZRnoFIKe-_IU2lgZpxUY&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a%2fPages%2f&expires=1798639486"
-                ],
-                [
-                    "https://cdn.ipaper.io/iPaper/Papers/58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a/Pages/21/Zoom.jpg?token=HS256-FpiXYarHNOu8Lo7LGYJtOIvZRnoFIKe-_IU2lgZpxUY&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a%2fPages%2f&expires=1798639486"
-                ],
-                [
-                    "https://cdn.ipaper.io/iPaper/Papers/58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a/Pages/22/Zoom.jpg?token=HS256-FpiXYarHNOu8Lo7LGYJtOIvZRnoFIKe-_IU2lgZpxUY&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a%2fPages%2f&expires=1798639486"
-                ],
-                [
-                    "https://cdn.ipaper.io/iPaper/Papers/58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a/Pages/23/Zoom.jpg?token=HS256-FpiXYarHNOu8Lo7LGYJtOIvZRnoFIKe-_IU2lgZpxUY&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a%2fPages%2f&expires=1798639486"
-                ],
-                [
-                    "https://cdn.ipaper.io/iPaper/Papers/58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a/Pages/24/Zoom.jpg?token=HS256-FpiXYarHNOu8Lo7LGYJtOIvZRnoFIKe-_IU2lgZpxUY&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a%2fPages%2f&expires=1798639486"
-                ],
-                [
-                    "https://cdn.ipaper.io/iPaper/Papers/58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a/Pages/25/Zoom.jpg?token=HS256-FpiXYarHNOu8Lo7LGYJtOIvZRnoFIKe-_IU2lgZpxUY&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a%2fPages%2f&expires=1798639486"
-                ],
-                [
-                    "https://cdn.ipaper.io/iPaper/Papers/58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a/Pages/26/Zoom.jpg?token=HS256-FpiXYarHNOu8Lo7LGYJtOIvZRnoFIKe-_IU2lgZpxUY&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a%2fPages%2f&expires=1798639486"
-                ],
-                [
-                    "https://cdn.ipaper.io/iPaper/Papers/58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a/Pages/27/Zoom.jpg?token=HS256-FpiXYarHNOu8Lo7LGYJtOIvZRnoFIKe-_IU2lgZpxUY&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a%2fPages%2f&expires=1798639486"
-                ],
-                [
-                    "https://cdn.ipaper.io/iPaper/Papers/58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a/Pages/28/Zoom.jpg?token=HS256-FpiXYarHNOu8Lo7LGYJtOIvZRnoFIKe-_IU2lgZpxUY&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a%2fPages%2f&expires=1798639486"
-                ],
-                [
-                    "https://cdn.ipaper.io/iPaper/Papers/58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a/Pages/29/Zoom.jpg?token=HS256-FpiXYarHNOu8Lo7LGYJtOIvZRnoFIKe-_IU2lgZpxUY&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a%2fPages%2f&expires=1798639486"
-                ],
-                [
-                    "https://cdn.ipaper.io/iPaper/Papers/58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a/Pages/30/Zoom.jpg?token=HS256-FpiXYarHNOu8Lo7LGYJtOIvZRnoFIKe-_IU2lgZpxUY&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a%2fPages%2f&expires=1798639486"
-                ],
-                [
-                    "https://cdn.ipaper.io/iPaper/Papers/58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a/Pages/31/Zoom.jpg?token=HS256-FpiXYarHNOu8Lo7LGYJtOIvZRnoFIKe-_IU2lgZpxUY&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a%2fPages%2f&expires=1798639486"
-                ],
-                [
-                    "https://cdn.ipaper.io/iPaper/Papers/58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a/Pages/32/Zoom.jpg?token=HS256-FpiXYarHNOu8Lo7LGYJtOIvZRnoFIKe-_IU2lgZpxUY&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a%2fPages%2f&expires=1798639486"
-                ],
-                [
-                    "https://cdn.ipaper.io/iPaper/Papers/58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a/Pages/33/Zoom.jpg?token=HS256-FpiXYarHNOu8Lo7LGYJtOIvZRnoFIKe-_IU2lgZpxUY&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a%2fPages%2f&expires=1798639486"
-                ],
-                [
-                    "https://cdn.ipaper.io/iPaper/Papers/58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a/Pages/34/Zoom.jpg?token=HS256-FpiXYarHNOu8Lo7LGYJtOIvZRnoFIKe-_IU2lgZpxUY&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a%2fPages%2f&expires=1798639486"
-                ],
-                [
-                    "https://cdn.ipaper.io/iPaper/Papers/58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a/Pages/35/Zoom.jpg?token=HS256-FpiXYarHNOu8Lo7LGYJtOIvZRnoFIKe-_IU2lgZpxUY&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a%2fPages%2f&expires=1798639486"
-                ],
-                [
-                    "https://cdn.ipaper.io/iPaper/Papers/58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a/Pages/36/Zoom.jpg?token=HS256-FpiXYarHNOu8Lo7LGYJtOIvZRnoFIKe-_IU2lgZpxUY&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a%2fPages%2f&expires=1798639486"
-                ],
-                [
-                    "https://cdn.ipaper.io/iPaper/Papers/58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a/Pages/37/Zoom.jpg?token=HS256-FpiXYarHNOu8Lo7LGYJtOIvZRnoFIKe-_IU2lgZpxUY&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a%2fPages%2f&expires=1798639486"
-                ],
-                [
-                    "https://cdn.ipaper.io/iPaper/Papers/58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a/Pages/38/Zoom.jpg?token=HS256-FpiXYarHNOu8Lo7LGYJtOIvZRnoFIKe-_IU2lgZpxUY&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a%2fPages%2f&expires=1798639486"
-                ],
-                [
-                    "https://cdn.ipaper.io/iPaper/Papers/58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a/Pages/39/Zoom.jpg?token=HS256-FpiXYarHNOu8Lo7LGYJtOIvZRnoFIKe-_IU2lgZpxUY&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a%2fPages%2f&expires=1798639486"
-                ],
-                [
-                    "https://cdn.ipaper.io/iPaper/Papers/58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a/Pages/40/Zoom.jpg?token=HS256-FpiXYarHNOu8Lo7LGYJtOIvZRnoFIKe-_IU2lgZpxUY&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a%2fPages%2f&expires=1798639486"
-                ],
-                [
-                    "https://cdn.ipaper.io/iPaper/Papers/58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a/Pages/41/Zoom.jpg?token=HS256-FpiXYarHNOu8Lo7LGYJtOIvZRnoFIKe-_IU2lgZpxUY&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a%2fPages%2f&expires=1798639486"
-                ],
-                [
-                    "https://cdn.ipaper.io/iPaper/Papers/58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a/Pages/42/Zoom.jpg?token=HS256-FpiXYarHNOu8Lo7LGYJtOIvZRnoFIKe-_IU2lgZpxUY&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a%2fPages%2f&expires=1798639486"
-                ],
-                [
-                    "https://cdn.ipaper.io/iPaper/Papers/58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a/Pages/43/Zoom.jpg?token=HS256-FpiXYarHNOu8Lo7LGYJtOIvZRnoFIKe-_IU2lgZpxUY&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a%2fPages%2f&expires=1798639486"
-                ],
-                [
-                    "https://cdn.ipaper.io/iPaper/Papers/58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a/Pages/44/Zoom.jpg?token=HS256-FpiXYarHNOu8Lo7LGYJtOIvZRnoFIKe-_IU2lgZpxUY&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a%2fPages%2f&expires=1798639486"
-                ],
-                [
-                    "https://cdn.ipaper.io/iPaper/Papers/58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a/Pages/45/Zoom.jpg?token=HS256-FpiXYarHNOu8Lo7LGYJtOIvZRnoFIKe-_IU2lgZpxUY&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a%2fPages%2f&expires=1798639486"
-                ],
-                [
-                    "https://cdn.ipaper.io/iPaper/Papers/58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a/Pages/46/Zoom.jpg?token=HS256-FpiXYarHNOu8Lo7LGYJtOIvZRnoFIKe-_IU2lgZpxUY&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a%2fPages%2f&expires=1798639486"
-                ],
-                [
-                    "https://cdn.ipaper.io/iPaper/Papers/58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a/Pages/47/Zoom.jpg?token=HS256-FpiXYarHNOu8Lo7LGYJtOIvZRnoFIKe-_IU2lgZpxUY&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a%2fPages%2f&expires=1798639486"
-                ],
-                [
-                    "https://cdn.ipaper.io/iPaper/Papers/58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a/Pages/48/Zoom.jpg?token=HS256-FpiXYarHNOu8Lo7LGYJtOIvZRnoFIKe-_IU2lgZpxUY&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a%2fPages%2f&expires=1798639486"
-                ],
-                [
-                    "https://cdn.ipaper.io/iPaper/Papers/58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a/Pages/49/Zoom.jpg?token=HS256-FpiXYarHNOu8Lo7LGYJtOIvZRnoFIKe-_IU2lgZpxUY&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a%2fPages%2f&expires=1798639486"
-                ],
-                [
-                    "https://cdn.ipaper.io/iPaper/Papers/58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a/Pages/50/Zoom.jpg?token=HS256-FpiXYarHNOu8Lo7LGYJtOIvZRnoFIKe-_IU2lgZpxUY&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a%2fPages%2f&expires=1798639486"
-                ],
-                [
-                    "https://cdn.ipaper.io/iPaper/Papers/58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a/Pages/51/Zoom.jpg?token=HS256-FpiXYarHNOu8Lo7LGYJtOIvZRnoFIKe-_IU2lgZpxUY&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a%2fPages%2f&expires=1798639486"
-                ],
-                [
-                    "https://cdn.ipaper.io/iPaper/Papers/58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a/Pages/52/Zoom.jpg?token=HS256-FpiXYarHNOu8Lo7LGYJtOIvZRnoFIKe-_IU2lgZpxUY&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a%2fPages%2f&expires=1798639486"
-                ],
-                [
-                    "https://cdn.ipaper.io/iPaper/Papers/58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a/Pages/53/Zoom.jpg?token=HS256-FpiXYarHNOu8Lo7LGYJtOIvZRnoFIKe-_IU2lgZpxUY&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f58f1c8ca-226a-4a46-9ff4-7ef2f5c8155a%2fPages%2f&expires=1798639486"
-                ]
-            ],
-            "pdf": "",
-            "flip": ""
-        },
         {
             "id": "lidl-ab0fef8a2c857e38155de503bb72cc40",
             "chain": "lidl",
@@ -521,187 +351,187 @@
             "ref": "https://iki.lt/leidiniai/",
             "pages": [
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_1.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_1.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_2.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_2.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_3.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_3.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_4.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_4.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_5.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_5.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_6.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_6.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_7.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_7.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_8.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_8.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_9.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_9.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_10.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_10.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_11.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_11.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_12.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_12.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_13.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_13.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_14.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_14.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_15.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_15.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_16.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_16.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_17.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_17.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_18.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_18.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_19.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_19.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_20.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_20.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_21.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_21.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_22.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_22.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_23.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_23.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_24.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_24.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_25.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_25.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_26.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_26.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_27.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_27.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_28.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_28.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_29.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_29.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_30.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_30.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_31.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_31.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_32.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_32.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_33.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_33.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_34.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_34.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_35.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_35.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_36.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_36.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_37.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_37.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_38.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_38.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_39.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_39.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_40.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_40.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_41.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_41.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_42.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_42.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_43.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_43.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_44.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_44.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_45.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_45.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_46.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_46.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_47.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_47.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_48.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_48.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_49.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_49.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_50.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_50.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_51.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_51.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_52.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_52.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_53.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_53.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_54.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_54.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_55.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_55.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_56.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_56.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_57.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_57.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_58.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_58.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_59.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_59.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_60.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_60.jpg"
                 ],
                 [
-                    "https://image.isu.pub/261228143446-edf4b8054c561f088e64ff508ada1c9e/jpg/page_61.jpg"
+                    "https://image.isu.pub/261230071931-b1c9e4df87c8740679b69d312955beb5/jpg/page_61.jpg"
                 ]
             ],
             "pdf": "",
@@ -715,100 +545,100 @@
             "ref": "https://leidiniai.rimi.lt/2026/weekly/rimi-savaitinis-leidinys-nr-52-53-20261229-20270104/",
             "pages": [
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/1/Zoom.jpg?token=HS256-LFCi-uXwyCrBRsXW1JZ0r_hb1GLpo52yIIOnV1A1Hzo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798635851"
+                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/1/Zoom.jpg?token=HS256-7ORr9IU41tRxVgSGiPwE7Tr6uHAgG9Z8vNf1n_nVoj8&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798719609"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/2/Zoom.jpg?token=HS256-LFCi-uXwyCrBRsXW1JZ0r_hb1GLpo52yIIOnV1A1Hzo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798635851"
+                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/2/Zoom.jpg?token=HS256-7ORr9IU41tRxVgSGiPwE7Tr6uHAgG9Z8vNf1n_nVoj8&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798719609"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/3/Zoom.jpg?token=HS256-LFCi-uXwyCrBRsXW1JZ0r_hb1GLpo52yIIOnV1A1Hzo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798635851"
+                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/3/Zoom.jpg?token=HS256-7ORr9IU41tRxVgSGiPwE7Tr6uHAgG9Z8vNf1n_nVoj8&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798719609"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/4/Zoom.jpg?token=HS256-LFCi-uXwyCrBRsXW1JZ0r_hb1GLpo52yIIOnV1A1Hzo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798635851"
+                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/4/Zoom.jpg?token=HS256-7ORr9IU41tRxVgSGiPwE7Tr6uHAgG9Z8vNf1n_nVoj8&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798719609"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/5/Zoom.jpg?token=HS256-LFCi-uXwyCrBRsXW1JZ0r_hb1GLpo52yIIOnV1A1Hzo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798635851"
+                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/5/Zoom.jpg?token=HS256-7ORr9IU41tRxVgSGiPwE7Tr6uHAgG9Z8vNf1n_nVoj8&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798719609"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/6/Zoom.jpg?token=HS256-LFCi-uXwyCrBRsXW1JZ0r_hb1GLpo52yIIOnV1A1Hzo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798635851"
+                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/6/Zoom.jpg?token=HS256-7ORr9IU41tRxVgSGiPwE7Tr6uHAgG9Z8vNf1n_nVoj8&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798719609"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/7/Zoom.jpg?token=HS256-LFCi-uXwyCrBRsXW1JZ0r_hb1GLpo52yIIOnV1A1Hzo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798635851"
+                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/7/Zoom.jpg?token=HS256-7ORr9IU41tRxVgSGiPwE7Tr6uHAgG9Z8vNf1n_nVoj8&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798719609"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/8/Zoom.jpg?token=HS256-LFCi-uXwyCrBRsXW1JZ0r_hb1GLpo52yIIOnV1A1Hzo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798635851"
+                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/8/Zoom.jpg?token=HS256-7ORr9IU41tRxVgSGiPwE7Tr6uHAgG9Z8vNf1n_nVoj8&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798719609"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/9/Zoom.jpg?token=HS256-LFCi-uXwyCrBRsXW1JZ0r_hb1GLpo52yIIOnV1A1Hzo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798635851"
+                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/9/Zoom.jpg?token=HS256-7ORr9IU41tRxVgSGiPwE7Tr6uHAgG9Z8vNf1n_nVoj8&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798719609"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/10/Zoom.jpg?token=HS256-LFCi-uXwyCrBRsXW1JZ0r_hb1GLpo52yIIOnV1A1Hzo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798635851"
+                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/10/Zoom.jpg?token=HS256-7ORr9IU41tRxVgSGiPwE7Tr6uHAgG9Z8vNf1n_nVoj8&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798719609"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/11/Zoom.jpg?token=HS256-LFCi-uXwyCrBRsXW1JZ0r_hb1GLpo52yIIOnV1A1Hzo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798635851"
+                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/11/Zoom.jpg?token=HS256-7ORr9IU41tRxVgSGiPwE7Tr6uHAgG9Z8vNf1n_nVoj8&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798719609"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/12/Zoom.jpg?token=HS256-LFCi-uXwyCrBRsXW1JZ0r_hb1GLpo52yIIOnV1A1Hzo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798635851"
+                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/12/Zoom.jpg?token=HS256-7ORr9IU41tRxVgSGiPwE7Tr6uHAgG9Z8vNf1n_nVoj8&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798719609"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/13/Zoom.jpg?token=HS256-LFCi-uXwyCrBRsXW1JZ0r_hb1GLpo52yIIOnV1A1Hzo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798635851"
+                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/13/Zoom.jpg?token=HS256-7ORr9IU41tRxVgSGiPwE7Tr6uHAgG9Z8vNf1n_nVoj8&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798719609"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/14/Zoom.jpg?token=HS256-LFCi-uXwyCrBRsXW1JZ0r_hb1GLpo52yIIOnV1A1Hzo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798635851"
+                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/14/Zoom.jpg?token=HS256-7ORr9IU41tRxVgSGiPwE7Tr6uHAgG9Z8vNf1n_nVoj8&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798719609"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/15/Zoom.jpg?token=HS256-LFCi-uXwyCrBRsXW1JZ0r_hb1GLpo52yIIOnV1A1Hzo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798635851"
+                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/15/Zoom.jpg?token=HS256-7ORr9IU41tRxVgSGiPwE7Tr6uHAgG9Z8vNf1n_nVoj8&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798719609"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/16/Zoom.jpg?token=HS256-LFCi-uXwyCrBRsXW1JZ0r_hb1GLpo52yIIOnV1A1Hzo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798635851"
+                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/16/Zoom.jpg?token=HS256-7ORr9IU41tRxVgSGiPwE7Tr6uHAgG9Z8vNf1n_nVoj8&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798719609"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/17/Zoom.jpg?token=HS256-LFCi-uXwyCrBRsXW1JZ0r_hb1GLpo52yIIOnV1A1Hzo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798635851"
+                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/17/Zoom.jpg?token=HS256-7ORr9IU41tRxVgSGiPwE7Tr6uHAgG9Z8vNf1n_nVoj8&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798719609"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/18/Zoom.jpg?token=HS256-LFCi-uXwyCrBRsXW1JZ0r_hb1GLpo52yIIOnV1A1Hzo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798635851"
+                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/18/Zoom.jpg?token=HS256-7ORr9IU41tRxVgSGiPwE7Tr6uHAgG9Z8vNf1n_nVoj8&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798719609"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/19/Zoom.jpg?token=HS256-LFCi-uXwyCrBRsXW1JZ0r_hb1GLpo52yIIOnV1A1Hzo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798635851"
+                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/19/Zoom.jpg?token=HS256-7ORr9IU41tRxVgSGiPwE7Tr6uHAgG9Z8vNf1n_nVoj8&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798719609"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/20/Zoom.jpg?token=HS256-LFCi-uXwyCrBRsXW1JZ0r_hb1GLpo52yIIOnV1A1Hzo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798635851"
+                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/20/Zoom.jpg?token=HS256-7ORr9IU41tRxVgSGiPwE7Tr6uHAgG9Z8vNf1n_nVoj8&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798719609"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/21/Zoom.jpg?token=HS256-LFCi-uXwyCrBRsXW1JZ0r_hb1GLpo52yIIOnV1A1Hzo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798635851"
+                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/21/Zoom.jpg?token=HS256-7ORr9IU41tRxVgSGiPwE7Tr6uHAgG9Z8vNf1n_nVoj8&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798719609"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/22/Zoom.jpg?token=HS256-LFCi-uXwyCrBRsXW1JZ0r_hb1GLpo52yIIOnV1A1Hzo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798635851"
+                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/22/Zoom.jpg?token=HS256-7ORr9IU41tRxVgSGiPwE7Tr6uHAgG9Z8vNf1n_nVoj8&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798719609"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/23/Zoom.jpg?token=HS256-LFCi-uXwyCrBRsXW1JZ0r_hb1GLpo52yIIOnV1A1Hzo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798635851"
+                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/23/Zoom.jpg?token=HS256-7ORr9IU41tRxVgSGiPwE7Tr6uHAgG9Z8vNf1n_nVoj8&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798719609"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/24/Zoom.jpg?token=HS256-LFCi-uXwyCrBRsXW1JZ0r_hb1GLpo52yIIOnV1A1Hzo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798635851"
+                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/24/Zoom.jpg?token=HS256-7ORr9IU41tRxVgSGiPwE7Tr6uHAgG9Z8vNf1n_nVoj8&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798719609"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/25/Zoom.jpg?token=HS256-LFCi-uXwyCrBRsXW1JZ0r_hb1GLpo52yIIOnV1A1Hzo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798635851"
+                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/25/Zoom.jpg?token=HS256-7ORr9IU41tRxVgSGiPwE7Tr6uHAgG9Z8vNf1n_nVoj8&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798719609"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/26/Zoom.jpg?token=HS256-LFCi-uXwyCrBRsXW1JZ0r_hb1GLpo52yIIOnV1A1Hzo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798635851"
+                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/26/Zoom.jpg?token=HS256-7ORr9IU41tRxVgSGiPwE7Tr6uHAgG9Z8vNf1n_nVoj8&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798719609"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/27/Zoom.jpg?token=HS256-LFCi-uXwyCrBRsXW1JZ0r_hb1GLpo52yIIOnV1A1Hzo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798635851"
+                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/27/Zoom.jpg?token=HS256-7ORr9IU41tRxVgSGiPwE7Tr6uHAgG9Z8vNf1n_nVoj8&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798719609"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/28/Zoom.jpg?token=HS256-LFCi-uXwyCrBRsXW1JZ0r_hb1GLpo52yIIOnV1A1Hzo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798635851"
+                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/28/Zoom.jpg?token=HS256-7ORr9IU41tRxVgSGiPwE7Tr6uHAgG9Z8vNf1n_nVoj8&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798719609"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/29/Zoom.jpg?token=HS256-LFCi-uXwyCrBRsXW1JZ0r_hb1GLpo52yIIOnV1A1Hzo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798635851"
+                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/29/Zoom.jpg?token=HS256-7ORr9IU41tRxVgSGiPwE7Tr6uHAgG9Z8vNf1n_nVoj8&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798719609"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/30/Zoom.jpg?token=HS256-LFCi-uXwyCrBRsXW1JZ0r_hb1GLpo52yIIOnV1A1Hzo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798635851"
+                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/30/Zoom.jpg?token=HS256-7ORr9IU41tRxVgSGiPwE7Tr6uHAgG9Z8vNf1n_nVoj8&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798719609"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/31/Zoom.jpg?token=HS256-LFCi-uXwyCrBRsXW1JZ0r_hb1GLpo52yIIOnV1A1Hzo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798635851"
+                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/31/Zoom.jpg?token=HS256-7ORr9IU41tRxVgSGiPwE7Tr6uHAgG9Z8vNf1n_nVoj8&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798719609"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/32/Zoom.jpg?token=HS256-LFCi-uXwyCrBRsXW1JZ0r_hb1GLpo52yIIOnV1A1Hzo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798635851"
+                    "https://cdn.ipaper.io/iPaper/Papers/fc93b448-1663-4d20-a6e3-84d6d6df7ea7/Pages/32/Zoom.jpg?token=HS256-7ORr9IU41tRxVgSGiPwE7Tr6uHAgG9Z8vNf1n_nVoj8&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2ffc93b448-1663-4d20-a6e3-84d6d6df7ea7%2fPages%2f&expires=1798719609"
                 ]
             ],
             "pdf": "",
@@ -822,202 +652,202 @@
             "ref": "https://leidiniai.rimi.lt/2026/other/rimi-aso-ziema-2026/",
             "pages": [
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/1/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/1/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/2/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/2/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/3/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/3/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/4/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/4/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/5/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/5/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/6/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/6/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/7/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/7/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/8/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/8/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/9/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/9/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/10/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/10/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/11/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/11/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/12/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/12/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/13/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/13/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/14/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/14/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/15/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/15/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/16/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/16/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/17/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/17/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/18/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/18/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/19/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/19/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/20/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/20/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/21/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/21/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/22/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/22/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/23/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/23/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/24/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/24/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/25/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/25/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/26/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/26/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/27/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/27/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/28/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/28/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/29/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/29/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/30/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/30/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/31/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/31/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/32/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/32/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/33/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/33/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/34/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/34/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/35/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/35/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/36/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/36/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/37/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/37/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/38/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/38/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/39/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/39/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/40/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/40/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/41/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/41/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/42/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/42/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/43/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/43/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/44/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/44/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/45/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/45/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/46/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/46/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/47/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/47/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/48/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/48/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/49/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/49/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/50/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/50/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/51/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/51/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/52/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/52/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/53/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/53/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/54/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/54/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/55/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/55/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/56/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/56/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/57/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/57/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/58/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/58/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/59/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/59/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/60/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/60/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/61/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/61/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/62/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/62/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/63/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/63/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/64/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/64/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/65/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/65/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/66/Zoom.jpg?token=HS256-uAN1w-j14zR26IaNnqoSxrQ6uTUPnNUabMDXLo5WhKE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798636889"
+                    "https://cdn.ipaper.io/iPaper/Papers/bb558dcd-24a0-4a81-af24-f4f965b576d4/Pages/66/Zoom.jpg?token=HS256-CUZBgAe3rjh2CD25F3t4DVMg_9B6Ip09XKr7yyL9WRE&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2fbb558dcd-24a0-4a81-af24-f4f965b576d4%2fPages%2f&expires=1798720189"
                 ]
             ],
             "pdf": "",
@@ -1031,130 +861,130 @@
             "ref": "https://leidiniai.rimi.lt/2026/other/rimi-christmas-2026-lt/",
             "pages": [
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/1/Zoom.jpg?token=HS256-gJjJ8ISVglD8wZWPGSnlQo2KvqiMksYYXWQT01ZlbWo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798638191"
+                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/1/Zoom.jpg?token=HS256-nBi2dGp_ulSDfA6CmIbDxOTWwyxA-2AQuQmQbqcy_1g&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798722069"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/2/Zoom.jpg?token=HS256-gJjJ8ISVglD8wZWPGSnlQo2KvqiMksYYXWQT01ZlbWo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798638191"
+                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/2/Zoom.jpg?token=HS256-nBi2dGp_ulSDfA6CmIbDxOTWwyxA-2AQuQmQbqcy_1g&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798722069"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/3/Zoom.jpg?token=HS256-gJjJ8ISVglD8wZWPGSnlQo2KvqiMksYYXWQT01ZlbWo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798638191"
+                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/3/Zoom.jpg?token=HS256-nBi2dGp_ulSDfA6CmIbDxOTWwyxA-2AQuQmQbqcy_1g&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798722069"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/4/Zoom.jpg?token=HS256-gJjJ8ISVglD8wZWPGSnlQo2KvqiMksYYXWQT01ZlbWo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798638191"
+                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/4/Zoom.jpg?token=HS256-nBi2dGp_ulSDfA6CmIbDxOTWwyxA-2AQuQmQbqcy_1g&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798722069"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/5/Zoom.jpg?token=HS256-gJjJ8ISVglD8wZWPGSnlQo2KvqiMksYYXWQT01ZlbWo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798638191"
+                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/5/Zoom.jpg?token=HS256-nBi2dGp_ulSDfA6CmIbDxOTWwyxA-2AQuQmQbqcy_1g&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798722069"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/6/Zoom.jpg?token=HS256-gJjJ8ISVglD8wZWPGSnlQo2KvqiMksYYXWQT01ZlbWo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798638191"
+                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/6/Zoom.jpg?token=HS256-nBi2dGp_ulSDfA6CmIbDxOTWwyxA-2AQuQmQbqcy_1g&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798722069"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/7/Zoom.jpg?token=HS256-gJjJ8ISVglD8wZWPGSnlQo2KvqiMksYYXWQT01ZlbWo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798638191"
+                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/7/Zoom.jpg?token=HS256-nBi2dGp_ulSDfA6CmIbDxOTWwyxA-2AQuQmQbqcy_1g&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798722069"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/8/Zoom.jpg?token=HS256-gJjJ8ISVglD8wZWPGSnlQo2KvqiMksYYXWQT01ZlbWo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798638191"
+                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/8/Zoom.jpg?token=HS256-nBi2dGp_ulSDfA6CmIbDxOTWwyxA-2AQuQmQbqcy_1g&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798722069"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/9/Zoom.jpg?token=HS256-gJjJ8ISVglD8wZWPGSnlQo2KvqiMksYYXWQT01ZlbWo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798638191"
+                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/9/Zoom.jpg?token=HS256-nBi2dGp_ulSDfA6CmIbDxOTWwyxA-2AQuQmQbqcy_1g&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798722069"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/10/Zoom.jpg?token=HS256-gJjJ8ISVglD8wZWPGSnlQo2KvqiMksYYXWQT01ZlbWo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798638191"
+                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/10/Zoom.jpg?token=HS256-nBi2dGp_ulSDfA6CmIbDxOTWwyxA-2AQuQmQbqcy_1g&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798722069"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/11/Zoom.jpg?token=HS256-gJjJ8ISVglD8wZWPGSnlQo2KvqiMksYYXWQT01ZlbWo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798638191"
+                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/11/Zoom.jpg?token=HS256-nBi2dGp_ulSDfA6CmIbDxOTWwyxA-2AQuQmQbqcy_1g&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798722069"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/12/Zoom.jpg?token=HS256-gJjJ8ISVglD8wZWPGSnlQo2KvqiMksYYXWQT01ZlbWo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798638191"
+                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/12/Zoom.jpg?token=HS256-nBi2dGp_ulSDfA6CmIbDxOTWwyxA-2AQuQmQbqcy_1g&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798722069"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/13/Zoom.jpg?token=HS256-gJjJ8ISVglD8wZWPGSnlQo2KvqiMksYYXWQT01ZlbWo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798638191"
+                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/13/Zoom.jpg?token=HS256-nBi2dGp_ulSDfA6CmIbDxOTWwyxA-2AQuQmQbqcy_1g&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798722069"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/14/Zoom.jpg?token=HS256-gJjJ8ISVglD8wZWPGSnlQo2KvqiMksYYXWQT01ZlbWo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798638191"
+                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/14/Zoom.jpg?token=HS256-nBi2dGp_ulSDfA6CmIbDxOTWwyxA-2AQuQmQbqcy_1g&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798722069"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/15/Zoom.jpg?token=HS256-gJjJ8ISVglD8wZWPGSnlQo2KvqiMksYYXWQT01ZlbWo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798638191"
+                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/15/Zoom.jpg?token=HS256-nBi2dGp_ulSDfA6CmIbDxOTWwyxA-2AQuQmQbqcy_1g&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798722069"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/16/Zoom.jpg?token=HS256-gJjJ8ISVglD8wZWPGSnlQo2KvqiMksYYXWQT01ZlbWo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798638191"
+                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/16/Zoom.jpg?token=HS256-nBi2dGp_ulSDfA6CmIbDxOTWwyxA-2AQuQmQbqcy_1g&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798722069"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/17/Zoom.jpg?token=HS256-gJjJ8ISVglD8wZWPGSnlQo2KvqiMksYYXWQT01ZlbWo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798638191"
+                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/17/Zoom.jpg?token=HS256-nBi2dGp_ulSDfA6CmIbDxOTWwyxA-2AQuQmQbqcy_1g&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798722069"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/18/Zoom.jpg?token=HS256-gJjJ8ISVglD8wZWPGSnlQo2KvqiMksYYXWQT01ZlbWo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798638191"
+                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/18/Zoom.jpg?token=HS256-nBi2dGp_ulSDfA6CmIbDxOTWwyxA-2AQuQmQbqcy_1g&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798722069"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/19/Zoom.jpg?token=HS256-gJjJ8ISVglD8wZWPGSnlQo2KvqiMksYYXWQT01ZlbWo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798638191"
+                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/19/Zoom.jpg?token=HS256-nBi2dGp_ulSDfA6CmIbDxOTWwyxA-2AQuQmQbqcy_1g&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798722069"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/20/Zoom.jpg?token=HS256-gJjJ8ISVglD8wZWPGSnlQo2KvqiMksYYXWQT01ZlbWo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798638191"
+                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/20/Zoom.jpg?token=HS256-nBi2dGp_ulSDfA6CmIbDxOTWwyxA-2AQuQmQbqcy_1g&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798722069"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/21/Zoom.jpg?token=HS256-gJjJ8ISVglD8wZWPGSnlQo2KvqiMksYYXWQT01ZlbWo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798638191"
+                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/21/Zoom.jpg?token=HS256-nBi2dGp_ulSDfA6CmIbDxOTWwyxA-2AQuQmQbqcy_1g&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798722069"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/22/Zoom.jpg?token=HS256-gJjJ8ISVglD8wZWPGSnlQo2KvqiMksYYXWQT01ZlbWo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798638191"
+                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/22/Zoom.jpg?token=HS256-nBi2dGp_ulSDfA6CmIbDxOTWwyxA-2AQuQmQbqcy_1g&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798722069"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/23/Zoom.jpg?token=HS256-gJjJ8ISVglD8wZWPGSnlQo2KvqiMksYYXWQT01ZlbWo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798638191"
+                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/23/Zoom.jpg?token=HS256-nBi2dGp_ulSDfA6CmIbDxOTWwyxA-2AQuQmQbqcy_1g&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798722069"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/24/Zoom.jpg?token=HS256-gJjJ8ISVglD8wZWPGSnlQo2KvqiMksYYXWQT01ZlbWo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798638191"
+                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/24/Zoom.jpg?token=HS256-nBi2dGp_ulSDfA6CmIbDxOTWwyxA-2AQuQmQbqcy_1g&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798722069"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/25/Zoom.jpg?token=HS256-gJjJ8ISVglD8wZWPGSnlQo2KvqiMksYYXWQT01ZlbWo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798638191"
+                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/25/Zoom.jpg?token=HS256-nBi2dGp_ulSDfA6CmIbDxOTWwyxA-2AQuQmQbqcy_1g&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798722069"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/26/Zoom.jpg?token=HS256-gJjJ8ISVglD8wZWPGSnlQo2KvqiMksYYXWQT01ZlbWo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798638191"
+                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/26/Zoom.jpg?token=HS256-nBi2dGp_ulSDfA6CmIbDxOTWwyxA-2AQuQmQbqcy_1g&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798722069"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/27/Zoom.jpg?token=HS256-gJjJ8ISVglD8wZWPGSnlQo2KvqiMksYYXWQT01ZlbWo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798638191"
+                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/27/Zoom.jpg?token=HS256-nBi2dGp_ulSDfA6CmIbDxOTWwyxA-2AQuQmQbqcy_1g&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798722069"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/28/Zoom.jpg?token=HS256-gJjJ8ISVglD8wZWPGSnlQo2KvqiMksYYXWQT01ZlbWo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798638191"
+                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/28/Zoom.jpg?token=HS256-nBi2dGp_ulSDfA6CmIbDxOTWwyxA-2AQuQmQbqcy_1g&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798722069"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/29/Zoom.jpg?token=HS256-gJjJ8ISVglD8wZWPGSnlQo2KvqiMksYYXWQT01ZlbWo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798638191"
+                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/29/Zoom.jpg?token=HS256-nBi2dGp_ulSDfA6CmIbDxOTWwyxA-2AQuQmQbqcy_1g&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798722069"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/30/Zoom.jpg?token=HS256-gJjJ8ISVglD8wZWPGSnlQo2KvqiMksYYXWQT01ZlbWo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798638191"
+                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/30/Zoom.jpg?token=HS256-nBi2dGp_ulSDfA6CmIbDxOTWwyxA-2AQuQmQbqcy_1g&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798722069"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/31/Zoom.jpg?token=HS256-gJjJ8ISVglD8wZWPGSnlQo2KvqiMksYYXWQT01ZlbWo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798638191"
+                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/31/Zoom.jpg?token=HS256-nBi2dGp_ulSDfA6CmIbDxOTWwyxA-2AQuQmQbqcy_1g&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798722069"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/32/Zoom.jpg?token=HS256-gJjJ8ISVglD8wZWPGSnlQo2KvqiMksYYXWQT01ZlbWo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798638191"
+                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/32/Zoom.jpg?token=HS256-nBi2dGp_ulSDfA6CmIbDxOTWwyxA-2AQuQmQbqcy_1g&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798722069"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/33/Zoom.jpg?token=HS256-gJjJ8ISVglD8wZWPGSnlQo2KvqiMksYYXWQT01ZlbWo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798638191"
+                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/33/Zoom.jpg?token=HS256-nBi2dGp_ulSDfA6CmIbDxOTWwyxA-2AQuQmQbqcy_1g&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798722069"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/34/Zoom.jpg?token=HS256-gJjJ8ISVglD8wZWPGSnlQo2KvqiMksYYXWQT01ZlbWo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798638191"
+                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/34/Zoom.jpg?token=HS256-nBi2dGp_ulSDfA6CmIbDxOTWwyxA-2AQuQmQbqcy_1g&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798722069"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/35/Zoom.jpg?token=HS256-gJjJ8ISVglD8wZWPGSnlQo2KvqiMksYYXWQT01ZlbWo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798638191"
+                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/35/Zoom.jpg?token=HS256-nBi2dGp_ulSDfA6CmIbDxOTWwyxA-2AQuQmQbqcy_1g&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798722069"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/36/Zoom.jpg?token=HS256-gJjJ8ISVglD8wZWPGSnlQo2KvqiMksYYXWQT01ZlbWo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798638191"
+                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/36/Zoom.jpg?token=HS256-nBi2dGp_ulSDfA6CmIbDxOTWwyxA-2AQuQmQbqcy_1g&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798722069"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/37/Zoom.jpg?token=HS256-gJjJ8ISVglD8wZWPGSnlQo2KvqiMksYYXWQT01ZlbWo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798638191"
+                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/37/Zoom.jpg?token=HS256-nBi2dGp_ulSDfA6CmIbDxOTWwyxA-2AQuQmQbqcy_1g&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798722069"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/38/Zoom.jpg?token=HS256-gJjJ8ISVglD8wZWPGSnlQo2KvqiMksYYXWQT01ZlbWo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798638191"
+                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/38/Zoom.jpg?token=HS256-nBi2dGp_ulSDfA6CmIbDxOTWwyxA-2AQuQmQbqcy_1g&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798722069"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/39/Zoom.jpg?token=HS256-gJjJ8ISVglD8wZWPGSnlQo2KvqiMksYYXWQT01ZlbWo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798638191"
+                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/39/Zoom.jpg?token=HS256-nBi2dGp_ulSDfA6CmIbDxOTWwyxA-2AQuQmQbqcy_1g&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798722069"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/40/Zoom.jpg?token=HS256-gJjJ8ISVglD8wZWPGSnlQo2KvqiMksYYXWQT01ZlbWo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798638191"
+                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/40/Zoom.jpg?token=HS256-nBi2dGp_ulSDfA6CmIbDxOTWwyxA-2AQuQmQbqcy_1g&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798722069"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/41/Zoom.jpg?token=HS256-gJjJ8ISVglD8wZWPGSnlQo2KvqiMksYYXWQT01ZlbWo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798638191"
+                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/41/Zoom.jpg?token=HS256-nBi2dGp_ulSDfA6CmIbDxOTWwyxA-2AQuQmQbqcy_1g&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798722069"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/42/Zoom.jpg?token=HS256-gJjJ8ISVglD8wZWPGSnlQo2KvqiMksYYXWQT01ZlbWo&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798638191"
+                    "https://cdn.ipaper.io/iPaper/Papers/8057f68a-8e29-42c4-883a-e6ce67d05a02/Pages/42/Zoom.jpg?token=HS256-nBi2dGp_ulSDfA6CmIbDxOTWwyxA-2AQuQmQbqcy_1g&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f8057f68a-8e29-42c4-883a-e6ce67d05a02%2fPages%2f&expires=1798722069"
                 ]
             ],
             "pdf": "",
@@ -1168,88 +998,88 @@
             "ref": "https://leidiniai.rimi.lt/2026/other/grozio-prekiu-katalogas-nr-12/",
             "pages": [
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/1/Zoom.jpg?token=HS256-xwc832oTc7O181uUKZ5dO20eG0ZiZCvwpbP1s87-Fmg&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798639580"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/1/Zoom.jpg?token=HS256-WxsBTrZ5dFoCOBe0HJdK3E4iIv5JQaNHMxLkF0oZ9kw&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798722550"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/2/Zoom.jpg?token=HS256-xwc832oTc7O181uUKZ5dO20eG0ZiZCvwpbP1s87-Fmg&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798639580"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/2/Zoom.jpg?token=HS256-WxsBTrZ5dFoCOBe0HJdK3E4iIv5JQaNHMxLkF0oZ9kw&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798722550"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/3/Zoom.jpg?token=HS256-xwc832oTc7O181uUKZ5dO20eG0ZiZCvwpbP1s87-Fmg&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798639580"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/3/Zoom.jpg?token=HS256-WxsBTrZ5dFoCOBe0HJdK3E4iIv5JQaNHMxLkF0oZ9kw&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798722550"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/4/Zoom.jpg?token=HS256-xwc832oTc7O181uUKZ5dO20eG0ZiZCvwpbP1s87-Fmg&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798639580"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/4/Zoom.jpg?token=HS256-WxsBTrZ5dFoCOBe0HJdK3E4iIv5JQaNHMxLkF0oZ9kw&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798722550"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/5/Zoom.jpg?token=HS256-xwc832oTc7O181uUKZ5dO20eG0ZiZCvwpbP1s87-Fmg&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798639580"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/5/Zoom.jpg?token=HS256-WxsBTrZ5dFoCOBe0HJdK3E4iIv5JQaNHMxLkF0oZ9kw&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798722550"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/6/Zoom.jpg?token=HS256-xwc832oTc7O181uUKZ5dO20eG0ZiZCvwpbP1s87-Fmg&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798639580"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/6/Zoom.jpg?token=HS256-WxsBTrZ5dFoCOBe0HJdK3E4iIv5JQaNHMxLkF0oZ9kw&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798722550"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/7/Zoom.jpg?token=HS256-xwc832oTc7O181uUKZ5dO20eG0ZiZCvwpbP1s87-Fmg&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798639580"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/7/Zoom.jpg?token=HS256-WxsBTrZ5dFoCOBe0HJdK3E4iIv5JQaNHMxLkF0oZ9kw&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798722550"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/8/Zoom.jpg?token=HS256-xwc832oTc7O181uUKZ5dO20eG0ZiZCvwpbP1s87-Fmg&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798639580"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/8/Zoom.jpg?token=HS256-WxsBTrZ5dFoCOBe0HJdK3E4iIv5JQaNHMxLkF0oZ9kw&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798722550"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/9/Zoom.jpg?token=HS256-xwc832oTc7O181uUKZ5dO20eG0ZiZCvwpbP1s87-Fmg&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798639580"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/9/Zoom.jpg?token=HS256-WxsBTrZ5dFoCOBe0HJdK3E4iIv5JQaNHMxLkF0oZ9kw&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798722550"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/10/Zoom.jpg?token=HS256-xwc832oTc7O181uUKZ5dO20eG0ZiZCvwpbP1s87-Fmg&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798639580"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/10/Zoom.jpg?token=HS256-WxsBTrZ5dFoCOBe0HJdK3E4iIv5JQaNHMxLkF0oZ9kw&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798722550"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/11/Zoom.jpg?token=HS256-xwc832oTc7O181uUKZ5dO20eG0ZiZCvwpbP1s87-Fmg&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798639580"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/11/Zoom.jpg?token=HS256-WxsBTrZ5dFoCOBe0HJdK3E4iIv5JQaNHMxLkF0oZ9kw&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798722550"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/12/Zoom.jpg?token=HS256-xwc832oTc7O181uUKZ5dO20eG0ZiZCvwpbP1s87-Fmg&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798639580"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/12/Zoom.jpg?token=HS256-WxsBTrZ5dFoCOBe0HJdK3E4iIv5JQaNHMxLkF0oZ9kw&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798722550"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/13/Zoom.jpg?token=HS256-xwc832oTc7O181uUKZ5dO20eG0ZiZCvwpbP1s87-Fmg&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798639580"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/13/Zoom.jpg?token=HS256-WxsBTrZ5dFoCOBe0HJdK3E4iIv5JQaNHMxLkF0oZ9kw&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798722550"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/14/Zoom.jpg?token=HS256-xwc832oTc7O181uUKZ5dO20eG0ZiZCvwpbP1s87-Fmg&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798639580"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/14/Zoom.jpg?token=HS256-WxsBTrZ5dFoCOBe0HJdK3E4iIv5JQaNHMxLkF0oZ9kw&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798722550"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/15/Zoom.jpg?token=HS256-xwc832oTc7O181uUKZ5dO20eG0ZiZCvwpbP1s87-Fmg&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798639580"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/15/Zoom.jpg?token=HS256-WxsBTrZ5dFoCOBe0HJdK3E4iIv5JQaNHMxLkF0oZ9kw&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798722550"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/16/Zoom.jpg?token=HS256-xwc832oTc7O181uUKZ5dO20eG0ZiZCvwpbP1s87-Fmg&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798639580"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/16/Zoom.jpg?token=HS256-WxsBTrZ5dFoCOBe0HJdK3E4iIv5JQaNHMxLkF0oZ9kw&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798722550"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/17/Zoom.jpg?token=HS256-xwc832oTc7O181uUKZ5dO20eG0ZiZCvwpbP1s87-Fmg&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798639580"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/17/Zoom.jpg?token=HS256-WxsBTrZ5dFoCOBe0HJdK3E4iIv5JQaNHMxLkF0oZ9kw&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798722550"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/18/Zoom.jpg?token=HS256-xwc832oTc7O181uUKZ5dO20eG0ZiZCvwpbP1s87-Fmg&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798639580"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/18/Zoom.jpg?token=HS256-WxsBTrZ5dFoCOBe0HJdK3E4iIv5JQaNHMxLkF0oZ9kw&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798722550"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/19/Zoom.jpg?token=HS256-xwc832oTc7O181uUKZ5dO20eG0ZiZCvwpbP1s87-Fmg&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798639580"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/19/Zoom.jpg?token=HS256-WxsBTrZ5dFoCOBe0HJdK3E4iIv5JQaNHMxLkF0oZ9kw&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798722550"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/20/Zoom.jpg?token=HS256-xwc832oTc7O181uUKZ5dO20eG0ZiZCvwpbP1s87-Fmg&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798639580"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/20/Zoom.jpg?token=HS256-WxsBTrZ5dFoCOBe0HJdK3E4iIv5JQaNHMxLkF0oZ9kw&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798722550"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/21/Zoom.jpg?token=HS256-xwc832oTc7O181uUKZ5dO20eG0ZiZCvwpbP1s87-Fmg&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798639580"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/21/Zoom.jpg?token=HS256-WxsBTrZ5dFoCOBe0HJdK3E4iIv5JQaNHMxLkF0oZ9kw&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798722550"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/22/Zoom.jpg?token=HS256-xwc832oTc7O181uUKZ5dO20eG0ZiZCvwpbP1s87-Fmg&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798639580"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/22/Zoom.jpg?token=HS256-WxsBTrZ5dFoCOBe0HJdK3E4iIv5JQaNHMxLkF0oZ9kw&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798722550"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/23/Zoom.jpg?token=HS256-xwc832oTc7O181uUKZ5dO20eG0ZiZCvwpbP1s87-Fmg&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798639580"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/23/Zoom.jpg?token=HS256-WxsBTrZ5dFoCOBe0HJdK3E4iIv5JQaNHMxLkF0oZ9kw&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798722550"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/24/Zoom.jpg?token=HS256-xwc832oTc7O181uUKZ5dO20eG0ZiZCvwpbP1s87-Fmg&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798639580"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/24/Zoom.jpg?token=HS256-WxsBTrZ5dFoCOBe0HJdK3E4iIv5JQaNHMxLkF0oZ9kw&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798722550"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/25/Zoom.jpg?token=HS256-xwc832oTc7O181uUKZ5dO20eG0ZiZCvwpbP1s87-Fmg&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798639580"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/25/Zoom.jpg?token=HS256-WxsBTrZ5dFoCOBe0HJdK3E4iIv5JQaNHMxLkF0oZ9kw&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798722550"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/26/Zoom.jpg?token=HS256-xwc832oTc7O181uUKZ5dO20eG0ZiZCvwpbP1s87-Fmg&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798639580"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/26/Zoom.jpg?token=HS256-WxsBTrZ5dFoCOBe0HJdK3E4iIv5JQaNHMxLkF0oZ9kw&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798722550"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/27/Zoom.jpg?token=HS256-xwc832oTc7O181uUKZ5dO20eG0ZiZCvwpbP1s87-Fmg&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798639580"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/27/Zoom.jpg?token=HS256-WxsBTrZ5dFoCOBe0HJdK3E4iIv5JQaNHMxLkF0oZ9kw&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798722550"
                 ],
                 [
-                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/28/Zoom.jpg?token=HS256-xwc832oTc7O181uUKZ5dO20eG0ZiZCvwpbP1s87-Fmg&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798639580"
+                    "https://cdn.ipaper.io/iPaper/Papers/7bbb7935-ffab-47ff-be08-d1b7ea302fcc/Pages/28/Zoom.jpg?token=HS256-WxsBTrZ5dFoCOBe0HJdK3E4iIv5JQaNHMxLkF0oZ9kw&token_ignore_params=true&token_path=%2fiPaper%2fPapers%2f7bbb7935-ffab-47ff-be08-d1b7ea302fcc%2fPages%2f&expires=1798722550"
                 ]
             ],
             "pdf": "",
